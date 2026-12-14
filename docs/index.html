@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: blob:; media-src 'self' data: blob:; style-src 'unsafe-inline'; font-src data:; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<meta name="description" content="Sete posts da KeyCore Tech Hub para a semana de 21 a 27 de dezembro de 2026. Compare seis direções visuais, veja os vídeos e copie os prompts de criação.">
+<meta name="description" content="Sete posts da KeyCore Tech Hub para a semana de 21 a 27 de dezembro de 2026. Compare 12 estilos, explore mais 36 exemplos e copie os prompts de criação.">
 <title>21 a 27 de dezembro de 2026 · Instagram | KeyCore Tech Hub</title>
 <style>
 
@@ -288,9 +288,9 @@ body:has(dialog[open]){overflow:hidden}
 }
 @media(max-height:500px){
  #prompt-close{top:0}
- #prompt-subject{display:none}.prompt-hd,.prompt-ft{padding-block:6px}
+ #prompt-subject{font-size:11px}.prompt-hd,.prompt-ft{padding-block:6px}
  .prompt-bar{padding-bottom:5px}
- #prompt-text{max-height:calc(94dvh - 155px)}
+ #prompt-text{max-height:calc(94dvh - 174px)}
 }
 @media(min-width:510px) and (max-height:460px){
  #prompt-invite{display:grid;grid-template-columns:auto 1fr;column-gap:9px;padding:13px 19px 6px}
@@ -302,6 +302,143 @@ body:has(dialog[open]){overflow:hidden}
  #invite-join,#invite-continue{grid-column:auto;margin-top:12px}
  #prompt-invite .secondary{margin-top:0;min-height:37px}
 }
+/* Índice da coleção */
+.style-intro p+p{margin-top:9px}
+#try-bobina{font-weight:700;color:var(--vio);text-decoration:underline;text-underline-offset:3px}
+.style-browser{
+ display:flex;align-items:center;justify-content:space-between;gap:14px;
+ padding:18px 0 30px;border-top:1px solid var(--line)
+}
+.style-browser .modes{background:var(--ice);border:0;gap:4px}
+.style-browser .modes button{min-height:38px}
+.style-browser .modes span{font-size:12px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.style-browser .modes button:not([aria-pressed=true]):hover{background:var(--paper);color:var(--ink)}
+#filter-count{color:var(--slate);font-size:14px}
+#back-to-choice{margin-top:20px;min-height:44px}
+#back-to-choice svg{transform:rotate(180deg)}
+#samples{row-gap:42px}
+.sample{position:relative}
+.sample .headrow{flex-wrap:wrap;row-gap:7px}
+.sample .headrow h2{line-height:1.26}
+.sample .sample-image{flex:none}
+.sample .sample-image img{aspect-ratio:4/5}
+.sample .style-flag{
+ position:absolute;left:14px;top:-15px;pointer-events:none;
+ display:inline-flex;align-items:center;gap:6px;line-height:1.2;
+ border-radius:18px;background:var(--paper);color:var(--ink);box-shadow:0 1px 8px rgba(14,0,42,.1);
+ font-size:12px;font-weight:600;padding:6px 10px
+}
+.style-flag::before{content:'';width:7px;height:7px;background:var(--pink);border-radius:50%}
+.sample[data-style="06"] .style-flag::before{background:var(--vio)}
+.style-examples{margin-top:16px;border-top:1px solid var(--line)}
+.examples-label{display:flex;align-items:center;justify-content:space-between;padding:7px 0;gap:10px}
+.examples-label h3{font:600 14px Inter,sans-serif;letter-spacing:-.015em}
+.examples-label button{
+ display:inline-flex;align-items:center;justify-content:center;gap:5px;
+ min-height:36px;border-radius:8px;color:var(--vio);font-size:13px;font-weight:600
+}
+.examples-label button:hover{text-decoration:underline;text-underline-offset:3px}
+.examples-label button svg{stroke-width:2.3;width:16px;height:16px}
+.examples-label button:not([aria-pressed=true]) svg{display:none}
+.examples-label button[aria-pressed=true]{color:#187351;padding:0 10px;background:#EAF5EF}
+.sample:has([data-choose][aria-pressed=true]) .sample-image{box-shadow:0 0 0 3px var(--paper),0 0 0 5px var(--vio)}
+.thumbnails{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.thumbnails button{
+ position:relative;display:block;isolation:isolate;aspect-ratio:4/5;border-radius:9px;
+ background:var(--ice);min-width:0;overflow:hidden
+}
+.thumbnails button::after{content:'';position:absolute;inset:0;border-radius:inherit;border:1px solid rgba(14,0,42,.09)}
+.thumbnails button:hover{box-shadow:0 0 0 2px var(--paper),0 0 0 4px var(--vio)}
+.thumbnails img{display:block;border-radius:inherit;width:100%;height:100%;object-fit:contain}
+
+/* A janela preserva o contexto do estilo e o formato ao avançar. */
+#example{width:min(1040px,95vw);max-width:95vw;max-height:94dvh;border-radius:19px;overscroll-behavior:contain;overflow:auto}
+.example-hd{
+ position:sticky;top:0;z-index:1;display:flex;align-items:center;gap:20px;
+ background:var(--paper);padding:13px 20px 13px 27px;border-bottom:1px solid var(--line)
+}
+#example-style{font-size:20px;flex:1}
+.example-nav{display:flex;align-items:center;gap:5px;font-size:14px;font-weight:600;font-variant-numeric:tabular-nums}
+#example-prev svg{transform:rotate(90deg)}
+#example-next svg{transform:rotate(-90deg)}
+#example-close{background:var(--ice)}
+#example-close:hover{background:var(--line)}
+.example-body{display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1fr);gap:28px;align-items:start;padding:24px 28px 28px}
+#example .stage{padding:15px 16px 20px;border-radius:15px}
+#example .tools{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+#example .modes button{padding:8px 12px}
+.example-frame{display:flex;justify-content:center;align-items:center;height:clamp(350px,56dvh,518px)}
+.example-frame img,.example-frame video{
+ height:100%;width:auto;max-width:100%;max-height:100%;object-fit:contain;
+ box-shadow:0 10px 25px -15px rgba(14,0,42,.42);border-radius:10px
+}
+.example-frame img{height:auto}
+.example-frame video{aspect-ratio:9/16;background:var(--ink)}
+#example-title{font-size:clamp(21px,2vw,26px)}
+#example .bars{margin:12px 0}
+#example .headrow{padding:0;gap:7px;margin-bottom:5px}
+#example h3{font-size:17px;letter-spacing:-.03em}
+#example .block{margin-top:16px;padding-top:12px}
+#example-caption,#example-alt{white-space:pre-line;letter-spacing:-.014em;line-height:1.55}
+#example-alt{font-size:14px;color:var(--slate)}
+#example .assets{gap:8px;margin:12px 0 0}
+#example .get{padding:10px}
+#example .get small{font-size:11px;white-space:normal}
+@media(max-width:960px){
+ .example-body{padding:16px;gap:20px}
+ #example .modes button{padding:8px 10px}
+ #example .modes button svg{display:none}
+ #example .get{padding:8px 6px}
+ #example .get small{font-size:10px}
+ #example-caption{font-size:14px}
+ .example-frame{height:clamp(345px,49dvh,430px)}
+}
+@media(max-width:780px){
+ #example{width:min(94vw,520px)}
+ .example-body{grid-template-columns:100%;gap:18px}
+ .example-hd{gap:9px;padding:10px 12px 10px 17px}
+ #example-style{font-size:16px}
+ .example-nav{gap:0;font-size:12px;white-space:nowrap}
+ #example .stage{padding:10px 12px 16px}
+ #example .tools{margin-bottom:12px}
+ #example .modes button{padding:8px 12px}
+ .example-frame{height:min(51dvh,93vw,440px)}
+ #example .assets{gap:6px}
+ #example-alt{font-size:13.5px}
+ #example .copy,#example-prompt{min-height:39px}
+ #example .get{padding:9px 7px}
+}
+@media(max-width:600px){
+ .style-browser{padding:14px 0 26px;gap:0}
+ #filter-count{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ .style-browser .modes{width:100%;padding:3px;gap:1px}
+ .style-browser .modes button{flex:1 0 auto;padding:8px 6px;gap:5px}
+ .style-browser .modes span{font-size:11.5px}
+ #samples{row-gap:38px}
+ .examples-label button{min-height:42px}
+ .examples-label{padding:3px 0}
+}
+@media(max-width:420px){
+ .example-hd{padding:9px 7px 9px 13px;gap:4px}
+ .example-nav .ico{width:33px}
+ #example-style{font-size:14px}
+ #example-prompt{font-size:12px;padding-inline:9px}
+ .example-body{padding:12px}
+ #example .modes button{padding:8px 10px}
+ #example .get small{font-size:9.5px}
+ .style-browser .modes button{flex-direction:column;line-height:1.2;gap:3px}
+}
+@media(max-width:365px){
+ #example-count{font-size:11px}
+ #example .modes button{padding:8px}
+ #example .post-meta .eyebrow{font-size:12px}
+ #example .post-meta .eyebrow svg{display:none}
+ #example h3{font-size:16px}
+ #example-expand{width:31px}
+}
+.gallery-actions{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:30px}
+.gallery-actions #back-to-choice{margin:0}
+#dl-examples{min-height:44px}
 
 </style>
 </head>
@@ -384,19 +521,84 @@ body:has(dialog[open]){overflow:hidden}
 </section>
 <section id="styles" role="tabpanel" aria-labelledby="tab-styles" hidden>
 <div class="style-intro">
-<div><h1>Seis direções visuais</h1>
-<p>Compare a mesma mensagem em seis artes de feed e seis vídeos verticais de 6 segundos. Para a KeyCore, recomendo <strong>06 · Órbita</strong> porque o movimento de objetos do dia a dia mostra como o pedido passa de uma equipe para outra.</p></div>
+<div><h1>12 direções visuais</h1>
+<p>Compare as versões de <strong>“Um pedido. Uma vez só.”</strong> e abra as miniaturas para ver outros três posts em cada estilo.</p>
+<p>Para explicar o custo do retrabalho, recomendo testar <button id="try-bobina" aria-haspopup="dialog" aria-label="Abrir o primeiro exemplo de 11 · Bobina">11 · Bobina</button>. O recibo mostra como os minutos de uma tarefa repetida se somam ao longo da semana.</p></div>
 <div class="choose">
 <label for="choices">Sua escolha para a KeyCore Tech Hub</label>
 <div class="selectrow"><div class="sel"><select id="choices" aria-describedby="hint"><option value="">A definir</option></select><svg aria-hidden="true"><use href="#chev"/></svg></div>
 <button id="copy-styles" class="btn"><svg aria-hidden="true"><use href="#copy"/></svg>Copiar escolhas</button></div>
-<p id="hint">A escolha fica salva neste navegador. Copie e envie o pedido para gerar a próxima versão. As peças desta semana continuam em Órbita.</p>
+<p id="hint">A escolha fica salva neste navegador. Copie e envie o pedido para gerar a próxima versão. A referência provisória do calendário continua sendo <strong>06 · Órbita</strong>.</p>
 </div>
+</div>
+<div class="style-browser">
+  <div class="modes" role="group" aria-label="Filtrar estilos">
+    <button data-filter="all" aria-pressed="true" aria-controls="samples">Todos <span>12</span></button>
+    <button data-filter="new" aria-pressed="false" aria-controls="samples">Novos <span>07–12</span></button>
+    <button data-filter="original" aria-pressed="false" aria-controls="samples">Originais <span>01–06</span></button>
+  </div>
+  <span id="filter-count" role="status">12 estilos · 36 exemplos</span>
 </div>
 <div class="grid" id="samples"></div>
+<div class="gallery-actions"><a id="dl-examples" download="KeyCore-36-Legendas.txt" class="secondary"><svg aria-hidden="true"><use href="#download"/></svg>Baixar as 36 legendas</a>
+<button id="back-to-choice" class="secondary"><svg aria-hidden="true"><use href="#chev"/></svg>Voltar à escolha de estilo</button></div>
 </section>
-<div class="offline-file"><a class="secondary" href="Semana.html" download="Semana.html"><svg aria-hidden="true"><use href="#download"/></svg>Baixar semana para usar offline</a><span>HTML · cerca de 41 MB</span></div>
+<div class="offline-file"><a class="secondary" href="Semana.html" download="Semana.html"><svg aria-hidden="true"><use href="#download"/></svg>Baixar semana para usar offline</a><span>HTML · 96,1 MB</span></div>
 </main>
+<dialog id="example" aria-labelledby="example-style example-count" aria-describedby="example-title">
+  <div class="example-hd">
+    <h2 id="example-style"></h2>
+    <div class="example-nav" role="group" aria-label="Outros exemplos deste estilo">
+      <button id="example-prev" class="ico" aria-label="Exemplo anterior"><svg aria-hidden="true"><use href="#chev"/></svg></button>
+      <span id="example-count" aria-live="polite"></span>
+      <button id="example-next" class="ico" aria-label="Próximo exemplo"><svg aria-hidden="true"><use href="#chev"/></svg></button>
+    </div>
+    <button id="example-close" class="ico" autofocus aria-label="Fechar exemplo"><svg aria-hidden="true"><use href="#close"/></svg></button>
+  </div>
+  <div class="example-body">
+    <div class="stage">
+      <div class="tools">
+        <div class="modes" role="group" aria-label="Formato do exemplo">
+          <button data-example-mode="feed"><svg aria-hidden="true"><use href="#feed"/></svg>Feed</button>
+          <button data-example-mode="cover"><svg aria-hidden="true"><use href="#cover"/></svg>Capa</button>
+          <button data-example-mode="video"><svg aria-hidden="true"><use href="#player"/></svg>Vídeo</button>
+        </div>
+        <button id="example-expand" class="ico" aria-label="Ampliar exemplo" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#expand"/></svg></button>
+      </div>
+      <div class="example-frame">
+        <img id="example-still" alt=""><video id="example-video" muted loop controls playsinline preload="none" hidden></video>
+      </div>
+    </div>
+    <div class="example-info">
+      <div class="post-meta">
+        <div class="eyebrow"><svg aria-hidden="true"><use href="#insta"/></svg>KeyCore Tech Hub</div>
+        <button id="example-prompt" class="prompt-trigger" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#prompt-mark"/></svg>Ver prompt</button>
+      </div>
+      <h2 id="example-title"></h2>
+      <div class="bars" aria-hidden="true"></div>
+      <div class="headrow">
+        <h3>Legenda</h3>
+        <button id="example-copy-caption" class="copy" aria-label="Copiar legenda"><svg aria-hidden="true"><use href="#copy"/></svg><span aria-live="polite">Copiar</span></button>
+      </div>
+      <p id="example-caption"></p>
+      <div class="block">
+        <div class="headrow">
+          <h3>Texto alternativo</h3>
+          <button id="example-copy-alt" class="copy" aria-label="Copiar texto alternativo"><svg aria-hidden="true"><use href="#copy"/></svg><span aria-live="polite">Copiar</span></button>
+        </div>
+        <p id="example-alt"></p>
+      </div>
+      <div class="block">
+        <h3>Baixar peças</h3>
+        <div class="assets">
+          <a id="example-dl-feed" class="get" download><span>Feed<svg aria-hidden="true"><use href="#download"/></svg></span><small>JPG · 1080 × 1350</small></a>
+          <a id="example-dl-cover" class="get" download><span>Capa<svg aria-hidden="true"><use href="#download"/></svg></span><small>JPG · 1080 × 1920</small></a>
+          <a id="example-dl-video" class="get" download><span>Vídeo<svg aria-hidden="true"><use href="#download"/></svg></span><small>MP4 · 1080 × 1920</small></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</dialog>
 <dialog id="prompt-modal" aria-labelledby="invite-heading" aria-describedby="invite-description">
   <section id="prompt-invite">
     <div class="invite-label">
@@ -453,7 +655,7 @@ body:has(dialog[open]){overflow:hidden}
 <dialog id="manual"><div class="headrow"><h2>Copie o texto selecionado</h2><button id="dismiss" class="ico" aria-label="Fechar"><svg aria-hidden="true"><use href="#close"/></svg></button></div><textarea readonly aria-label="Texto para copiar"></textarea></dialog>
 <div id="toast" role="status" aria-live="polite" hidden></div>
 <noscript>Ative o JavaScript no navegador para consultar as peças incorporadas.</noscript>
-<script id="contents" type="application/json">{"posts":[{"title":["Um pedido.","Uma vez só."],"sub":["A KeyCore conecta vendas e financeiro","para evitar a digitação em dobro."],"aud":"Donos de empresas e líderes comerciais","intent":"Reconhecer o trabalho de abrir a semana conferindo o que já foi vendido.","scene":"O financeiro recebe o pedido que o comercial acabou de registrar.","feeling":"Cansaço de refazer um trabalho que já estava certo.","help":"Integração entre os sistemas de vendas e financeiro.","cap":"Antes do primeiro café, você já conferiu o pedido que fechou na sexta. Do outro lado da mesa, alguém abre o sistema financeiro e digita tudo outra vez.\n\nA KeyCore conecta os dois sistemas para que os dados da venda sigam com o pedido. Que tal usar esse tempo para ouvir o próximo cliente?","art":"Uma impressora violeta emite uma única via de um pedido. Um selo ciano traz a marca de conferido."},{"title":["Um dígito muda","a entrega."],"sub":["Ao integrar os cadastros, a KeyCore","ajuda a evitar erros na cópia do CEP."],"aud":"Responsáveis pela expedição e pelo cadastro","intent":"Valorizar quem confere o endereço antes que a caixa saia.","scene":"A pessoa da expedição compara o CEP do pedido com o da etiqueta.","feeling":"Receio de enviar uma encomenda para o endereço errado.","help":"Reaproveitamento dos dados do cadastro na expedição.","cap":"Você lê o CEP na tela, confere a etiqueta e percebe dois números trocados. A caixa ainda está na sua mão. Que bom que você olhou.\n\nA KeyCore pode integrar o sistema de vendas ao da expedição para que o endereço da etiqueta venha direto do pedido. Assim, você confere o destino sem precisar copiar cada número.","art":"Uma lupa com aro violeta passa sobre uma etiqueta branca com um marcador de localização magenta."},{"title":["Três mensagens.","Dois atrasos."],"sub":["A IA agrupa os relatos por assunto.","Sua equipe decide como responder."],"aud":"Gestores e equipes de atendimento","intent":"Mostrar como a triagem pode preservar o tempo de quem atende.","scene":"Quem atende agrupa dois relatos de atraso e separa uma solicitação de troca.","feeling":"Pressa para responder sem deixar uma pessoa esperando.","help":"Triagem assistida por IA com revisão da equipe.","cap":"Uma pessoa avisa que a encomenda de ontem ainda não chegou. Outra pergunta por que o pedido atrasou. A terceira quer trocar o tamanho de uma peça. Em uma fila cheia, é você quem percebe o que as duas primeiras têm em comum.\n\nA KeyCore configura agentes de IA para organizar as mensagens por assunto. Com os relatos reunidos, sua equipe pode conferir cada pedido antes de dar uma resposta.","art":"Dois balões de conversa com relógios se aproximam. Um terceiro balão mostra duas setas de troca."},{"title":["O turno muda.","O pedido segue."],"sub":["Com o histórico no pedido, quem chega","sabe o que ficou combinado."],"aud":"Lideranças de operação e equipes de plantão","intent":"Reconhecer a responsabilidade de quem encerra o turno na véspera de Natal.","scene":"Antes de sair, a equipe registra uma entrega pendente e o retorno combinado.","feeling":"Alívio de saber que a próxima pessoa tem o contexto necessário.","help":"Software sob medida para acompanhar pendências e registrar o próximo passo.","cap":"Na véspera de Natal, você deixa anotado quem ainda espera uma entrega, o que já foi feito e a hora combinada para dar retorno. É um cuidado com o cliente e com quem assume o plantão.\n\nA KeyCore desenvolve sistemas sob medida para reunir essas informações no próprio pedido. Assim, a próxima pessoa sabe de onde continuar.","art":"Uma prancheta violeta reúne três itens. Um lápis marca a última tarefa com um sinal de conferência."},{"title":["Hoje, a mesa","é outra."],"sub":["A quem cuidou de cada pedido,","um Natal com tempo para estar junto."],"aud":"Empresários, equipes e pessoas de plantão no Natal","intent":"Agradecer a quem cuidou das entregas e acolher diferentes horários de celebração.","scene":"Um presente chega à mesa depois de passar pelas mãos de várias pessoas.","feeling":"Orgulho pelo cuidado com uma encomenda que virou presente.","help":"Reconhecimento das pessoas que a KeyCore busca apoiar ao reduzir tarefas repetitivas.","cap":"Antes de chegar à mesa de alguém, esse presente passou por quem confirmou o endereço, separou a caixa e respondeu à pergunta sobre o prazo. Talvez uma dessas pessoas tenha sido você.\n\nA quem já pôde parar e a quem ainda está de plantão, a gente deseja tempo com as pessoas queridas, na hora em que for possível. Feliz Natal, da equipe KeyCore.","art":"Uma caixa lilás com um grande laço magenta e uma pequena estrela dourada flutua entre órbitas luminosas."},{"title":["Toda troca tem","uma história."],"sub":["A automação separa os casos de rotina.","As exceções ficam com você."],"aud":"Gestores de pós-venda e responsáveis por trocas","intent":"Mostrar o valor do julgamento humano diante de uma exceção.","scene":"A equipe compara um pedido de outro tamanho com uma solicitação fora do prazo.","feeling":"Vontade de ouvir o cliente sem perder de vista as regras da loja.","help":"Automação de etapas repetitivas com encaminhamento de exceções para análise humana.","cap":"Depois do Natal, chegam dois pedidos de troca. Em um, só muda o tamanho. No outro, o cliente explica que só conseguiu abrir o presente depois do prazo. Esse merece uma conversa.\n\nVocê define quais situações precisam de revisão. A KeyCore automatiza a separação dos pedidos para que a equipe possa ouvir o cliente antes de decidir o que fazer.","art":"Duas setas curvas giram sobre uma caixa de encomenda com fita e etiqueta."},{"title":["O que dá para","fazer uma vez só?"],"sub":["No próximo café, conte à KeyCore","qual tarefa se repete na sua equipe."],"aud":"Fundadores e gestores que planejam a próxima semana","intent":"Convidar a liderança a identificar uma repetição concreta para conversar com a KeyCore.","scene":"No primeiro café da segunda, o gestor pergunta ao time qual dado precisou copiar.","feeling":"Curiosidade sobre onde a equipe perde tempo sem perceber.","help":"O método da KeyCore começa ouvindo quem executa a tarefa e observando onde ela trava.","cap":"Uma pergunta para guardar até o café de amanhã. Qual foi a última informação que sua equipe precisou digitar duas vezes?\n\nVale ouvir quem copia o endereço, quem lança a venda ou quem monta o relatório. Peça que mostre o caminho de um único pedido.\n\nÉ assim que começa um café com a KeyCore. Se quiser conversar, traga esse exemplo.","art":"Fios de vapor sobem de uma xícara branca de café sobre um pires violeta."}],"media":{"0video":"media/2026-12-21-segunda-video.mp4","0feed":"media/2026-12-21-segunda-feed.jpg","0cover":"media/2026-12-21-segunda-capa.jpg","s1":"media/estilo-01-estudio-3d.jpg","1video":"media/2026-12-22-terca-video.mp4","1feed":"media/2026-12-22-terca-feed.jpg","1cover":"media/2026-12-22-terca-capa.jpg","s2":"media/estilo-02-retrato.jpg","2video":"media/2026-12-23-quarta-video.mp4","2feed":"media/2026-12-23-quarta-feed.jpg","2cover":"media/2026-12-23-quarta-capa.jpg","s3":"media/estilo-03-manifesto.jpg","3video":"media/2026-12-24-quinta-video.mp4","3feed":"media/2026-12-24-quinta-feed.jpg","3cover":"media/2026-12-24-quinta-capa.jpg","s4":"media/estilo-04-traco-humano.jpg","4video":"media/2026-12-25-sexta-video.mp4","4feed":"media/2026-12-25-sexta-feed.jpg","4cover":"media/2026-12-25-sexta-capa.jpg","s5":"media/estilo-05-pulso.jpg","5video":"media/2026-12-26-sabado-video.mp4","5feed":"media/2026-12-26-sabado-feed.jpg","5cover":"media/2026-12-26-sabado-capa.jpg","6video":"media/2026-12-27-domingo-video.mp4","6feed":"media/2026-12-27-domingo-feed.jpg","6cover":"media/2026-12-27-domingo-capa.jpg","s1video":"media/estilo-01-estudio-3d.mp4","s2video":"media/estilo-02-retrato.mp4","s3video":"media/estilo-03-manifesto.mp4","s4video":"media/estilo-04-traco-humano.mp4","s5video":"media/estilo-05-pulso.mp4","s6video":"media/estilo-06-orbita.mp4"},"online":true}</script>
+<script id="contents" type="application/json">{"posts":[{"title":["Um pedido.","Uma vez só."],"sub":["A KeyCore conecta vendas e financeiro","para evitar a digitação em dobro."],"aud":"Donos de empresas e líderes comerciais","intent":"Reconhecer o trabalho de abrir a semana conferindo o que já foi vendido.","scene":"O financeiro recebe o pedido que o comercial acabou de registrar.","feeling":"Cansaço de refazer um trabalho que já estava certo.","help":"Integração entre os sistemas de vendas e financeiro.","cap":"Antes do primeiro café, você já conferiu o pedido que fechou na sexta. Do outro lado da mesa, alguém abre o sistema financeiro e digita tudo outra vez.\n\nA KeyCore conecta os dois sistemas para que os dados da venda sigam com o pedido. Que tal usar esse tempo para ouvir o próximo cliente?","art":"Uma impressora violeta emite uma única via de um pedido. Um selo ciano traz a marca de conferido."},{"title":["Um dígito muda","a entrega."],"sub":["Ao integrar os cadastros, a KeyCore","ajuda a evitar erros na cópia do CEP."],"aud":"Responsáveis pela expedição e pelo cadastro","intent":"Valorizar quem confere o endereço antes que a caixa saia.","scene":"A pessoa da expedição compara o CEP do pedido com o da etiqueta.","feeling":"Receio de enviar uma encomenda para o endereço errado.","help":"Reaproveitamento dos dados do cadastro na expedição.","cap":"Você lê o CEP na tela, confere a etiqueta e percebe dois números trocados. A caixa ainda está na sua mão. Que bom que você olhou.\n\nA KeyCore pode integrar o sistema de vendas ao da expedição para que o endereço da etiqueta venha direto do pedido. Assim, você confere o destino sem precisar copiar cada número.","art":"Uma lupa com aro violeta passa sobre uma etiqueta branca com um marcador de localização magenta."},{"title":["Três mensagens.","Dois atrasos."],"sub":["A IA agrupa os relatos por assunto.","Sua equipe decide como responder."],"aud":"Gestores e equipes de atendimento","intent":"Mostrar como a triagem pode preservar o tempo de quem atende.","scene":"Quem atende agrupa dois relatos de atraso e separa uma solicitação de troca.","feeling":"Pressa para responder sem deixar uma pessoa esperando.","help":"Triagem assistida por IA com revisão da equipe.","cap":"Uma pessoa avisa que a encomenda de ontem ainda não chegou. Outra pergunta por que o pedido atrasou. A terceira quer trocar o tamanho de uma peça. Em uma fila cheia, é você quem percebe o que as duas primeiras têm em comum.\n\nA KeyCore configura agentes de IA para organizar as mensagens por assunto. Com os relatos reunidos, sua equipe pode conferir cada pedido antes de dar uma resposta.","art":"Dois balões de conversa com relógios se aproximam. Um terceiro balão mostra duas setas de troca."},{"title":["O turno muda.","O pedido segue."],"sub":["Com o histórico no pedido, quem chega","sabe o que ficou combinado."],"aud":"Lideranças de operação e equipes de plantão","intent":"Reconhecer a responsabilidade de quem encerra o turno na véspera de Natal.","scene":"Antes de sair, a equipe registra uma entrega pendente e o retorno combinado.","feeling":"Alívio de saber que a próxima pessoa tem o contexto necessário.","help":"Software sob medida para acompanhar pendências e registrar o próximo passo.","cap":"Na véspera de Natal, você deixa anotado quem ainda espera uma entrega, o que já foi feito e a hora combinada para dar retorno. É um cuidado com o cliente e com quem assume o plantão.\n\nA KeyCore desenvolve sistemas sob medida para reunir essas informações no próprio pedido. Assim, a próxima pessoa sabe de onde continuar.","art":"Uma prancheta violeta reúne três itens. Um lápis marca a última tarefa com um sinal de conferência."},{"title":["Hoje, a mesa","é outra."],"sub":["A quem cuidou de cada pedido,","um Natal com tempo para estar junto."],"aud":"Empresários, equipes e pessoas de plantão no Natal","intent":"Agradecer a quem cuidou das entregas e acolher diferentes horários de celebração.","scene":"Um presente chega à mesa depois de passar pelas mãos de várias pessoas.","feeling":"Orgulho pelo cuidado com uma encomenda que virou presente.","help":"Reconhecimento das pessoas que a KeyCore busca apoiar ao reduzir tarefas repetitivas.","cap":"Antes de chegar à mesa de alguém, esse presente passou por quem confirmou o endereço, separou a caixa e respondeu à pergunta sobre o prazo. Talvez uma dessas pessoas tenha sido você.\n\nA quem já pôde parar e a quem ainda está de plantão, a gente deseja tempo com as pessoas queridas, na hora em que for possível. Feliz Natal, da equipe KeyCore.","art":"Uma caixa lilás com um grande laço magenta e uma pequena estrela dourada flutua entre órbitas luminosas."},{"title":["Toda troca tem","uma história."],"sub":["A automação separa os casos de rotina.","As exceções ficam com você."],"aud":"Gestores de pós-venda e responsáveis por trocas","intent":"Mostrar o valor do julgamento humano diante de uma exceção.","scene":"A equipe compara um pedido de outro tamanho com uma solicitação fora do prazo.","feeling":"Vontade de ouvir o cliente sem perder de vista as regras da loja.","help":"Automação de etapas repetitivas com encaminhamento de exceções para análise humana.","cap":"Depois do Natal, chegam dois pedidos de troca. Em um, só muda o tamanho. No outro, o cliente explica que só conseguiu abrir o presente depois do prazo. Esse merece uma conversa.\n\nVocê define quais situações precisam de revisão. A KeyCore automatiza a separação dos pedidos para que a equipe possa ouvir o cliente antes de decidir o que fazer.","art":"Duas setas curvas giram sobre uma caixa de encomenda com fita e etiqueta."},{"title":["O que dá para","fazer uma vez só?"],"sub":["No próximo café, conte à KeyCore","qual tarefa se repete na sua equipe."],"aud":"Fundadores e gestores que planejam a próxima semana","intent":"Convidar a liderança a identificar uma repetição concreta para conversar com a KeyCore.","scene":"No primeiro café da segunda, o gestor pergunta ao time qual dado precisou copiar.","feeling":"Curiosidade sobre onde a equipe perde tempo sem perceber.","help":"O método da KeyCore começa ouvindo quem executa a tarefa e observando onde ela trava.","cap":"Uma pergunta para guardar até o café de amanhã. Qual foi a última informação que sua equipe precisou digitar duas vezes?\n\nVale ouvir quem copia o endereço, quem lança a venda ou quem monta o relatório. Peça que mostre o caminho de um único pedido.\n\nÉ assim que começa um café com a KeyCore. Se quiser conversar, traga esse exemplo.","art":"Fios de vapor sobem de uma xícara branca de café sobre um pires violeta."}],"examples":[{"id":"01","name":"Estúdio 3D","desc":"Luz suave e uma impressora em destaque dão forma à simplicidade de registrar o pedido uma única vez.","art":"Uma impressora violeta e um pedido em papel sobre fundo claro.","motion":"A impressora gira para a frente e emite uma única via. O selo de conferência salta e se acomoda enquanto um traço sublinha a frase.","direction":"Modele objetos em Three.js com câmera ortográfica, bordas arredondadas e materiais acetinados. Crie um estúdio gelo #F6F7FB com luz difusa incidindo do alto à esquerda. Projete uma sombra suave abaixo do objeto, sem moldura. Centralize a assinatura oficial positiva da KeyCore no alto e a cena na metade superior. Abaixo, título Poppins SemiBold centralizado em duas linhas, a primeira em roxo #0E002A e a segunda em violeta #7142E8. Apoio em Inter Medium roxo, com respiro.","posts":[{"title":"Faltou o apartamento?","sub":"A KeyCore leva o complemento do cadastro até a etiqueta.","cap":"O endereço está certo. O número do apartamento também, mas só na conversa com o vendedor. Quem vai imprimir a etiqueta tem tempo de procurar essa mensagem?\n\nAbra um pedido de teste e siga o campo “complemento” até a expedição. Se ele desaparecer pelo caminho, a KeyCore pode conectar os sistemas para que a informação acompanhe a encomenda.","art":"Uma lupa violeta de aro ciano paira sobre uma etiqueta branca com marcador magenta de localização e barras escuras. O conjunto projeta uma sombra suave sobre o fundo claro.","motion":"Faça a lupa percorrer a etiqueta, do marcador até as linhas de endereço e de volta. Incline o cartão alguns graus e destaque a linha do complemento quando a lente passar sobre ela."},{"title":"Quem ficou de ligar?","sub":"A KeyCore reúne horário e responsável no histórico do pedido.","cap":"Na troca de turno, “ligar depois” pode significar duas coisas. Duas pessoas telefonam para o mesmo cliente ou cada uma espera que a outra faça a ligação.\n\nAntes de sair, deixe três pistas para quem chega. Qual é o assunto? A que horas ficou o retorno? Quem assumiu a ligação?\n\nA KeyCore desenvolve sistemas sob medida para registrar esse combinado no pedido. Assim, o próximo turno sabe por onde começar.","art":"Ao lado de uma xícara de café com pires violeta, um relógio de aro roxo tem um ponteiro escuro e outro magenta. Fios de vapor sobem do café sobre o fundo gelo.","motion":"Anime o vapor em curvas alternadas e faça o ponteiro dos minutos completar uma volta. Mantenha o nível do café e mova o reflexo pelo aro do relógio."},{"title":"Qual preço ficou valendo?","sub":"A KeyCore conecta a proposta aceita ao pedido de venda.","cap":"Você negociou o preço, revisou a quantidade e recebeu o aceite. Na hora de lançar a venda, aparece a primeira versão do orçamento.\n\nUm teste simples ajuda a localizar o problema. Pegue uma proposta revisada e confira qual versão chega ao pedido. A KeyCore pode integrar essas etapas para levar adiante o valor que o cliente aprovou.","art":"Uma prancheta violeta com presilha de metal segura uma folha de três itens. Um lápis magenta aponta para o último quadrado, destacado em ciano.","motion":"Aproxime a ponta do lápis do último item, faça surgir a marca de conferência e recue o lápis. Dê uma leve rotação à prancheta para revelar a espessura da folha."}]},{"id":"02","name":"Retrato","desc":"A luz da manhã e a expressão de quem confere o pedido dão rosto ao cuidado de cada venda.","art":"Mulher de camisa roxa confere uma folha ao lado de uma caneca, sob a luz da manhã.","motion":"Um traço acompanha a folha de pedido, uma marca confirma a conferência e a luz atravessa a mesa enquanto o café solta vapor.","direction":"Fotografe uma pessoa em pleno trabalho. Preserve a luz quente da janela e o foco nas mãos e na expressão. Mantenha o gesto no alto da composição. Escureça gradualmente a base até o roxo #0E002A. Use a assinatura negativa da KeyCore no canto superior livre, em faixa roxa. Título branco em Poppins SemiBold alinhado à esquerda, dois filetes magenta e ciano, apoio branco em Inter. Anime uma linha fina em sintonia com o gesto sem deformar a foto.","posts":[{"title":"Cada prova muda a peça.","sub":"A KeyCore reúne os ajustes na ficha da encomenda.","cap":"Na primeira prova, a manga sobe um dedo. Na segunda, a cliente muda de ideia sobre a barra. Quem vai costurar precisa saber qual medida ficou valendo.\n\nA KeyCore desenvolve fichas de encomenda sob medida para a equipe registrar o que mudou a cada prova. Assim, a próxima costureira pode retomar o trabalho pelo último ajuste combinado.","art":"Uma costureira de cabelos grisalhos guia tecido azul em uma máquina de costura. A luz da janela ilumina o rosto e as mãos.","motion":"Uma linha pontilhada costura um caminho sobre o tecido. A luz avança pelos pontos e os filetes sob o título se alongam. Tudo volta ao início em seis segundos."},{"title":"Os óculos ficaram prontos.","sub":"A KeyCore pode automatizar o aviso de retirada.","cap":"Você confere a armação, limpa as lentes e guarda os óculos no estojo. Falta um detalhe que interessa muito a quem está esperando. O aviso de que já pode passar na ótica.\n\nA KeyCore conecta o registro da conferência ao envio da mensagem. A equipe escolhe em que etapa liberar o aviso e ganha tempo para cuidar do ajuste no rosto de cada cliente.","art":"Um profissional de barba examina uma armação de óculos contra a luz da janela. Outras armações aparecem desfocadas ao fundo.","motion":"Um reflexo suave cruza as lentes, seguido de um sinal de conferência. Os filetes se estendem, a marca desaparece e volta a luz inicial."},{"title":"Tem hora pra flor chegar.","sub":"A KeyCore organiza as entregas por horário combinado.","cap":"O buquê é para uma despedida no trabalho. Se chegar depois do expediente, perde a parte mais bonita da surpresa.\n\nQuem monta o arranjo e quem sai para entregar precisam ver a mesma hora. A KeyCore cria um painel de encomendas que destaca os horários combinados e ajuda a equipe a decidir qual buquê sai primeiro.","art":"Uma florista de avental roxo ajeita uma flor magenta entre as folhas de um buquê, sob luz quente.","motion":"Um relógio de traço fino se desenha junto ao buquê. Os ponteiros avançam e o contorno se desfaz enquanto os filetes voltam à posição original."}]},{"id":"03","name":"Manifesto","desc":"A pausa entre as palavras dá força ao pedido de quem está cansado de digitar tudo outra vez.","art":"Letras brancas e ciano em fundo roxo. A palavra “só” ganha destaque em magenta.","motion":"Dois contornos ecoam atrás de “pedido.” e se reúnem numa palavra. “Uma vez” sobe e “só.” entra com uma breve expansão da tarja magenta.","direction":"Crie um cartaz de tipografia cinética em fundo roxo profundo #0E002A. Use Poppins Bold de grande escala e entreletra fechada, alinhada à esquerda em quatro linhas. Alterne branco e ciano #00DEFE. Enfatize a palavra decisiva em roxo sobre uma faixa inclinada magenta #FE00CD, com seis traços diagonais de apoio. Use o logotipo negativo oficial no alto à esquerda e apoio em Inter Medium branco na base. Preserve as pausas de leitura, sem fotos ou mockups.","posts":[{"title":"Já pagou. Cobrar de novo?","sub":"A KeyCore integra a baixa do pagamento à rotina de cobrança.","cap":"Um lembrete sai às nove. O pagamento entrou às oito e meia. Quem recebe a mensagem agora precisa abrir o banco, procurar o comprovante e explicar o que já fez.\n\nConfira em que momento a cobrança consulta o último pagamento. A KeyCore pode integrar essa conferência ao envio e encaminhar as divergências para a equipe revisar.","art":"No cartaz roxo, “Já pagou.” aparece em branco, “Cobrar de” em ciano e “novo?” em letras escuras sobre uma faixa magenta inclinada.","motion":"Faça dois contornos de “Cobrar” recuarem até sobrar uma só palavra. Mova a tarja magenta sob “novo?” e desenhe uma breve marca de conferência junto à primeira linha."},{"title":"O frete entrou na conta?","sub":"A KeyCore conecta a cotação do frete ao total do pedido.","cap":"A proposta soma os produtos. O frete ficou em outra aba. Na hora de fechar a venda, alguém precisa lembrar de trazer esse valor para a conta.\n\nExperimente mudar o destino em um orçamento de teste. O total acompanha a nova cotação? A KeyCore pode ligar as duas etapas para que a equipe confira o valor antes de enviar a proposta.","art":"Sobre fundo roxo, “O frete” domina a abertura em branco. “entrou na” aparece em ciano. A palavra “conta?” ocupa uma faixa magenta na base.","motion":"Desloque “frete” lateralmente até encaixar no alinhamento do título. Faça um sinal de soma girar e se fixar ao lado de “O” antes de sublinhar a pergunta."},{"title":"Cliente antigo. Cadastro novo?","sub":"A KeyCore ajuda a identificar cadastros repetidos antes de salvar.","cap":"Um cliente de anos volta a comprar. A busca por nome não encontra a ficha e, em poucos cliques, o histórico dele acaba dividido entre dois cadastros.\n\nPergunte à equipe como ela distingue dois clientes com nomes parecidos. A KeyCore pode aplicar esses critérios para apontar possíveis duplicidades e deixar a confirmação com quem atende.","art":"As palavras “Cliente” e “antigo.” aparecem em branco sobre roxo. “Cadastro” ganha uma linha ciano e “novo?” se destaca em uma faixa magenta.","motion":"Desenhe dois contornos de fichas ao lado de “novo?” e sobreponha os dois com suavidade. Faça os contornos duplicados de “Cadastro” convergirem para a palavra sólida."}]},{"id":"04","name":"Traço Humano","desc":"A textura de gravura aproxima os dois colegas que cuidam do mesmo pedido.","art":"Em uma ilustração, dois colegas passam uma folha de uma mesa à outra.","motion":"Um avião de papel cruza a gravura e o pedido ganha um sinal de conferência. Um traço sublinha a segunda linha do título.","direction":"Construa uma cena brasileira em gravura editorial horizontal com textura de papel, tinta de contorno roxo-escura, formas orgânicas, pele em ocre e áreas de ciano e magenta. Continue o papel creme no topo para um título centralizado em Poppins SemiBold. Reserve a faixa inferior em gelo para o apoio em Inter e a assinatura positiva da KeyCore. Anime o caminho ou a decisão com um desenho feito à mão em outra camada.","posts":[{"title":"Qual arte vai pra gráfica?","sub":"A KeyCore vincula a aprovação ao arquivo certo.","cap":"Na pasta há um arquivo chamado “final” e outro chamado “final mesmo”. No celular, o cliente respondeu “aprovado”. É de qual dos dois que ele está falando?\n\nAntes de rodar a tiragem, vale fazer uma pergunta à equipe. Onde fica registrado o arquivo que o cliente viu?\n\nA KeyCore cria um fluxo de aprovação que guarda a resposta junto da versão enviada. Quem opera a impressora pode conferir as duas no mesmo lugar.","art":"Em uma gráfica, um profissional de avental examina uma prova impressa com desenho magenta ao lado de uma impressora.","motion":"Marcas de corte surgem nos cantos da prova e um visto desenhado à mão confirma a escolha. As marcas somem antes de o vídeo recomeçar."},{"title":"Sem cebola, até a entrega.","sub":"A KeyCore leva a observação do pedido até a cozinha.","cap":"O cliente pediu o sanduíche sem cebola. O balcão anotou. A cozinha recebeu apenas o nome do lanche. É na hora de fechar o pacote que alguém precisa lembrar do detalhe.\n\nNa integração que a KeyCore desenha com a equipe, a observação acompanha o item até o preparo e a conferência. Se o pedido tem dois sanduíches, fica claro qual deles leva a alteração.","art":"Uma atendente de avental ciano entrega uma sacola de papel a um entregador de capacete, no balcão de uma lanchonete.","motion":"Uma linha pontilhada acompanha a passagem do pedido pelo balcão e termina em uma pequena marca sobre a sacola. A linha se recolhe para fechar o ciclo."},{"title":"Quem vem buscar hoje?","sub":"A KeyCore reúne as autorizações na ficha de cada cão.","cap":"Hoje é a irmã da tutora que vem buscar o cachorro. A mensagem chegou de manhã, mas a equipe da saída só assume à tarde.\n\nA KeyCore desenvolve uma ficha para a creche registrar quem está autorizado e em que dia. Na saída, a equipe consulta a informação e faz a conferência com a pessoa que veio buscar.","art":"Uma cuidadora se abaixa para receber um cão caramelo com coleira ciano. Uma bolinha magenta aparece no chão.","motion":"Pegadas em tinta roxa aparecem uma a uma no papel, seguindo o caminho do cão. A última vira um visto e as demais desaparecem em sequência."}]},{"id":"05","name":"Pulso","desc":"Os recortes diagonais acompanham o ritmo de quem precisa passar a venda adiante.","art":"Colagem de uma mulher conferindo o pedido, com recortes em ciano e magenta.","motion":"Um recorte diagonal revela a mão e o papel em cores. As faixas voltam a se alinhar ao ritmo da retícula.","direction":"Monte uma colagem editorial com fotografia documental em preto e branco, sombra violeta e fundo #0E002A. Use recorte diagonal de papel rasgado, retícula magenta e pequenos segmentos de fita ciano listrada. Sobreponha duas faixas inclinadas em branco e ciano, com título em Poppins Bold roxo e apoio em Inter branco. Preserve o rosto e o objeto de trabalho. Complete com logo negativo à esquerda e a dupla de filetes à direita. Anime recortes, faixas e um detalhe da cena em camadas independentes.","posts":[{"title":"A peça chegou. E a bike?","sub":"A KeyCore conecta o estoque às ordens de serviço.","cap":"Chegou a remessa de peças. Qual das bicicletas encostadas na oficina estava esperando justamente aquele aro?\n\nA KeyCore integra a entrada de peças às ordens de serviço em aberto. O mecânico pode localizar o reparo pendente, revisar a bicicleta e só então combinar a retirada com o cliente.","art":"Uma foto em preto e branco mostra um mecânico conferindo o aro de uma roda de bicicleta. Recortes ciano e magenta atravessam a composição.","motion":"Um arco ciano acompanha o aro da roda. Os recortes do título se aproximam por direções opostas, a retícula desliza e a composição retoma a posição inicial."},{"title":"Abriu um horário no salão.","sub":"A KeyCore liga a agenda à lista de espera.","cap":"Uma cliente desmarcou o corte de sábado. Na conversa de terça, outra pessoa tinha pedido um encaixe justamente de manhã.\n\nA KeyCore pode conectar a agenda à lista de espera e mostrar quem pediu aquele período. A recepção confere se há tempo para o serviço antes de oferecer a vaga.","art":"Em um salão, uma cabeleireira conversa com uma cliente sentada. A fotografia em preto e branco divide espaço com fitas diagonais coloridas.","motion":"Uma janela diagonal se abre na foto, deixando passar uma faixa de cor. As tiras do título se afastam para abrir espaço e voltam a se encaixar."},{"title":"Só falta uma camisa.","sub":"A KeyCore organiza a conferência por peça na lavanderia.","cap":"Duas camisas e uma calça entraram juntas. A calça já está embalada, uma camisa está no cabide e a outra voltou para a passadoria. O pedido pode sair?\n\nA KeyCore cria um controle por peça para o balcão acompanhar o que falta antes de chamar o cliente. Quem atende consegue explicar a pendência sem sair à procura de cada cabide.","art":"Uma atendente de lavanderia entrega uma camisa branca no cabide. A fotografia em preto e branco tem borda de papel rasgado e faixas ciano e magenta.","motion":"Três traços de conferência surgem sobre a fotografia. O último se fecha com atraso, as faixas se alinham e os recortes voltam ao início."}]},{"id":"06","name":"Órbita","desc":"O pedido em destaque e o selo de conferência mostram que uma só entrada pode atender às duas equipes.","art":"Uma impressora flutua entre arcos de luz em fundo roxo profundo.","motion":"Dois pontos de luz percorrem as órbitas enquanto a impressora gira, recolhe o papel e avança uma única via. O selo ciano se acende ao voltar para a frente.","direction":"Crie uma cena 3D em Three.js com câmera ortográfica, fundo roxo profundo #0E002A e luzes laterais magenta e ciano. Coloque o objeto no centro de duas elipses inclinadas, uma à frente e outra atrás, com três pequenas esferas e dois pontos luminosos em movimento. Use o logo oficial negativo no alto à esquerda e os dois filetes da marca à direita. Título em duas linhas de Poppins SemiBold, branca e ciano, alinhado à esquerda. Apoio em Inter Medium branco abaixo.","posts":[{"title":"O cliente já explicou.","sub":"A KeyCore reúne as conversas no histórico do atendimento.","cap":"A pessoa acabou de explicar que recebeu a cor errada. Quando o atendimento muda de setor, a primeira pergunta é “O que aconteceu?”.\n\nLeia a última conversa antes de transferir o caso. Quem recebe consegue ver o que já foi conferido e qual solução está em análise?\n\nA KeyCore pode integrar os canais de atendimento para levar esse contexto junto com a solicitação.","art":"Dois balões de conversa com relógios flutuam junto a um balão magenta com setas em sentidos opostos. Arcos de luz atravessam o fundo roxo.","motion":"Aproxime os dois balões com relógios e desloque as setas para o lado, como uma passagem entre equipes. Preserve o conjunto enquanto as luzes percorrem as órbitas."},{"title":"É presente. Como trocar?","sub":"A KeyCore liga o pedido de troca à venda original.","cap":"Quem ganhou a camisa sabe que precisa de outro tamanho. Quem comprou está em outra cidade. Como sua equipe localiza essa venda sem pedir que os dois refaçam o caminho da compra?\n\nA KeyCore pode conectar a solicitação ao registro da venda por uma referência de troca. Sua equipe define quais informações precisa consultar e o que pode mostrar a quem recebeu o presente.","art":"Uma caixa lilás envolvida em fita magenta tem um laço de cetim e uma estrela dourada pendurada. Ela flutua entre órbitas de luz no fundo roxo.","motion":"Erga a tampa com o laço e deixe aparecer uma fresta ciano. A estrela balança com atraso e a tampa desce sem perder o alinhamento com a caixa."},{"title":"Cadê o segundo volume?","sub":"A KeyCore associa cada código de rastreio ao mesmo pedido.","cap":"A mesa chegou. As cadeiras, ainda não. Se a primeira entrega encerrar o pedido inteiro, a equipe perde de vista justamente o volume que falta.\n\nEscolha uma venda que saiu em duas caixas e veja como cada entrega aparece para o atendimento. A KeyCore pode integrar os registros de transporte para que a equipe acompanhe cada volume separadamente.","art":"Duas caixas de papel kraft, uma com o número 1 e outra com o número 2, trazem fitas coloridas e etiquetas brancas. As caixas flutuam sobre arcos luminosos no fundo roxo.","motion":"Separe os volumes na diagonal, trazendo a caixa 2 para a frente. Devolva as duas à posição inicial enquanto dois pontos luminosos percorrem as órbitas."}]},{"id":"07","name":"Projeto Azul","desc":"Uma vista explodida mostra onde o trabalho passa de uma equipe para outra.","direction":"Desenho técnico em perspectiva isométrica. Fundo azul ultramarino em degradê, grade de projeto, cotas e linhas de construção tênues. Use três placas translúcidas com arestas brancas e ciano, ilustração em linha e pequenas chamadas em Poppins. Título grande branco à esquerda no topo e apoio branco junto à base.","art":"Três placas azuis transparentes alinham a venda, o pedido e o financeiro. Uma folha com linhas de preenchimento ocupa o topo.","motion":"As placas se aproximam pelo mesmo eixo e um pulso ciano atravessa cada nível até o financeiro.","labels":["Venda","Pedido","Financeiro"],"posts":[{"title":"A última peça já tem dono?","sub":"A KeyCore conecta a reserva da oficina ao estoque da loja.","cap":"A oficina separou a última correia para o carro que está no elevador. No balcão, a mesma correia continua à venda. Os dois atendentes fizeram a parte deles. Só um dos sistemas ficou sabendo.\n\nQuando a reserva da oficina atualiza o saldo da loja, quem atende consegue dizer o que ainda está disponível. A KeyCore integra esses registros com as regras que a equipe já usa.\n\nNa sua loja, em que momento uma peça deixa de estar à venda?","art":"Uma engrenagem desenhada sobre três camadas liga o balcão à reserva e ao estoque.","motion":"O aro dentado gira um quarto de volta enquanto a reserva desce até o estoque.","labels":["Balcão","Reserva","Estoque"],"lines":["A última peça","já tem dono?"]},{"title":"Qual medida foi para o corte?","sub":"A KeyCore liga a revisão aprovada à ordem de produção.","cap":"A arquiteta mudou a largura do armário. O cliente aprovou o desenho novo. Na bancada da marcenaria, a folha impressa ainda traz a medida antiga.\n\nAntes de automatizar o corte, vale resolver um detalhe mais simples. Qual revisão a equipe pode usar? A KeyCore conecta o projeto aprovado à ordem de produção para que a resposta acompanhe a peça.\n\nMadeira cortada não aceita Ctrl+Z.","art":"Uma planta de armário com cotas destaca a revisão que orienta o corte da madeira.","motion":"As linhas de cota se ajustam à nova largura e o ponto luminoso alcança a camada de corte.","labels":["Projeto","Revisão","Corte"],"lines":["Qual medida foi","para o corte?"]},{"title":"O palco mudou de lugar.","sub":"Com a KeyCore, a revisão do mapa chega à montagem.","cap":"A tomada ficou onde estava. O palco, não. Uma mudança de posição pode alterar o caminho dos cabos, o acesso da equipe e até a ordem de descarga.\n\nSe a planta nova fica só na conversa de produção, a equipe descobre tudo isso com o caminhão aberto. A KeyCore ajuda a registrar a revisão e avisar quem depende dela.\n\nQuem precisa receber o próximo ajuste antes de sair para o evento?","art":"Um mapa técnico mostra a posição de um palco entre as camadas de planejamento e montagem.","motion":"O palco se desloca na planta. A revisão atravessa as camadas e chega à montagem.","labels":["Mapa","Ajuste","Montagem"],"lines":["O palco mudou","de lugar."]}]},{"id":"08","name":"Maré de Papel","desc":"Camadas de papel recortado dão movimento aos imprevistos do dia a dia.","direction":"Diorama de papel recortado em camadas. Base gelo, sol magenta com dobra, nuvens, ondas em azul-ciano e violeta com sombra de contato e textura fina. Um origami branco é o foco. Título roxo centralizado no alto e apoio branco sobre a onda roxa mais próxima.","art":"Um barco de papel branco com uma bandeira magenta cruza ondas de papel azul e violeta.","motion":"As camadas de ondas se deslocam em ritmos diferentes e o barco acompanha a inclinação da crista. Os vincos recebem a luz do sol.","labels":[""],"posts":[{"title":"O voo mudou. E o traslado?","sub":"A KeyCore conecta o novo horário à equipe de recepção.","cap":"O avião chega três horas mais tarde. A agência já avisou a família. Do outro lado da cidade, o motorista pega a estrada com a primeira versão do roteiro.\n\nQuando o horário muda na reserva, a equipe que busca os passageiros precisa receber a revisão também. A KeyCore ajuda a ligar os dois registros e a sinalizar o que ainda depende de confirmação.\n\nQual é o último lugar em que você atualiza uma viagem?","art":"Um avião de papel voa entre duas nuvens sobre ondas violetas.","motion":"O avião faz uma curva suave e deixa um rastro pontilhado que se desfaz atrás dele.","labels":[],"lines":["O voo mudou.","E o traslado?"]},{"title":"Dá para entregar antes da maré?","sub":"A KeyCore reúne horário e rota antes de você prometer.","cap":"Para quem abastece uma pousada na ilha, “entrega amanhã” ainda deixa uma dúvida. A caixa embarca na primeira travessia ou vai esperar a próxima?\n\nSe a equipe conhece o horário de saída, o tempo de separação e a rota, dá para juntar essas informações no momento da venda. A KeyCore desenvolve essa consulta com quem faz o trajeto.\n\nA melhor previsão começa ouvindo quem conhece o cais.","art":"Um veleiro dobrado em papel cruza o mar diante de um sol de papel recortado e um pequeno farol.","motion":"Um feixe gira no farol enquanto o veleiro oscila e as ondas deslizam.","labels":[],"lines":["Dá para entregar","antes da maré?"]},{"title":"O prazo mudou. Quem avisa?","sub":"A KeyCore automatiza o aviso para quem fez a encomenda.","cap":"A ceramista abriu o forno e decidiu refazer duas xícaras. A cliente pode esperar mais alguns dias. O que ela precisa saber é se ainda dá tempo de levar o presente para a festa.\n\nA KeyCore conecta a mudança de prazo ao atendimento. O aviso sai com a nova previsão e a equipe fica livre para combinar uma alternativa com a cliente.\n\nQue aviso você gostaria de receber antes de precisar perguntar?","art":"Um envelope de papel dobrado se abre entre nuvens. Uma carta com um pequeno coração aparece na borda.","motion":"A aba do envelope baixa, a carta aparece com um coração magenta e retorna ao lugar.","labels":[],"lines":["O prazo mudou.","Quem avisa?"]}]},{"id":"09","name":"Linha Direta","desc":"Um mapa de transporte transforma as etapas de uma tarefa em um trajeto que dá para seguir.","direction":"Cartaz de sinalização urbana com fundo gelo, linhas espessas coloridas de metrô, curvas e diagonais de 45 graus. Estações circulares, baldeações com anéis e nomes das etapas em Inter. Título roxo de grande escala embaixo do mapa e apoio em ardósia. Geometria precisa e bastante espaço em branco.","art":"Um mapa de linhas violeta, azul e magenta liga as estações Venda, Pedido e Financeiro.","motion":"Um sinal percorre os trilhos. Na baldeação do pedido, outro sinal segue para o financeiro.","labels":["Venda","Pedido","Financeiro"],"posts":[{"title":"O orçamento parou em qual mesa?","sub":"A KeyCore mostra quem precisa dar o próximo aval.","cap":"O cliente pergunta se dá para fechar hoje. Você abre a conversa, procura o anexo e descobre três “por mim, tudo certo”. Ainda falta saber quem aprova o desconto.\n\nDesenhe o caminho de uma proposta real. Em cada parada, escreva quem decide e qual resposta libera a próxima etapa. A KeyCore usa esse mapa para organizar as aprovações em um só fluxo.\n\nQual dessas paradas costuma virar uma ligação?","art":"Três linhas de metrô se cruzam nas estações Proposta, Desconto e Aprovação.","motion":"O sinal da proposta espera na estação de desconto até que a linha de aprovação se ilumine.","labels":["Proposta","Desconto","Aprovação"],"lines":["O orçamento parou","em qual mesa?"]},{"title":"Qual lote foi para qual loja?","sub":"A KeyCore liga cada lote ao destino da mercadoria.","cap":"Uma caixa chegou à loja com o tom de azul errado. A fábrica quer saber quais outras unidades receberam tecido do mesmo lote. Você começa pelo número da remessa ou pela memória de quem carregou o caminhão?\n\nA KeyCore conecta o lote à expedição para a equipe consultar os destinos de uma só vez. A ligação para cada loja já começa com a referência certa.","art":"Linhas de transporte ligam o lote à expedição e à loja de destino.","motion":"Uma marca percorre a rota do lote até a loja de destino enquanto as outras linhas seguem visíveis.","labels":["Lote","Expedição","Loja"],"lines":["Qual lote foi","para qual loja?"]},{"title":"O técnico já está a caminho?","sub":"A KeyCore conecta a agenda de campo ao atendimento.","cap":"“Ele vem hoje?” Quem atende procura o técnico. O técnico está com as mãos ocupadas. Enquanto isso, o cliente continua de olho no portão.\n\nQuando a equipe de campo registra a saída, esse mesmo registro pode atualizar o atendimento. A KeyCore integra as duas pontas para que uma pergunta simples tenha uma resposta rápida.\n\nA próxima ligação pode ser para confirmar o acesso ao prédio.","art":"O traçado de transporte passa pelas estações Agenda, Saída e Visita.","motion":"O ponto de saída salta para o trecho final. A linha ciano acompanha a viagem até a visita.","labels":["Agenda","Saída","Visita"],"lines":["O técnico já está","a caminho?"]}]},{"id":"10","name":"Fase Bônus","desc":"Cenas em pixel art dão um toque de humor às tarefas que insistem em voltar.","direction":"Pixel art autoral de 16 bits. Cenário noturno com céu em degradê violeta, lua em pixels, cidade com janelas iluminadas, nuvens e plataforma de blocos. Desenhe um objeto grande no ar, com aresta de luz, sombra em degraus e contorno escuro. Título em Poppins branco e apoio em caixa de diálogo pixelada. Sem personagens ou elementos de jogos existentes.","art":"Uma folha de pedido em pixel art flutua sobre uma cidade. Uma marca de conferência aparece no canto.","motion":"A folha desce sobre uma plataforma, as luzes acendem e a confirmação salta na lateral.","labels":[""],"posts":[{"title":"Já zerei essa planilha ontem.","sub":"A KeyCore automatiza a atualização dos relatórios.","cap":"Você fecha o relatório às seis. Às seis e cinco, entra uma venda. Amanhã cedo, a primeira tarefa vai ser refazer o que acabou de ficar pronto.\n\nPara tirar essa fase do caminho, comece pela coluna que mais muda. A KeyCore conecta a fonte dos dados ao relatório e combina com a equipe quando atualizar e o que conferir.\n\nQual coluna te faria ganhar a manhã de volta?","art":"Um gráfico de três barras em pixels sobe sobre um telhado na cidade noturna.","motion":"As barras crescem uma a uma. Uma nova luz aparece no topo da última barra e a cidade pisca.","labels":[""],"lines":["Já zerei essa","planilha ontem."]},{"title":"Três alertas. Um problema só.","sub":"A KeyCore agrupa avisos que pedem a mesma ação.","cap":"O site avisou. O e-mail avisou. O celular vibrou. O mesmo pedido ficou preso e três pessoas começaram a investigar.\n\nAntes de criar outro alerta, defina o que identifica uma ocorrência. Pode ser o número do pedido junto com a etapa que falhou. A KeyCore usa essa regra para reunir os avisos e encaminhar a pendência a quem resolve.\n\nO que a equipe precisa fazer ao ouvir o próximo toque?","art":"Um sino amarelo em pixels toca sobre uma plataforma violeta. Três marcas de luz o cercam.","motion":"O sino oscila, as três marcas de aviso convergem e uma única marca permanece acesa.","labels":[""],"lines":["Três alertas.","Um problema só."]},{"title":"Salvou antes de sair?","sub":"A KeyCore cria fluxos que guardam o ponto de retomada.","cap":"Faltava anexar uma foto. O sinal caiu na visita e, na volta, o formulário estava em branco. Quem estava lá sabe o peso de preencher tudo de novo.\n\nNum sistema sob medida, dá para prever a interrupção desde o início. A KeyCore desenha com a equipe o que precisa ficar salvo no rascunho e o que só pode seguir depois da conferência.\n\nLeve o teste para onde o trabalho acontece. Até onde o sinal alcança?","art":"Um disquete lilás com etiqueta clara aparece em pixel art sobre o horizonte da cidade.","motion":"Um indicador luminoso percorre a etiqueta, acende o canto do disquete e volta ao início.","labels":[""],"lines":["Salvou antes","de sair?"]}]},{"id":"11","name":"Bobina","desc":"Um recibo de papel transforma o retrabalho em uma conta que o gestor reconhece.","direction":"Fotografia gráfica simulada de uma bobina térmica em fundo violeta luminoso. Recibo grande de papel branco levemente inclinado com bordas serrilhadas, tinta ameixa, fios tracejados, dobras, textura, sombra e código de barras decorativo. Faça a manchete ocupar o próprio recibo e marque o trecho decisivo com caneta magenta. Logotipo oficial sem inclinação no alto.","art":"No recibo, a venda e o financeiro compartilham um registro. Um traço magenta circula a última linha.","motion":"A tira de papel avança, revela os itens e uma caneta desenha o círculo da última linha.","labels":["Venda","Financeiro","Digitação","1 pedido","1 pedido","1 vez"],"posts":[{"title":"Quanto custa digitar de novo?","sub":"A KeyCore mapeia o retrabalho antes de automatizar.","cap":"No fim do mês, o fornecedor manda a fatura. O tempo que a equipe passou copiando dados de uma tela para outra não manda nada.\n\nEscolha uma tarefa e cronometre uma execução completa, incluindo a conferência. Depois, multiplique pelo número de vezes que ela apareceu na última semana.\n\nLeve essa conta para uma conversa com a KeyCore. É um bom começo para decidir qual integração vale fazer primeiro.","art":"Uma tira de papel lista o tempo por tarefa, as repetições e o total da semana.","motion":"O recibo avança, as linhas da conta aparecem e o total em minutos recebe um círculo magenta.","labels":["Uma tarefa","Repetições","Tempo total","minutos","por semana","a medir"],"lines":["Quanto custa","digitar de novo?"]},{"title":"Esse café saiu duas vezes?","sub":"A KeyCore cruza vendas e pagamentos para apontar diferenças.","cap":"Duas cobranças do mesmo valor, no mesmo minuto. Pode ser um lançamento repetido. Pode ser o café de duas mesas diferentes.\n\nO valor sozinho não conta a história. A KeyCore integra os registros de venda e pagamento para cruzar também a comanda e a identificação da transação. A equipe confere o que não bate.\n\nAntes de estornar, vale descobrir em qual mesa estava a segunda xícara.","art":"A bobina mostra duas linhas de café com comandas diferentes. A última linha pede conferência.","motion":"Duas linhas de café surgem na bobina. O marcador sublinha a comparação das comandas.","labels":["Café","Café","Comandas","mesa 04","mesa 08","conferir"],"lines":["Esse café saiu","duas vezes?"]},{"title":"E a comissão daquela troca?","sub":"A KeyCore vincula a troca à venda que gerou a comissão.","cap":"A vendedora fechou o mês. Na segunda, o cliente trocou a peça por outra de valor diferente. Qual valor entra na comissão?\n\nA regra é da empresa. O trabalho de localizar a venda, conferir a diferença e levar o ajuste para a folha pode ser bem mais simples. A KeyCore conecta esses registros para a equipe revisar a conta.\n\nNo próximo fechamento, escolha uma troca e veja se dá para explicar o cálculo a quem vendeu.","art":"O recibo lista a venda original, a troca registrada e a comissão a revisar.","motion":"A segunda linha entra no recibo e o traço magenta destaca a comissão para revisão.","labels":["Venda","Troca","Comissão","original","registrada","a revisar"],"lines":["E a comissão","daquela troca?"]}]},{"id":"12","name":"Contraluz","desc":"Luz, arquitetura e escala humana abrem espaço para falar das decisões de quem lidera.","direction":"Pôster cinematográfico minimalista com arquitetura monumental. Céu em degradê violeta, coral e âmbar com granulação analógica fina, planos de sombra roxo-marinho, um vão de luz e uma pequena silhueta humana. Enquadramento vertical com profundidade e sombras longas. Manchete clara em Poppins no alto. Apoio branco embaixo e assinatura oficial negativa.","art":"Uma pessoa atravessa uma ponte entre duas estruturas monumentais recortadas pela luz do entardecer.","motion":"A pessoa caminha alguns passos na ponte. O sol desce, a sombra se alonga e a luz regressa à posição inicial.","labels":[""],"posts":[{"title":"Se você sair, quem decide?","sub":"A KeyCore ajuda a transformar critérios em regras de aprovação.","cap":"Você sai para almoçar e volta com seis pedidos de autorização. Em cinco deles, a resposta seria a mesma que a equipe já imaginava.\n\nO sexto merece uma conversa. Para conseguir dar atenção a ele, registre o que os outros cinco têm em comum. A KeyCore ajuda a transformar esse critério em uma regra e a encaminhar as exceções para você.\n\nQual decisão já está pronta para sair do seu celular?","art":"Uma pessoa se aproxima de uma porta de luz muito alta. Uma sombra comprida atravessa o chão violeta.","motion":"A porta se abre em uma faixa de luz. A figura caminha em direção ao vão enquanto a sombra muda de ângulo.","labels":[],"lines":["Se você sair,","quem decide?"]},{"title":"Quantos degraus a mais?","sub":"A KeyCore revê o caminho entre o pedido e a entrega.","cap":"Quando a empresa era menor, bastava virar a cadeira e avisar que o pedido estava pronto. Vieram novas equipes, novas salas e três formulários para dar o mesmo recado.\n\nPegue um pedido entregue ontem. Pergunte a cada pessoa o que recebeu, o que precisou repetir e para quem passou. É assim que a KeyCore começa a desenhar integrações com quem vive o processo.\n\nEm qual degrau o pedido mais espera?","art":"Uma escadaria em sombra conduz uma figura pequena em direção a um sol coral.","motion":"A luz alcança os degraus em sequência. A silhueta sobe em direção ao patamar e o céu muda de tom.","labels":[],"lines":["Quantos degraus","a mais?"]},{"title":"Férias sem o “rapidinho”.","sub":"A KeyCore ajuda a distribuir o que só uma pessoa sabe fazer.","cap":"Todo mundo sabe quem fecha a operação na sexta. Pouca gente sabe o que ela confere antes de apagar a luz.\n\nConvide essa pessoa para mostrar o fechamento. Em que ponto ela desconfia de um número? Quando liga para alguém? O que pode esperar até segunda? A KeyCore ajuda a registrar esse caminho e automatizar as conferências repetitivas.\n\nFérias de verdade começam quando a equipe consegue seguir sem mandar “só uma dúvida”.","art":"Uma pequena figura junto a um arco iluminado observa o sol sobre o horizonte. Um segundo arco aparece ao fundo.","motion":"O arco se ilumina, o reflexo do sol avança pelo piso e a pessoa se afasta da passagem.","labels":[],"lines":["Férias sem o","“rapidinho”."]}]}],"media":{"0video":"media/2026-12-21-segunda-video.mp4","0feed":"media/2026-12-21-segunda-feed.jpg","0cover":"media/2026-12-21-segunda-capa.jpg","s1":"media/estilo-01-estudio-3d.jpg","1video":"media/2026-12-22-terca-video.mp4","1feed":"media/2026-12-22-terca-feed.jpg","1cover":"media/2026-12-22-terca-capa.jpg","s2":"media/estilo-02-retrato.jpg","2video":"media/2026-12-23-quarta-video.mp4","2feed":"media/2026-12-23-quarta-feed.jpg","2cover":"media/2026-12-23-quarta-capa.jpg","s3":"media/estilo-03-manifesto.jpg","3video":"media/2026-12-24-quinta-video.mp4","3feed":"media/2026-12-24-quinta-feed.jpg","3cover":"media/2026-12-24-quinta-capa.jpg","s4":"media/estilo-04-traco-humano.jpg","4video":"media/2026-12-25-sexta-video.mp4","4feed":"media/2026-12-25-sexta-feed.jpg","4cover":"media/2026-12-25-sexta-capa.jpg","s5":"media/estilo-05-pulso.jpg","5video":"media/2026-12-26-sabado-video.mp4","5feed":"media/2026-12-26-sabado-feed.jpg","5cover":"media/2026-12-26-sabado-capa.jpg","6video":"media/2026-12-27-domingo-video.mp4","6feed":"media/2026-12-27-domingo-feed.jpg","6cover":"media/2026-12-27-domingo-capa.jpg","s1video":"media/estilo-01-estudio-3d.mp4","s2video":"media/estilo-02-retrato.mp4","s3video":"media/estilo-03-manifesto.mp4","s4video":"media/estilo-04-traco-humano.mp4","s5video":"media/estilo-05-pulso.mp4","s6video":"media/estilo-06-orbita.mp4","e1-1feed":"media/estilos/01-estudio-3d/post-01-feed.jpg","e1-1cover":"media/estilos/01-estudio-3d/post-01-capa.jpg","e1-1video":"media/estilos/01-estudio-3d/post-01-video.mp4","e1-2feed":"media/estilos/01-estudio-3d/post-02-feed.jpg","e1-2cover":"media/estilos/01-estudio-3d/post-02-capa.jpg","e1-2video":"media/estilos/01-estudio-3d/post-02-video.mp4","e1-3feed":"media/estilos/01-estudio-3d/post-03-feed.jpg","e1-3cover":"media/estilos/01-estudio-3d/post-03-capa.jpg","e1-3video":"media/estilos/01-estudio-3d/post-03-video.mp4","e2-1feed":"media/estilos/02-retrato/post-01-feed.jpg","e2-1cover":"media/estilos/02-retrato/post-01-capa.jpg","e2-1video":"media/estilos/02-retrato/post-01-video.mp4","e2-2feed":"media/estilos/02-retrato/post-02-feed.jpg","e2-2cover":"media/estilos/02-retrato/post-02-capa.jpg","e2-2video":"media/estilos/02-retrato/post-02-video.mp4","e2-3feed":"media/estilos/02-retrato/post-03-feed.jpg","e2-3cover":"media/estilos/02-retrato/post-03-capa.jpg","e2-3video":"media/estilos/02-retrato/post-03-video.mp4","e3-1feed":"media/estilos/03-manifesto/post-01-feed.jpg","e3-1cover":"media/estilos/03-manifesto/post-01-capa.jpg","e3-1video":"media/estilos/03-manifesto/post-01-video.mp4","e3-2feed":"media/estilos/03-manifesto/post-02-feed.jpg","e3-2cover":"media/estilos/03-manifesto/post-02-capa.jpg","e3-2video":"media/estilos/03-manifesto/post-02-video.mp4","e3-3feed":"media/estilos/03-manifesto/post-03-feed.jpg","e3-3cover":"media/estilos/03-manifesto/post-03-capa.jpg","e3-3video":"media/estilos/03-manifesto/post-03-video.mp4","e4-1feed":"media/estilos/04-traco-humano/post-01-feed.jpg","e4-1cover":"media/estilos/04-traco-humano/post-01-capa.jpg","e4-1video":"media/estilos/04-traco-humano/post-01-video.mp4","e4-2feed":"media/estilos/04-traco-humano/post-02-feed.jpg","e4-2cover":"media/estilos/04-traco-humano/post-02-capa.jpg","e4-2video":"media/estilos/04-traco-humano/post-02-video.mp4","e4-3feed":"media/estilos/04-traco-humano/post-03-feed.jpg","e4-3cover":"media/estilos/04-traco-humano/post-03-capa.jpg","e4-3video":"media/estilos/04-traco-humano/post-03-video.mp4","e5-1feed":"media/estilos/05-pulso/post-01-feed.jpg","e5-1cover":"media/estilos/05-pulso/post-01-capa.jpg","e5-1video":"media/estilos/05-pulso/post-01-video.mp4","e5-2feed":"media/estilos/05-pulso/post-02-feed.jpg","e5-2cover":"media/estilos/05-pulso/post-02-capa.jpg","e5-2video":"media/estilos/05-pulso/post-02-video.mp4","e5-3feed":"media/estilos/05-pulso/post-03-feed.jpg","e5-3cover":"media/estilos/05-pulso/post-03-capa.jpg","e5-3video":"media/estilos/05-pulso/post-03-video.mp4","e6-1feed":"media/estilos/06-orbita/post-01-feed.jpg","e6-1cover":"media/estilos/06-orbita/post-01-capa.jpg","e6-1video":"media/estilos/06-orbita/post-01-video.mp4","e6-2feed":"media/estilos/06-orbita/post-02-feed.jpg","e6-2cover":"media/estilos/06-orbita/post-02-capa.jpg","e6-2video":"media/estilos/06-orbita/post-02-video.mp4","e6-3feed":"media/estilos/06-orbita/post-03-feed.jpg","e6-3cover":"media/estilos/06-orbita/post-03-capa.jpg","e6-3video":"media/estilos/06-orbita/post-03-video.mp4","s7":"media/estilos/07-projeto-azul/comparativo.jpg","s7video":"media/estilos/07-projeto-azul/comparativo.mp4","e7-1feed":"media/estilos/07-projeto-azul/post-01-feed.jpg","e7-1cover":"media/estilos/07-projeto-azul/post-01-capa.jpg","e7-1video":"media/estilos/07-projeto-azul/post-01-video.mp4","e7-2feed":"media/estilos/07-projeto-azul/post-02-feed.jpg","e7-2cover":"media/estilos/07-projeto-azul/post-02-capa.jpg","e7-2video":"media/estilos/07-projeto-azul/post-02-video.mp4","e7-3feed":"media/estilos/07-projeto-azul/post-03-feed.jpg","e7-3cover":"media/estilos/07-projeto-azul/post-03-capa.jpg","e7-3video":"media/estilos/07-projeto-azul/post-03-video.mp4","s8":"media/estilos/08-mare-de-papel/comparativo.jpg","s8video":"media/estilos/08-mare-de-papel/comparativo.mp4","e8-1feed":"media/estilos/08-mare-de-papel/post-01-feed.jpg","e8-1cover":"media/estilos/08-mare-de-papel/post-01-capa.jpg","e8-1video":"media/estilos/08-mare-de-papel/post-01-video.mp4","e8-2feed":"media/estilos/08-mare-de-papel/post-02-feed.jpg","e8-2cover":"media/estilos/08-mare-de-papel/post-02-capa.jpg","e8-2video":"media/estilos/08-mare-de-papel/post-02-video.mp4","e8-3feed":"media/estilos/08-mare-de-papel/post-03-feed.jpg","e8-3cover":"media/estilos/08-mare-de-papel/post-03-capa.jpg","e8-3video":"media/estilos/08-mare-de-papel/post-03-video.mp4","s9":"media/estilos/09-linha-direta/comparativo.jpg","s9video":"media/estilos/09-linha-direta/comparativo.mp4","e9-1feed":"media/estilos/09-linha-direta/post-01-feed.jpg","e9-1cover":"media/estilos/09-linha-direta/post-01-capa.jpg","e9-1video":"media/estilos/09-linha-direta/post-01-video.mp4","e9-2feed":"media/estilos/09-linha-direta/post-02-feed.jpg","e9-2cover":"media/estilos/09-linha-direta/post-02-capa.jpg","e9-2video":"media/estilos/09-linha-direta/post-02-video.mp4","e9-3feed":"media/estilos/09-linha-direta/post-03-feed.jpg","e9-3cover":"media/estilos/09-linha-direta/post-03-capa.jpg","e9-3video":"media/estilos/09-linha-direta/post-03-video.mp4","s10":"media/estilos/10-fase-bonus/comparativo.jpg","s10video":"media/estilos/10-fase-bonus/comparativo.mp4","e10-1feed":"media/estilos/10-fase-bonus/post-01-feed.jpg","e10-1cover":"media/estilos/10-fase-bonus/post-01-capa.jpg","e10-1video":"media/estilos/10-fase-bonus/post-01-video.mp4","e10-2feed":"media/estilos/10-fase-bonus/post-02-feed.jpg","e10-2cover":"media/estilos/10-fase-bonus/post-02-capa.jpg","e10-2video":"media/estilos/10-fase-bonus/post-02-video.mp4","e10-3feed":"media/estilos/10-fase-bonus/post-03-feed.jpg","e10-3cover":"media/estilos/10-fase-bonus/post-03-capa.jpg","e10-3video":"media/estilos/10-fase-bonus/post-03-video.mp4","s11":"media/estilos/11-bobina/comparativo.jpg","s11video":"media/estilos/11-bobina/comparativo.mp4","e11-1feed":"media/estilos/11-bobina/post-01-feed.jpg","e11-1cover":"media/estilos/11-bobina/post-01-capa.jpg","e11-1video":"media/estilos/11-bobina/post-01-video.mp4","e11-2feed":"media/estilos/11-bobina/post-02-feed.jpg","e11-2cover":"media/estilos/11-bobina/post-02-capa.jpg","e11-2video":"media/estilos/11-bobina/post-02-video.mp4","e11-3feed":"media/estilos/11-bobina/post-03-feed.jpg","e11-3cover":"media/estilos/11-bobina/post-03-capa.jpg","e11-3video":"media/estilos/11-bobina/post-03-video.mp4","s12":"media/estilos/12-contraluz/comparativo.jpg","s12video":"media/estilos/12-contraluz/comparativo.mp4","e12-1feed":"media/estilos/12-contraluz/post-01-feed.jpg","e12-1cover":"media/estilos/12-contraluz/post-01-capa.jpg","e12-1video":"media/estilos/12-contraluz/post-01-video.mp4","e12-2feed":"media/estilos/12-contraluz/post-02-feed.jpg","e12-2cover":"media/estilos/12-contraluz/post-02-capa.jpg","e12-2video":"media/estilos/12-contraluz/post-02-video.mp4","e12-3feed":"media/estilos/12-contraluz/post-03-feed.jpg","e12-3cover":"media/estilos/12-contraluz/post-03-capa.jpg","e12-3video":"media/estilos/12-contraluz/post-03-video.mp4"},"online":true}</script>
 <script>
 
 'use strict';
@@ -483,6 +685,7 @@ function media(id){
  }
  return urls[id]
 }
+for(const {id,name,desc,art} of d.examples.slice(6))styles.push([id,name,desc,art]);
 const styleSrc=i=>media(i===5?'0feed':'s'+(i+1));
 const choice=$('#choices'),zoom=$('#zoom'),video=$('#video'),still=$('#still'),manual=$('#manual');
 let day=0,mode='feed',toastTimer,restorePlay=false;
@@ -494,7 +697,7 @@ async function copyText(v,status){
  try{await navigator.clipboard.writeText(v)}catch(e){
   const t=document.createElement('textarea'),prev=document.activeElement;
   t.style.cssText='position:fixed;left:-200vw;top:0;font-size:16px';t.value=v;t.readOnly=true;
-  (document.querySelector('#prompt-modal[open]')||document.body).append(t);t.focus();t.select();t.setSelectionRange(0,v.length);
+  (document.querySelector('#prompt-modal[open]')||document.querySelector('#example[open]')||document.body).append(t);t.focus();t.select();t.setSelectionRange(0,v.length);
   let success=false;try{success=document.execCommand('copy')}catch(e){}
   t.remove();prev?.focus({preventScroll:true});
   if(!success){let target=$('#manual textarea');target.value=v;manual.showModal();target.focus();target.select();return false}
@@ -540,14 +743,16 @@ d.posts.forEach((p,i)=>{
 for(const b of all('[data-mode]'))b.onclick=()=>{mode=b.dataset.mode;preview()};
 $('#copy-caption').onclick=()=>copyText($('#caption').textContent,'Legenda copiada');
 $('#copy-alt').onclick=()=>copyText($('#alt').textContent,'Texto alternativo copiado');
-function enlarge(url,alt,name,dl,isMovie=false){
+let zoomSource;
+function enlarge(url,alt,name,dl,isMovie=false,source=video){
  $('#toast').hidden=true;
  const zimg=$('#zoom img'),zvid=$('#zoom video'),link=$('#zoom-save');
  $('#zoom-title').textContent=name;link.href=url;link.download=dl;
  zimg.hidden=isMovie;zvid.hidden=!isMovie;
- restorePlay=!video.paused;video.pause();
+ zoomSource=source;
+ restorePlay=!source.paused;source.pause();
  if(isMovie){
-  zvid.setAttribute('aria-label',alt);zvid.poster=video.poster;zvid.src=url;zvid.currentTime=video.currentTime;
+  zvid.setAttribute('aria-label',alt);zvid.poster=source.poster;zvid.src=url;zvid.currentTime=source.currentTime;
   if(restorePlay)zvid.play().catch(()=>{})
  }else{zimg.src=url;zimg.alt=alt}
  zoom.showModal()
@@ -556,10 +761,12 @@ $('#expand-post').onclick=()=>enlarge(media(day+mode),$('#alt').textContent,date
 $('#zoom-close').onclick=()=>zoom.close();
 zoom.onclick=e=>{if(e.target===zoom&&e.clientX!==0){const r=zoom.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)zoom.close()}};
 zoom.onclose=()=>{
- const v=$('#zoom video');if(comparing<0&&!v.hidden)video.currentTime=v.currentTime;
+ const v=$('#zoom video');if(zoomSource&&!v.hidden&&v.readyState)zoomSource.currentTime=v.currentTime;
  comparing=-1;gallery.hidden=true;zoom.removeAttribute('data-compare');
  const dl=$('#zoom-save');dl.title='Baixar';dl.setAttribute('aria-label','Baixar peça ampliada');
- v.pause();v.removeAttribute('src');v.load();if(restorePlay)video.play().catch(()=>{})
+ v.pause();v.removeAttribute('src');v.load();
+ if(restorePlay&&zoomSource)zoomSource.play().catch(()=>{});
+ zoomSource=null;
 };
 let comparing=-1,watch=false;
 const gallery=$('#zoom-nav');
@@ -569,7 +776,8 @@ const motionAlt=[
  'A palavra “pedido” se desdobra em contornos que voltam a se unir. A palavra “só” ganha destaque.',
  'Um avião de papel passa entre os colegas. Na folha, as linhas do pedido e uma marca de conferência aparecem.',
  'Um recorte diagonal destaca o pedido nas mãos da mulher. A frase entra em duas faixas de papel.',
- 'Pontos de luz percorrem órbitas em torno da impressora enquanto o pedido recebe o selo de conferência.'
+ 'Pontos de luz percorrem órbitas em torno da impressora enquanto o pedido recebe o selo de conferência.',
+ ...d.examples.slice(6).map(style=>style.motion)
 ];
 function prepareStyles(){
  for(const [i,item] of all('[data-save-video]').entries()){
@@ -596,21 +804,26 @@ function showSample(index,movie){
  if(!zoom.open)zoom.showModal();
  if(movie)v.play().catch(()=>{})
 }
-$('#prev-style').onclick=()=>showSample(comparing-1,watch);
-$('#next-style').onclick=()=>showSample(comparing+1,watch);
+function stepStyle(delta){
+ const visible=all('.sample:not([hidden])').map(card=>Number(card.dataset.style)-1);
+ const n=(visible.indexOf(comparing)+delta+visible.length)%visible.length;
+ showSample(visible[n],watch);
+}
+$('#prev-style').onclick=()=>stepStyle(-1);
+$('#next-style').onclick=()=>stepStyle(1);
 zoom.addEventListener('keydown',ev=>{
  if(comparing<0||ev.target.tagName==='VIDEO'||ev.ctrlKey||ev.metaKey||ev.altKey)return;
- if(ev.key==='ArrowLeft'||ev.key==='ArrowRight'){ev.preventDefault();showSample(comparing+(ev.key==='ArrowRight'?1:-1),watch)}
+ if(ev.key==='ArrowLeft'||ev.key==='ArrowRight'){ev.preventDefault();stepStyle(ev.key==='ArrowRight'?1:-1)}
 });
 styles.forEach(([id,name,desc,alt],i)=>{
  choice.add(new Option(id+' · '+name,id));
- const el=document.createElement('article');el.className='sample';
- el.innerHTML='<button class="sample-image" data-zoom="'+id+'" aria-label="Ampliar '+name+'"><img alt=""><span class="zoom-icon">'+icon('expand')+'</span></button>'+
+ const el=document.createElement('article');el.className='sample';el.dataset.style=id;
+ el.innerHTML='<button class="sample-image" data-zoom="'+id+'" aria-label="Ampliar '+name+'" aria-haspopup="dialog"><img alt="" loading="lazy" decoding="async"><span class="zoom-icon">'+icon('expand')+'</span></button>'+
  '<div class="headrow"><h2><span>'+id+'</span>'+name+'</h2><button class="prompt-trigger" data-prompt-style="'+id+'" aria-haspopup="dialog" aria-label="Ver prompt de '+name+'">'+icon('prompt-mark')+'Ver prompt</button></div><p>'+desc+'</p>'+
  '<div class="outputs"><button data-play-style="'+id+'" aria-label="Ver vídeo de '+name+'">'+icon('play-solid')+'Ver vídeo</button>'+
  '<a data-save-style="'+id+'" title="Baixar JPG" aria-label="Baixar '+name+' em JPG">'+icon('download')+'JPG</a>'+
  '<a data-save-video="'+id+'" title="Baixar MP4" aria-label="Baixar '+name+' em MP4">'+icon('download')+'MP4</a></div>';
- if(i===5)el.querySelector('p').insertAdjacentHTML('afterend','<span class="badge pick">Recomendado</span>');
+ if(i>=5)el.querySelector('.sample-image').insertAdjacentHTML('afterend','<span class="style-flag">'+(i===5?'No calendário':i===10?'Novo · Recomendado':'Novo')+'</span>');
  const im=el.querySelector('img'),stillLink=el.querySelector('[data-save-style]'),movieLink=el.querySelector('[data-save-video]');
  im.alt=alt+' '+d.posts[0].title.join(' ')+' '+d.posts[0].sub.join(' ');
  const slug=name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll(' ','-');
@@ -626,7 +839,7 @@ try{const saved=localStorage.getItem(key);if(styles.some(s=>s[0]===saved))choice
 choice.onchange=()=>{try{localStorage.setItem(key,choice.value);notify(choice.value?'Estilo salvo neste navegador':'Escolha removida')}catch(e){hint.textContent=noStore;notify('Seleção mantida só nesta página')}};
 $('#copy-styles').onclick=()=>{
  const sel=choice.options[choice.selectedIndex].textContent;
- const request=choice.value?'Aplicar escolhas. Gere a próxima versão de Semana.html para o período de '+period+'.\n\nKeyCore Tech Hub — '+sel+'.\n\nAplique essa direção aos sete posts, incluindo feed, capa e vídeo. Preserve os textos, as datas e as seis referências de estilo. Não publique nem agende nada.':'KeyCore Tech Hub — A definir. Período de '+period+'. Mantenha a proposta 06 · Órbita como referência provisória até eu escolher uma direção visual.';
+ const request=choice.value?'Aplicar escolhas. Gere a próxima versão de Semana.html para o período de '+period+'.\n\nKeyCore Tech Hub — '+sel+'.\n\nAplique essa direção aos sete posts, incluindo feed, capa e vídeo. Preserve os textos, as datas, os 12 estilos e os três exemplos de cada estilo. Não publique nem agende nada.':'KeyCore Tech Hub — A definir. Período de '+period+'. Mantenha a proposta 06 · Órbita como referência provisória até eu escolher uma direção visual.';
  copyText(request,choice.value?'Pedido copiado':'Referência provisória copiada')
 };
 const tabs=all('[role=tab]');
@@ -741,6 +954,207 @@ function makePrompt(kind,index,format,posts,styleList,fullDate) {
   ].filter(Boolean).join('\n\n');
 }
 
+// Os exemplos têm briefing próprio. O comparativo preserva a mesma frase nas 12 direções.
+function makeExamplePrompt(styleIndex,exampleIndex,format,collection){
+ const style=collection[styleIndex];
+ const compare=exampleIndex<0;
+ const post=compare?{
+   title:'Um pedido. Uma vez só.', sub:'A KeyCore conecta vendas e financeiro para evitar a digitação em dobro.',
+   art:style.art,motion:style.motion,labels:style.labels
+ }:style.posts[exampleIndex];
+ const ref=style.id+' · '+style.name+' · '+(compare?'comparação':('exemplo '+(exampleIndex+1)));
+ const exact='Texto exato da arte\n“'+post.title+'”\n“'+post.sub+'”';
+ const labels=(post.labels||[]).filter(Boolean);
+ const notes=labels.length?'\n\nInscrições no desenho\n'+(style.id==='11'?labels.slice(0,3).map((s,k)=>s+' — '+labels[k+3]).join('\n'):labels.join(' · ')):'';
+ const theme='Direção visual\n'+style.direction+'\n\nCena\n'+post.art+notes;
+ const brand='Marca e legibilidade\nUse o logotipo oficial da KeyCore Tech Hub, positivo no fundo claro e negativo no escuro. Preserve o desenho e as proporções. Use Poppins SemiBold ou Bold no título e Inter no apoio. Confira acentos e quebras na tela de um celular.';
+ const action='Animação\n'+post.motion+' Mantenha espaço para a leitura. Use camadas independentes, movimento fluido e um ciclo contínuo de seis segundos. O último quadro deve conduzir ao primeiro sem corte ou salto.';
+ const vertical='Recomponha a cena no formato vertical. Mantenha o texto entre 230 e 1580 px de altura, sem sobreposição com os controles laterais. Preserve margens e a proporção original dos elementos.';
+ const caption='Legenda de referência\n'+post.cap;
+ const copy='Redação\nEscreva dois ou três parágrafos breves em português do Brasil. Comece pelo gesto de quem trabalha nessa situação. Mostre qual registro ou decisão falta e como a KeyCore pode ajudar. Termine com uma observação ou pergunta específica. Evite depoimentos, promessas numéricas, hashtags genéricas e linguagem de anúncio.\n\nTexto alternativo\nDescreva a cena em linguagem direta e transcreva as duas frases da arte. Para o vídeo, acrescente o movimento principal.';
+ const intro=' para o Instagram da KeyCore Tech Hub em português do Brasil. Referência '+ref+'.';
+ if(format==='text')return ['Escreva uma legenda e um texto alternativo'+intro,exact,'Cena\n'+post.art+' '+post.motion,copy,caption].join('\n\n');
+ if(format==='kit')return ['Crie um post completo'+intro,exact,theme,brand,
+  'Arquivos\nExporte o feed em JPG 1080 × 1350 px (4:5), a capa em JPG 1080 × 1920 px (9:16) e o vídeo vertical em MP4 H.264 a 30 fps, 180 quadros e sem som. '+vertical,action,copy,caption].join('\n\n');
+ const output={feed:'uma arte de feed JPG de 1080 × 1350 px (4:5)',cover:'uma capa de Reel JPG de 1080 × 1920 px (9:16)',video:'um vídeo MP4 H.264 de 1080 × 1920 px (9:16), 30 fps, 180 quadros e sem áudio'}[format];
+ return ['Crie '+output+intro,exact,theme,brand,format==='feed'?'Enquadramento\nTrabalhe com margens de cerca de 85 px e entregue a composição final em 4:5.':vertical,format==='video'?action:'Use o instante mais legível da ação como referência para a imagem estática. '+post.motion].join('\n\n');
+}
+
+// Galeria de posts independentes do calendário.
+const exampleModal=$('#example'), exampleStill=$('#example-still'), exampleVideo=$('#example-video');
+const exampleModes=all('[data-example-mode]'), filters=all('[data-filter]');
+const cards=all('.sample');
+const exampleKey=(i,j)=>'e'+(i+1)+'-'+(j+1);
+let activeStyle=0,activeExample=0,exampleMode='feed';
+
+function exampleAlt(post,format){
+ return [post.art,format==='video'?post.motion:'','A arte da KeyCore Tech Hub diz “'+post.title+' '+post.sub+'”'].filter(Boolean).join(' ');
+}
+function highlightChoice(){
+ cards.forEach((card,i)=>{
+  const selected=choice.value===styles[i][0];
+  const button=card.querySelector('[data-choose]');
+  button.setAttribute('aria-pressed',String(selected));
+  button.setAttribute('aria-label',(selected?'Sua escolha, clique para remover o estilo ':'Escolher estilo ')+styles[i][1]);
+  button.querySelector('span').textContent=selected?'Sua escolha':'Escolher estilo';
+ });
+}
+choice.addEventListener('change',highlightChoice);
+$('#back-to-choice').onclick=()=>{
+ choice.scrollIntoView({block:'center'});
+ choice.focus({preventScroll:true});
+};
+cards.forEach((card,i)=>{
+ const {id,name,posts}=d.examples[i];
+ const section=document.createElement('div');
+ section.className='style-examples';
+ section.innerHTML='<div class="examples-label"><h3>3 exemplos</h3><button data-choose="'+id+'">'+icon('tick')+'<span></span></button></div>'+
+  '<div class="thumbnails" role="group"></div>';
+ section.querySelector('[data-choose]').onclick=()=>{
+  choice.value=choice.value===id?'':id;
+  choice.dispatchEvent(new Event('change'));
+ };
+ const strip=section.querySelector('.thumbnails');
+ strip.setAttribute('aria-label','Exemplos de '+name);
+ posts.forEach((post,j)=>{
+  const btn=document.createElement('button');
+  btn.dataset.example=j+1;
+  btn.dataset.style=id;
+  btn.setAttribute('aria-label','Abrir exemplo '+(j+1)+' de '+name+'. '+post.title);
+  btn.setAttribute('aria-haspopup','dialog');
+  btn.title=post.title;
+  const image=new Image();
+  image.alt='';
+  image.loading='lazy';
+  image.decoding='async';
+  image.src=media(exampleKey(i,j)+'feed');
+  btn.append(image);
+  btn.onclick=()=>showExample(i,j,'feed');
+  strip.append(btn);
+ });
+ card.append(section);
+});
+highlightChoice();
+for(const button of filters){
+ button.onclick=()=>{
+  filters.forEach(other=>other.setAttribute('aria-pressed',String(button===other)));
+  const group=button.dataset.filter;
+  cards.forEach((card,i)=>{card.hidden=group!=='all'&&group!==(i>=6?'new':'original')});
+  const count=cards.filter(card=>!card.hidden).length;
+  $('#filter-count').textContent=count+' estilos · '+count*3+' exemplos';
+ };
+}
+
+const copyTimers=new Map();
+function resetExampleCopy(button,done=false){
+ clearTimeout(copyTimers.get(button));
+ button.querySelector('span').textContent=done?'Copiado':'Copiar';
+ button.querySelector('use').setAttribute('href',done?'#tick':'#copy');
+ if(done)copyTimers.set(button,setTimeout(()=>resetExampleCopy(button),2100));
+}
+for(const part of ['caption','alt']){
+ const button=$('#example-copy-'+part);
+ button.onclick=async()=>{
+  const source=$('#example-'+part),text=source.textContent;
+  if(await copyText(text)&&source.textContent===text)resetExampleCopy(button,true);
+ };
+}
+function previewExample(format){
+ exampleMode=format;
+ const post=d.examples[activeStyle].posts[activeExample];
+ const movie=format==='video',active=$('#example-dl-'+format);
+ const alt=exampleAlt(post,format);
+ resetExampleCopy($('#example-copy-alt'));
+ $('#example-alt').textContent=alt;
+ for(const btn of exampleModes)btn.setAttribute('aria-pressed',String(btn.dataset.exampleMode===format));
+ exampleStill.hidden=movie;exampleVideo.hidden=!movie;
+ exampleVideo.pause();
+ if(movie){
+  if(exampleVideo.src!==active.href){
+   exampleVideo.poster=$('#example-dl-cover').href;
+   exampleVideo.src=active.href;
+   exampleVideo.load();
+  }
+  exampleVideo.setAttribute('aria-label',alt);
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches)exampleVideo.play().catch(()=>{});
+ }else{
+  exampleStill.src=active.href;
+  exampleStill.alt=alt;
+ }
+}
+function showExample(i,j,format){
+ const {id,name,posts}=d.examples[i];
+ activeStyle=i;
+ activeExample=(j+posts.length)%posts.length;
+ const post=posts[activeExample];
+ $('#toast').hidden=true;
+ $('#example-style').textContent=id+' · '+name;
+ $('#example-count').textContent='Exemplo '+(activeExample+1)+' de '+posts.length;
+ $('#example-title').textContent=post.title;
+ $('#example-caption').textContent=post.cap;
+ resetExampleCopy($('#example-copy-caption'));
+ const base='KeyCore_Estilo-'+id+'_Exemplo-'+(activeExample+1)+'_';
+ for(const [key,label] of Object.entries(types)){
+  const link=$('#example-dl-'+key);
+  link.href=media(exampleKey(i,activeExample)+key);
+  link.download=base+label+(key==='video'?'.mp4':'.jpg');
+ }
+ previewExample(format);
+ if(!exampleModal.open)exampleModal.showModal();
+ exampleModal.scrollTop=0;
+}
+
+for(const btn of exampleModes)btn.onclick=()=>previewExample(btn.dataset.exampleMode);
+$('#example-expand').onclick=()=>{
+ const link=$('#example-dl-'+exampleMode);
+ const heading=d.examples[activeStyle].id+' · Exemplo '+(activeExample+1)+' · '+(exampleMode==='video'?'Vídeo':types[exampleMode]);
+ enlarge(link.href,$('#example-alt').textContent,heading,link.download,exampleMode==='video',exampleVideo);
+};
+function openExamplePrompt(){
+ openPrompt('example',activeStyle,exampleMode,activeExample);
+}
+$('#try-bobina').onclick=()=>showExample(10,0,'feed');
+$('#example-prompt').onclick=openExamplePrompt;
+$('#example-prev').onclick=()=>showExample(activeStyle,activeExample-1,exampleMode);
+$('#example-next').onclick=()=>showExample(activeStyle,activeExample+1,exampleMode);
+exampleModal.addEventListener('keydown',event=>{
+ if(event.target.tagName==='VIDEO'||event.ctrlKey||event.altKey||event.metaKey)return;
+ if(['ArrowLeft','ArrowRight'].includes(event.key)){
+  event.preventDefault();
+  showExample(activeStyle,activeExample+(event.key==='ArrowLeft'?-1:1),exampleMode);
+ }
+});
+$('#example-close').onclick=()=>exampleModal.close();
+exampleModal.onclick=event=>{
+ if(event.target!==exampleModal)return;
+ const r=exampleModal.getBoundingClientRect();
+ if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)exampleModal.close();
+};
+exampleModal.onclose=()=>{
+ if(exampleModal.open)return;
+ exampleVideo.pause();
+ exampleVideo.removeAttribute('src');
+ exampleVideo.load();
+};
+
+const allCaptions=d.examples.flatMap(s=>s.posts.map((post,j)=>[
+ s.id+' · '+s.name+'  /  '+(j+1)+' de 3',post.title,post.sub,
+ '',post.cap,'','Texto alternativo',exampleAlt(post,'feed')
+].join('\n'))).join('\n\n____________________________\n\n');
+$('#dl-examples').href=URL.createObjectURL(new Blob(['\ufeff',allCaptions.replaceAll('\n','\r\n')],{type:'text/plain;charset=utf-8'}));
+
+// Atalhos estáveis para comparar as novidades ou abrir um exemplo específico.
+function readShortcut(){
+ const hash=location.hash.slice(1);
+ const match=/^estilo-(0[1-9]|1[0-2])-([1-3])$/.exec(hash);
+ if(!match&&!['estilos','novos'].includes(hash))return;
+ tabTo($('#tab-styles'));
+ $(hash==='novos'?'[data-filter="new"]':'[data-filter="all"]').click();
+ if(match)showExample(Number(match[1])-1,Number(match[2])-1,'feed');
+}
+readShortcut();
+window.addEventListener('hashchange',readShortcut);
+
 const promptModal=$('#prompt-modal'), promptField=$('#prompt-text');
 const promptModes=all('[data-prompt-mode]'), previewMovie=$('#ref-video'), previewPic=$('#ref-still');
 const referenceDownload=$('#ref-get'),copyButton=$('#prompt-copy');
@@ -778,20 +1192,21 @@ function clearCopyFeedback(){
  copyButton.querySelector('use').setAttribute('href','#copy');
 }
 function displayPrompt(format){
- const {kind,index}=currentPrompt;
- const isStyle=kind==='style',movie=format==='video',caption=format==='text';
+ const {kind,index,exampleIndex}=currentPrompt;
+ const isStyle=kind==='style',isExample=kind==='example',movie=format==='video',caption=format==='text';
  const active=caption?'feed':format;
- const label=isStyle?styles[index][0]+' · '+styles[index][1]:date(index);
- const style=isStyle?styles[index][1]:'Órbita';
- const source=isStyle?all('.sample')[index].querySelector(movie?'[data-save-video]':'[data-save-style]'):$('#dl-'+active);
+ const label=kind==='day'?date(index)+' · Órbita':'Estilo '+styles[index][0]+' · '+styles[index][1];
+ const source=isStyle?all('.sample')[index].querySelector(movie?'[data-save-video]':'[data-save-style]'):$(isExample?'#example-dl-'+active:'#dl-'+active);
  clearCopyFeedback();
  for(const btn of promptModes){
   btn.hidden=isStyle&&['cover','text'].includes(btn.dataset.promptMode);
   btn.setAttribute('aria-pressed',String(btn.dataset.promptMode===format));
  }
- $('#prompt-subject').textContent=isStyle?'Estilo '+label:label+' · '+style;
+ $('#prompt-subject').textContent=isExample?label+' · Exemplo '+(exampleIndex+1)+' de '+d.examples[index].posts.length:label;
  $('#prompt-size').textContent=({feed:'JPG · 1080 × 1350',cover:'JPG · 1080 × 1920',video:'MP4 · 1080 × 1920 · 6 s',text:'Legenda e texto alternativo'})[format];
- const content=makePrompt(kind,index,format,d.posts,styles,date(index));
+ const content=isExample||(isStyle&&index>=6)
+  ?makeExamplePrompt(index,exampleIndex,format,d.examples)
+  :makePrompt(kind,index,format,d.posts,styles,date(index));
  const lines=content.split('\n');
  promptField.replaceChildren();
  lines.forEach((line,n)=>{
@@ -806,16 +1221,18 @@ function displayPrompt(format){
  referenceDownload.download=source.download;
  $('#ref-mobile').href=source.href;$('#ref-mobile').download=source.download;
  previewPic.hidden=movie;previewMovie.hidden=!movie;previewMovie.pause();
- const alt=isStyle?all('.sample')[index].querySelector('img').alt:$('#alt').textContent;
+ const alt=isExample?exampleAlt(d.examples[index].posts[exampleIndex],format)
+  :isStyle?all('.sample')[index].querySelector('img').alt:$('#alt').textContent;
  if(movie){
-  if(isStyle)previewMovie.removeAttribute('poster');else previewMovie.poster=media(index+'cover');
+  if(isStyle)previewMovie.removeAttribute('poster');
+  else previewMovie.poster=isExample?$('#example-dl-cover').href:media(index+'cover');
   previewMovie.src=source.href;previewMovie.setAttribute('aria-label',alt);
   if(!matchMedia('(prefers-reduced-motion: reduce)').matches)previewMovie.play().catch(()=>{});
  }else{previewPic.src=source.href;previewPic.alt=alt}
 }
-function openPrompt(kind,index,format){
- currentPrompt={kind,index,format};
- const player=zoom.open?$('#zoom video'):video;
+function openPrompt(kind,index,format,exampleIndex=-1){
+ currentPrompt={kind,index,format,exampleIndex};
+ const player=zoom.open?$('#zoom video'):kind==='example'?$('#example-video'):video;
  suspendedMovie=player.paused?null:player;
  player.pause();
  $('#toast').hidden=true;
@@ -832,7 +1249,8 @@ $('#invite-continue').onclick=()=>{
 $('#prompt-day').onclick=()=>openPrompt('day',day,mode);
 all('[data-prompt-style]').forEach((btn,i)=>btn.onclick=()=>openPrompt('style',i,'feed'));
 $('#zoom-prompt').onclick=()=>{
- if(comparing>=0)openPrompt('style',comparing,watch?'video':'feed');
+ if($('#example').open)openExamplePrompt();
+ else if(comparing>=0)openPrompt('style',comparing,watch?'video':'feed');
  else openPrompt('day',day,mode)
 };
 promptModes.forEach(btn=>btn.onclick=()=>displayPrompt(btn.dataset.promptMode));

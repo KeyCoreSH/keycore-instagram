@@ -88,9 +88,9 @@
 }
 @media(max-height:500px){
  #prompt-close{top:0}
- #prompt-subject{display:none}.prompt-hd,.prompt-ft{padding-block:6px}
+ #prompt-subject{font-size:11px}.prompt-hd,.prompt-ft{padding-block:6px}
  .prompt-bar{padding-bottom:5px}
- #prompt-text{max-height:calc(94dvh - 155px)}
+ #prompt-text{max-height:calc(94dvh - 174px)}
 }
 @media(min-width:510px) and (max-height:460px){
  #prompt-invite{display:grid;grid-template-columns:auto 1fr;column-gap:9px;padding:13px 19px 6px}

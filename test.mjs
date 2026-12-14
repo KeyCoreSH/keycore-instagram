@@ -72,3 +72,46 @@ for(const [button,...expected] of [
  environment.navigator.onLine=true;events.online();
 }
 console.log('Convite, destinos, acesso offline e continuidade do formato conferidos.');
+
+const examples=JSON.parse(source('examples.json'));
+const make=runInNewContext(source('directions.js')+'\n;makeExamplePrompt');
+assert.equal(examples.length,12);
+const captions=new Set(),titles=new Set();
+for(const [i,s] of examples.entries()){
+ assert.equal(Number(s.id),i+1);
+ assert.equal(s.posts.length,3);
+ if(i<6)assert.equal(s.name,styles[i][1]);
+ else for(const format of ['feed','video']){
+  const prompt=make(i,-1,format,examples);
+  assert.ok(prompt.includes(posts[0].title.join(' ')));
+  assert.ok(prompt.includes(posts[0].sub.join(' ')));
+  assert.ok(prompt.includes(s.art));
+  assert.ok(prompt.includes(s.motion));
+  assert.ok(media['s'+(i+1)+(format==='video'?'video':'')]);
+  prompts.add(prompt);
+ }
+ for(const [j,post] of s.posts.entries()){
+  assert.ok([2,3].includes(post.cap.split('\n\n').length),post.title);
+  assert.ok(post.cap.length>120,post.title);
+  titles.add(post.title);captions.add(post.cap);
+  for(const format of ['feed','cover','video','text']){
+   const output=make(i,j,format,examples);
+   for(const field of [s.name,post.title,post.sub,post.art])assert.ok(output.includes(field),field);
+   assert.doesNotMatch(output,/undefined|NaN|TODO|\[object Object\]/);
+   assert.ok(media['e'+(i+1)+'-'+(j+1)+(format==='text'?'feed':format)]);
+   if(format==='video')assert.match(output,/180 quadros/);
+   if(format==='text')assert.ok(output.includes(post.cap));
+   if(format==='feed')assert.match(output,/1080 × 1350/);
+   if(format==='cover')assert.match(output,/1080 × 1920/);
+   prompts.add(output);
+  }
+  const kit=make(i,j,'kit',examples);
+  assert.ok(kit.includes(post.cap)&&kit.includes(post.motion));
+ }
+}
+assert.equal(titles.size,36);
+assert.equal(captions.size,36);
+assert.equal(prompts.size,196);
+assert.equal(Object.keys(media).length,152);
+assert.equal(new Set(Object.values(media)).size,152);
+console.log('12 comparativos, 36 exemplos autorais, 196 prompts e 152 mídias conferidos.');
