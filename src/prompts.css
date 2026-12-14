@@ -1,0 +1,68 @@
+.post-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px}
+.post-meta .eyebrow{margin-bottom:0}
+.prompt-trigger{color:var(--ink);font-weight:600;font-size:13px;background:rgba(113,66,232,.075);border-radius:9px;display:inline-flex;gap:7px;align-items:center;justify-content:center;min-height:36px;padding:7px 11px;white-space:nowrap}
+.prompt-trigger svg{color:var(--vio);width:17px;height:17px}
+.prompt-trigger:hover{background:rgba(113,66,232,.14)}
+.sample .pick{margin:0 0 12px;align-self:flex-start}
+.sample .headrow{gap:3px}.sample .headrow h2{gap:7px}
+#ref-mobile{display:none}
+#zoom-prompt{padding:6px 9px}
+#zoom .actions{flex-shrink:0}
+#zoom .headrow{gap:5px}
+#prompt-modal{width:min(914px,94vw);max-width:94vw;max-height:94dvh;padding:0;overflow:hidden;border-radius:18px;box-shadow:0 16px 68px rgba(14,0,42,.23)}
+#prompt-modal[open]{display:flex;flex-direction:column}
+#prompt-modal::backdrop{background:rgba(14,0,42,.57)}
+.prompt-hd,.prompt-bar,.prompt-ft{display:flex;align-items:center;justify-content:space-between;gap:14px;flex:none}
+.prompt-hd{justify-content:flex-start;padding:22px 26px 17px}
+.prompt-icon{background:rgba(113,66,232,.09);padding:12px;border-radius:14px;color:var(--vio)}
+.prompt-icon svg{width:26px;height:26px}
+#prompt-heading{font-size:23px}
+#prompt-subject,#prompt-size,.prompt-ft p{color:var(--slate);font-size:13px}
+#prompt-subject{margin-top:3px}
+#prompt-close{margin-left:auto;flex:none}
+.prompt-bar{padding:0 26px 17px}
+.prompt-bar .modes{background:var(--ice);border:0}
+#prompt-size{font-variant-numeric:tabular-nums}
+.prompt-body{display:grid;grid-template-columns:245px minmax(0,1fr);min-height:0;gap:24px;align-items:start;padding:0 26px 18px}
+.prompt-ref{display:flex;flex-direction:column;align-items:center;gap:11px;border-radius:13px;background:var(--ice);padding:14px 13px 7px}
+#ref-still,#ref-video{border-radius:9px;width:auto;height:auto;max-height:min(43dvh,378px);margin:0}
+#ref-video{aspect-ratio:9/16;height:min(43dvh,378px);background:var(--ink)}
+#ref-get{font-size:13px;padding:6px}
+#prompt-text{margin:0;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;overscroll-behavior:contain;scrollbar-gutter:stable;font:500 14.5px/1.56 Inter,sans-serif;color:var(--ink);padding:0 15px 0 1px;max-height:min(52dvh,486px);height:100%;min-height:0;outline-offset:-2px}
+#prompt-text strong{font-weight:700}
+.prompt-ft{padding:16px 26px;border-top:1px solid var(--line)}
+#prompt-copy{min-width:162px}
+.offline-file{display:flex;align-items:center;gap:10px;padding:18px 0 0;border-top:1px solid var(--line);margin-top:22px}
+.offline-file span{font-size:13px;color:var(--slate)}
+@media(max-width:1050px) and (min-width:931px),(max-width:770px) and (min-width:561px),(max-width:365px){
+ .sample .headrow h2{font-size:16px;gap:6px}.sample .prompt-trigger{padding:6px 7px;font-size:12px;gap:4px}
+}
+@media(max-width:720px),(max-height:600px){
+ .prompt-icon,.prompt-ref,#prompt-size,.prompt-ft p{display:none}
+ .prompt-hd{padding:16px 15px 12px;align-items:flex-start;gap:6px}
+ #prompt-heading{font-size:20px}
+ #prompt-subject{font-size:12px}
+ .prompt-bar{padding:0 15px 13px}
+ .prompt-bar .modes{width:100%;padding:3px}
+ .prompt-bar .modes button{flex:1;padding:9px 6px}
+ .prompt-body{display:block;min-height:0;padding:0 6px 0 16px;overflow:hidden}
+ #prompt-text{font-size:14px;line-height:1.54;max-height:min(57dvh,525px);padding:1px 10px 12px 0}
+ .prompt-ft{padding:12px 15px;gap:6px}
+ #prompt-copy{flex:1;min-width:0}
+ .prompt-ft #ref-mobile{display:flex}
+ .offline-file{flex-wrap:wrap;gap:3px}
+ #zoom-prompt span{display:none}
+ #zoom[data-compare] #zoom-save:after{content:none}
+ #zoom .headrow{padding:8px 9px 8px 13px}
+ #zoom-title{font-size:14px}
+}
+@media(max-width:420px){
+ #prompt-day{font-size:12px;padding:7px 9px}
+ .post-meta .eyebrow{font-size:13px;gap:6px}
+ #zoom .actions{gap:0}
+}
+@media(max-height:500px){
+ #prompt-subject{display:none}.prompt-hd,.prompt-ft{padding-block:6px}
+ .prompt-bar{padding-bottom:5px}
+ #prompt-text{max-height:calc(94dvh - 155px)}
+}

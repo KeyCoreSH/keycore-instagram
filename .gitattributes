@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.jpg binary
+*.mp4 binary
+*.png binary
+*.woff2 binary
+docs/Semana.html -diff -text
+docs/index.html -diff -text

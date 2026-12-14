@@ -1,0 +1,121 @@
+[
+  {
+    "title": [
+      "Um pedido.",
+      "Uma vez só."
+    ],
+    "sub": [
+      "A KeyCore conecta vendas e financeiro",
+      "para evitar a digitação em dobro."
+    ],
+    "aud": "Donos de empresas e líderes comerciais",
+    "intent": "Reconhecer o trabalho de abrir a semana conferindo o que já foi vendido.",
+    "scene": "O financeiro recebe o pedido que o comercial acabou de registrar.",
+    "feeling": "Cansaço de refazer um trabalho que já estava certo.",
+    "help": "Integração entre os sistemas de vendas e financeiro.",
+    "cap": "Antes do primeiro café, você já conferiu o pedido que fechou na sexta. Do outro lado da mesa, alguém abre o sistema financeiro e digita tudo outra vez.\n\nA KeyCore conecta os dois sistemas para que os dados da venda sigam com o pedido. Que tal usar esse tempo para ouvir o próximo cliente?",
+    "art": "Uma impressora violeta emite uma única via de um pedido. Um selo ciano traz a marca de conferido."
+  },
+  {
+    "title": [
+      "Um dígito muda",
+      "a entrega."
+    ],
+    "sub": [
+      "Ao integrar os cadastros, a KeyCore",
+      "ajuda a evitar erros na cópia do CEP."
+    ],
+    "aud": "Responsáveis pela expedição e pelo cadastro",
+    "intent": "Valorizar quem confere o endereço antes que a caixa saia.",
+    "scene": "A pessoa da expedição compara o CEP do pedido com o da etiqueta.",
+    "feeling": "Receio de enviar uma encomenda para o endereço errado.",
+    "help": "Reaproveitamento dos dados do cadastro na expedição.",
+    "cap": "Você lê o CEP na tela, confere a etiqueta e percebe dois números trocados. A caixa ainda está na sua mão. Que bom que você olhou.\n\nA KeyCore pode integrar o sistema de vendas ao da expedição para que o endereço da etiqueta venha direto do pedido. Assim, você confere o destino sem precisar copiar cada número.",
+    "art": "Uma lupa com aro violeta passa sobre uma etiqueta branca com um marcador de localização magenta."
+  },
+  {
+    "title": [
+      "Três mensagens.",
+      "Dois atrasos."
+    ],
+    "sub": [
+      "A IA agrupa os relatos por assunto.",
+      "Sua equipe decide como responder."
+    ],
+    "aud": "Gestores e equipes de atendimento",
+    "intent": "Mostrar como a triagem pode preservar o tempo de quem atende.",
+    "scene": "Quem atende agrupa dois relatos de atraso e separa uma solicitação de troca.",
+    "feeling": "Pressa para responder sem deixar uma pessoa esperando.",
+    "help": "Triagem assistida por IA com revisão da equipe.",
+    "cap": "Uma pessoa avisa que a encomenda de ontem ainda não chegou. Outra pergunta por que o pedido atrasou. A terceira quer trocar o tamanho de uma peça. Em uma fila cheia, é você quem percebe o que as duas primeiras têm em comum.\n\nA KeyCore configura agentes de IA para organizar as mensagens por assunto. Com os relatos reunidos, sua equipe pode conferir cada pedido antes de dar uma resposta.",
+    "art": "Dois balões de conversa com relógios se aproximam. Um terceiro balão mostra duas setas de troca."
+  },
+  {
+    "title": [
+      "O turno muda.",
+      "O pedido segue."
+    ],
+    "sub": [
+      "Com o histórico no pedido, quem chega",
+      "sabe o que ficou combinado."
+    ],
+    "aud": "Lideranças de operação e equipes de plantão",
+    "intent": "Reconhecer a responsabilidade de quem encerra o turno na véspera de Natal.",
+    "scene": "Antes de sair, a equipe registra uma entrega pendente e o retorno combinado.",
+    "feeling": "Alívio de saber que a próxima pessoa tem o contexto necessário.",
+    "help": "Software sob medida para acompanhar pendências e registrar o próximo passo.",
+    "cap": "Na véspera de Natal, você deixa anotado quem ainda espera uma entrega, o que já foi feito e a hora combinada para dar retorno. É um cuidado com o cliente e com quem assume o plantão.\n\nA KeyCore desenvolve sistemas sob medida para reunir essas informações no próprio pedido. Assim, a próxima pessoa sabe de onde continuar.",
+    "art": "Uma prancheta violeta reúne três itens. Um lápis marca a última tarefa com um sinal de conferência."
+  },
+  {
+    "title": [
+      "Hoje, a mesa",
+      "é outra."
+    ],
+    "sub": [
+      "A quem cuidou de cada pedido,",
+      "um Natal com tempo para estar junto."
+    ],
+    "aud": "Empresários, equipes e pessoas de plantão no Natal",
+    "intent": "Agradecer a quem cuidou das entregas e acolher diferentes horários de celebração.",
+    "scene": "Um presente chega à mesa depois de passar pelas mãos de várias pessoas.",
+    "feeling": "Orgulho pelo cuidado com uma encomenda que virou presente.",
+    "help": "Reconhecimento das pessoas que a KeyCore busca apoiar ao reduzir tarefas repetitivas.",
+    "cap": "Antes de chegar à mesa de alguém, esse presente passou por quem confirmou o endereço, separou a caixa e respondeu à pergunta sobre o prazo. Talvez uma dessas pessoas tenha sido você.\n\nA quem já pôde parar e a quem ainda está de plantão, a gente deseja tempo com as pessoas queridas, na hora em que for possível. Feliz Natal, da equipe KeyCore.",
+    "art": "Uma caixa lilás com um grande laço magenta e uma pequena estrela dourada flutua entre órbitas luminosas."
+  },
+  {
+    "title": [
+      "Toda troca tem",
+      "uma história."
+    ],
+    "sub": [
+      "A automação separa os casos de rotina.",
+      "As exceções ficam com você."
+    ],
+    "aud": "Gestores de pós-venda e responsáveis por trocas",
+    "intent": "Mostrar o valor do julgamento humano diante de uma exceção.",
+    "scene": "A equipe compara um pedido de outro tamanho com uma solicitação fora do prazo.",
+    "feeling": "Vontade de ouvir o cliente sem perder de vista as regras da loja.",
+    "help": "Automação de etapas repetitivas com encaminhamento de exceções para análise humana.",
+    "cap": "Depois do Natal, chegam dois pedidos de troca. Em um, só muda o tamanho. No outro, o cliente explica que só conseguiu abrir o presente depois do prazo. Esse merece uma conversa.\n\nVocê define quais situações precisam de revisão. A KeyCore automatiza a separação dos pedidos para que a equipe possa ouvir o cliente antes de decidir o que fazer.",
+    "art": "Duas setas curvas giram sobre uma caixa de encomenda com fita e etiqueta."
+  },
+  {
+    "title": [
+      "O que dá para",
+      "fazer uma vez só?"
+    ],
+    "sub": [
+      "No próximo café, conte à KeyCore",
+      "qual tarefa se repete na sua equipe."
+    ],
+    "aud": "Fundadores e gestores que planejam a próxima semana",
+    "intent": "Convidar a liderança a identificar uma repetição concreta para conversar com a KeyCore.",
+    "scene": "No primeiro café da segunda, o gestor pergunta ao time qual dado precisou copiar.",
+    "feeling": "Curiosidade sobre onde a equipe perde tempo sem perceber.",
+    "help": "O método da KeyCore começa ouvindo quem executa a tarefa e observando onde ela trava.",
+    "cap": "Uma pergunta para guardar até o café de amanhã. Qual foi a última informação que sua equipe precisou digitar duas vezes?\n\nVale ouvir quem copia o endereço, quem lança a venda ou quem monta o relatório. Peça que mostre o caminho de um único pedido.\n\nÉ assim que começa um café com a KeyCore. Se quiser conversar, traga esse exemplo.",
+    "art": "Fios de vapor sobem de uma xícara branca de café sobre um pires violeta."
+  }
+]

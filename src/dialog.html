@@ -1,0 +1,26 @@
+<dialog id="prompt-modal" aria-labelledby="prompt-heading" aria-describedby="prompt-subject">
+  <div class="prompt-hd">
+    <div class="prompt-icon"><svg aria-hidden="true"><use href="#prompt-mark"/></svg></div>
+    <div><h2 id="prompt-heading">Prompt de criação</h2><p id="prompt-subject"></p></div>
+    <button id="prompt-close" class="ico" aria-label="Fechar prompt" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+  </div>
+  <div class="prompt-bar">
+    <div class="modes" role="group" aria-label="Tipo de prompt">
+      <button data-prompt-mode="feed">Feed</button><button data-prompt-mode="cover">Capa</button>
+      <button data-prompt-mode="video">Vídeo</button><button data-prompt-mode="text">Texto</button>
+    </div>
+    <span id="prompt-size"></span>
+  </div>
+  <div class="prompt-body">
+    <aside class="prompt-ref">
+      <img id="ref-still" alt=""><video id="ref-video" muted loop playsinline controls preload="none" hidden></video>
+      <a id="ref-get" class="secondary" download><svg aria-hidden="true"><use href="#download"/></svg>Baixar referência</a>
+    </aside>
+    <pre id="prompt-text" tabindex="0" aria-label="Prompt para copiar" lang="pt-BR"></pre>
+  </div>
+  <div class="prompt-ft">
+    <p>Para se aproximar da arte, anexe a referência ao usar o prompt.</p>
+    <a class="copy" id="ref-mobile" download aria-label="Baixar referência"><svg aria-hidden="true"><use href="#download"/></svg>Referência</a>
+    <button class="btn" id="prompt-copy"><svg aria-hidden="true"><use href="#copy"/></svg><span aria-live="polite">Copiar prompt</span></button>
+  </div>
+</dialog>
