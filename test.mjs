@@ -31,6 +31,9 @@ console.log('40 prompts distintos e suas referências conferidos.');
 
 // A abertura só deve preparar o convite. A pessoa decide quando ver o prompt.
 const dialog=source('dialog.html');
+assert.match(dialog,/Entrar no grupo do WhatsApp/);
+assert.doesNotMatch(dialog,/envie a mensagem|solicitar entrada/i);
+const groupInvite='https://chat.whatsapp.com/EgJibgtfIbi2G3pxiiOZVE?mode=gi_t';
 assert.match(dialog,/<div id="prompt-content" hidden>/);
 for(const id of ['invite-join','invite-library']){
  assert.match(dialog,new RegExp('<a id="'+id+'"[^>]*target="_blank" rel="noopener noreferrer"'));
@@ -59,7 +62,7 @@ for(const [button,...expected] of [
  assert.equal(element('#prompt-invite').hidden,false);
  assert.equal(element('#prompt-content').hidden,true);
  assert.equal(displayed.length,0);
- assert.equal(element('#invite-join').href,'https://wa.me/5581983643267?text='+encodeURIComponent('Olá, KeyCore! Gostaria de solicitar entrada na comunidade Prompts na Prática.'));
+ assert.equal(element('#invite-join').href,groupInvite);
  assert.equal(element('#invite-library').href,'https://keycore.com.br/community/prompts');
  environment.navigator.onLine=false;events.offline();
  assert.equal(element('#invite-join').href,undefined);
@@ -70,6 +73,9 @@ for(const [button,...expected] of [
  assert.equal(element('#prompt-content').hidden,false);
  assert.equal(element('#prompt-invite').hidden,true);
  environment.navigator.onLine=true;events.online();
+ assert.equal(element('#invite-join').href,groupInvite);
+ assert.equal(element('#invite-join')['aria-disabled'],undefined);
+ assert.equal(element('#invite-offline').hidden,true);
 }
 console.log('Convite, destinos, acesso offline e continuidade do formato conferidos.');
 

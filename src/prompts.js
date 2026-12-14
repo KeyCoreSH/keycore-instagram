@@ -2,7 +2,7 @@ const promptModal=$('#prompt-modal'), promptField=$('#prompt-text');
 const promptModes=all('[data-prompt-mode]'), previewMovie=$('#ref-video'), previewPic=$('#ref-still');
 const referenceDownload=$('#ref-get'),copyButton=$('#prompt-copy');
 const invitation=$('#prompt-invite'), promptContent=$('#prompt-content'), promptClose=$('#prompt-close');
-const joinURL='https://wa.me/5581983643267?text='+encodeURIComponent('Olá, KeyCore! Gostaria de solicitar entrada na comunidade Prompts na Prática.');
+const joinURL='https://chat.whatsapp.com/EgJibgtfIbi2G3pxiiOZVE?mode=gi_t';
 const libraryURL='https://keycore.com.br/community/prompts';
 let currentPrompt, suspendedMovie,feedbackTimer;
 

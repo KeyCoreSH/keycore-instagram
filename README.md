@@ -14,7 +14,7 @@ A campanha de 21 a 27 de dezembro de 2026 continua com sete publicações. A gal
 
 ## Prompts na Prática
 
-Antes de cada prompt há um convite. **Solicitar entrada pelo WhatsApp** abre uma mensagem para a equipe da KeyCore. O visitante escolhe se deseja enviá-la e pode continuar por **Ver prompt**. Sem conexão, os links externos ficam desativados e as instruções de criação continuam acessíveis no arquivo portátil.
+Antes de cada prompt há um convite. **Entrar no grupo do WhatsApp** abre o convite do Prompts na Prática. A pessoa decide no WhatsApp se quer participar. **Ver prompt** continua disponível para todos. Sem conexão, os links externos ficam desativados e as instruções de criação continuam acessíveis no arquivo portátil.
 
 São 196 prompts na galeria e no calendário. Para aproximar o resultado da referência, anexe a mídia e o logotipo adequado ao fundo. A reprodução varia conforme a ferramenta. Não há publicação automática no Instagram.
 
