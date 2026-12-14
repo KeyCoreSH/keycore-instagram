@@ -607,11 +607,11 @@ body:has(dialog[open]){overflow:hidden}
     </div>
     <h2 id="invite-heading" tabindex="-1" autofocus>Prompts na Prática</h2>
     <div class="bars" aria-hidden="true"></div>
-    <p id="invite-description">Quer trocar ideias sobre como criar conteúdo com IA? Para pedir entrada na comunidade, abra o WhatsApp e <strong>envie a mensagem</strong> que preparamos.</p>
+    <p id="invite-description">No <strong>grupo da KeyCore</strong>, você pode trocar dicas de prompts, mostrar o que criou e descobrir como outras pessoas chegaram aos seus resultados.</p>
     <p id="invite-offline" role="status" hidden>Sem conexão. Você pode ver e copiar o prompt agora. O WhatsApp e a biblioteca precisam de internet.</p>
     <a id="invite-join" class="btn" target="_blank" rel="noopener noreferrer">
       <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 11.5a9 9 0 0 1-9.5 9A10 10 0 0 1 7 19.4L2 21l1.55-5A9.5 9.5 0 1 1 21 11.5Z"/><path d="M7.5 10h9m-9 4h5"/></svg>
-      Solicitar entrada pelo WhatsApp
+      Entrar no grupo do WhatsApp
     </a>
     <button id="invite-continue" class="copy"><svg aria-hidden="true"><use href="#prompt-mark"/></svg>Ver prompt</button>
     <a id="invite-library" class="secondary" target="_blank" rel="noopener noreferrer">
@@ -1159,7 +1159,7 @@ const promptModal=$('#prompt-modal'), promptField=$('#prompt-text');
 const promptModes=all('[data-prompt-mode]'), previewMovie=$('#ref-video'), previewPic=$('#ref-still');
 const referenceDownload=$('#ref-get'),copyButton=$('#prompt-copy');
 const invitation=$('#prompt-invite'), promptContent=$('#prompt-content'), promptClose=$('#prompt-close');
-const joinURL='https://wa.me/5581983643267?text='+encodeURIComponent('Olá, KeyCore! Gostaria de solicitar entrada na comunidade Prompts na Prática.');
+const joinURL='https://chat.whatsapp.com/EgJibgtfIbi2G3pxiiOZVE?mode=gi_t';
 const libraryURL='https://keycore.com.br/community/prompts';
 let currentPrompt, suspendedMovie,feedbackTimer;
 
