@@ -19,7 +19,25 @@
 #prompt-heading{font-size:23px}
 #prompt-subject,#prompt-size,.prompt-ft p{color:var(--slate);font-size:13px}
 #prompt-subject{margin-top:3px}
-#prompt-close{margin-left:auto;flex:none}
+#prompt-content{display:contents}
+#prompt-close{position:absolute;top:22px;right:22px}
+.prompt-hd{padding-right:70px}
+#invite-heading:focus,#prompt-heading:focus{outline:none}
+#prompt-modal:has(#prompt-invite:not([hidden])){width:min(486px,94vw);overflow-y:auto;overscroll-behavior:contain}
+#prompt-invite{padding:30px 32px 21px;text-align:left}
+.invite-label{display:flex;align-items:center;gap:8px;color:var(--vio);font-size:14px;font-weight:600;margin-right:36px}
+.invite-label svg{width:21px;height:21px}
+#invite-heading{font-size:clamp(23px,5.8vw,30px);margin-top:21px}
+#prompt-invite .bars{margin:13px 0 18px}
+#invite-description{font-size:15px;line-height:1.58;color:var(--slate)}
+#invite-description strong{color:var(--ink);font-weight:600}
+#invite-offline{margin-top:13px;border-radius:9px;background:var(--ice);font-size:13px;padding:10px 12px}
+#prompt-invite .btn,#prompt-invite .copy,#prompt-invite .secondary{width:100%;min-height:46px;font-size:14px;white-space:normal;text-align:center}
+#invite-join{margin-top:23px}
+#invite-continue{margin-top:10px}
+#prompt-invite .secondary{margin-top:7px;font-size:13px;color:var(--vio)}
+#invite-library:hover{text-decoration:underline;text-underline-offset:3px}
+#prompt-invite [aria-disabled=true]{background:var(--ice);color:var(--slate);cursor:default;text-decoration:none}
 .prompt-bar{padding:0 26px 17px}
 .prompt-bar .modes{background:var(--ice);border:0}
 #prompt-size{font-variant-numeric:tabular-nums}
@@ -39,7 +57,10 @@
 }
 @media(max-width:720px),(max-height:600px){
  .prompt-icon,.prompt-ref,#prompt-size,.prompt-ft p{display:none}
- .prompt-hd{padding:16px 15px 12px;align-items:flex-start;gap:6px}
+ #prompt-close{top:10px;right:10px}
+ .prompt-hd{padding:16px 54px 12px 15px;align-items:flex-start;gap:6px}
+ #prompt-invite{padding:21px 20px 13px}
+ #prompt-invite .btn{padding-inline:9px}
  #prompt-heading{font-size:20px}
  #prompt-subject{font-size:12px}
  .prompt-bar{padding:0 15px 13px}
@@ -61,8 +82,23 @@
  .post-meta .eyebrow{font-size:13px;gap:6px}
  #zoom .actions{gap:0}
 }
+@media(max-width:365px){
+ #prompt-invite .btn,#prompt-invite .copy{font-size:13px}
+ #invite-join svg{display:none}
+}
 @media(max-height:500px){
+ #prompt-close{top:0}
  #prompt-subject{display:none}.prompt-hd,.prompt-ft{padding-block:6px}
  .prompt-bar{padding-bottom:5px}
  #prompt-text{max-height:calc(94dvh - 155px)}
+}
+@media(min-width:510px) and (max-height:460px){
+ #prompt-invite{display:grid;grid-template-columns:auto 1fr;column-gap:9px;padding:13px 19px 6px}
+ #prompt-invite>*{grid-column:1/-1}
+ #invite-heading{font-size:23px;margin-top:8px}
+ #prompt-invite .bars{margin:7px 0 10px}
+ #invite-description{font-size:14px}
+ #invite-offline{font-size:12px;margin-top:6px;padding:5px 9px}
+ #invite-join,#invite-continue{grid-column:auto;margin-top:12px}
+ #prompt-invite .secondary{margin-top:0;min-height:37px}
 }

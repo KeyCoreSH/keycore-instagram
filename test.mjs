@@ -28,3 +28,47 @@ for(const kind of ['day','style']){
 }
 assert.equal(prompts.size,40);
 console.log('40 prompts distintos e suas referências conferidos.');
+
+// A abertura só deve preparar o convite. A pessoa decide quando ver o prompt.
+const dialog=source('dialog.html');
+assert.match(dialog,/<div id="prompt-content" hidden>/);
+for(const id of ['invite-join','invite-library']){
+ assert.match(dialog,new RegExp('<a id="'+id+'"[^>]*target="_blank" rel="noopener noreferrer"'));
+}
+const fields=new Map(),events={};
+function element(selector){
+ if(!fields.has(selector))fields.set(selector,{
+  setAttribute(key,value){this[key]=value},removeAttribute(key){delete this[key]},
+  showModal(){this.open=true},focus(){},pause(){}
+ });
+ return fields.get(selector);
+}
+const displayed=[];
+const environment={
+ $:element,all:selector=>selector==='[data-prompt-style]'?styles.map((_,i)=>element('style'+i)):[],
+ window:{addEventListener:(name,fn)=>{events[name]=fn}},navigator:{onLine:true},
+ video:{paused:true,pause(){}},zoom:{open:false},day:3,mode:'cover',comparing:4,watch:true,
+ record:(kind,index,format)=>displayed.push([kind,index,format])
+};
+runInNewContext(source('prompts.js')+'\ndisplayPrompt=format=>record(currentPrompt.kind,currentPrompt.index,format)',environment);
+for(const [button,...expected] of [
+ ['#prompt-day','day',3,'cover'],['style1','style',1,'feed'],['#zoom-prompt','style',4,'video']
+]){
+ environment.zoom.open=button==='#zoom-prompt';
+ element(button).onclick();
+ assert.equal(element('#prompt-invite').hidden,false);
+ assert.equal(element('#prompt-content').hidden,true);
+ assert.equal(displayed.length,0);
+ assert.equal(element('#invite-join').href,'https://wa.me/5581983643267?text='+encodeURIComponent('Olá, KeyCore! Gostaria de solicitar entrada na comunidade Prompts na Prática.'));
+ assert.equal(element('#invite-library').href,'https://keycore.com.br/community/prompts');
+ environment.navigator.onLine=false;events.offline();
+ assert.equal(element('#invite-join').href,undefined);
+ assert.equal(element('#invite-library').href,undefined);
+ assert.equal(element('#invite-offline').hidden,false);
+ element('#invite-continue').onclick();
+ assert.deepEqual(displayed.pop(),expected);
+ assert.equal(element('#prompt-content').hidden,false);
+ assert.equal(element('#prompt-invite').hidden,true);
+ environment.navigator.onLine=true;events.online();
+}
+console.log('Convite, destinos, acesso offline e continuidade do formato conferidos.');

@@ -1,8 +1,28 @@
-<dialog id="prompt-modal" aria-labelledby="prompt-heading" aria-describedby="prompt-subject">
+<dialog id="prompt-modal" aria-labelledby="invite-heading" aria-describedby="invite-description">
+  <section id="prompt-invite">
+    <div class="invite-label">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="8" cy="8" r="3.5"/><path d="M1.5 20v-1a6.5 5 0 0 1 13 0v1M15 5a3 3 0 0 1 0 6m2 3a5.5 4 0 0 1 5 4v1"/></svg>
+      Comunidade KeyCore
+    </div>
+    <h2 id="invite-heading" tabindex="-1" autofocus>Prompts na Prática</h2>
+    <div class="bars" aria-hidden="true"></div>
+    <p id="invite-description">Quer trocar ideias sobre como criar conteúdo com IA? Para pedir entrada na comunidade, abra o WhatsApp e <strong>envie a mensagem</strong> que preparamos.</p>
+    <p id="invite-offline" role="status" hidden>Sem conexão. Você pode ver e copiar o prompt agora. O WhatsApp e a biblioteca precisam de internet.</p>
+    <a id="invite-join" class="btn" target="_blank" rel="noopener noreferrer">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 11.5a9 9 0 0 1-9.5 9A10 10 0 0 1 7 19.4L2 21l1.55-5A9.5 9.5 0 1 1 21 11.5Z"/><path d="M7.5 10h9m-9 4h5"/></svg>
+      Solicitar entrada pelo WhatsApp
+    </a>
+    <button id="invite-continue" class="copy"><svg aria-hidden="true"><use href="#prompt-mark"/></svg>Ver prompt</button>
+    <a id="invite-library" class="secondary" target="_blank" rel="noopener noreferrer">
+      Explorar a biblioteca de prompts
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg>
+    </a>
+  </section>
+  <button id="prompt-close" class="ico" aria-label="Fechar convite"><svg aria-hidden="true"><use href="#close"/></svg></button>
+  <div id="prompt-content" hidden>
   <div class="prompt-hd">
     <div class="prompt-icon"><svg aria-hidden="true"><use href="#prompt-mark"/></svg></div>
-    <div><h2 id="prompt-heading">Prompt de criação</h2><p id="prompt-subject"></p></div>
-    <button id="prompt-close" class="ico" aria-label="Fechar prompt" autofocus><svg aria-hidden="true"><use href="#close"/></svg></button>
+    <div><h2 id="prompt-heading" tabindex="-1">Prompt de criação</h2><p id="prompt-subject"></p></div>
   </div>
   <div class="prompt-bar">
     <div class="modes" role="group" aria-label="Tipo de prompt">
@@ -22,5 +42,6 @@
     <p>Para se aproximar da arte, anexe a referência ao usar o prompt.</p>
     <a class="copy" id="ref-mobile" download aria-label="Baixar referência"><svg aria-hidden="true"><use href="#download"/></svg>Referência</a>
     <button class="btn" id="prompt-copy"><svg aria-hidden="true"><use href="#copy"/></svg><span aria-live="polite">Copiar prompt</span></button>
+  </div>
   </div>
 </dialog>
