@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: blob:; media-src 'self' data: blob:; style-src 'unsafe-inline'; font-src data:; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<meta name="description" content="Sete posts da KeyCore Tech Hub para a semana de 21 a 27 de dezembro de 2026. Compare seis direções visuais, veja os vídeos e copie os prompts de criação.">
+<meta name="description" content="Sete posts da KeyCore Tech Hub para a semana de 21 a 27 de dezembro de 2026. Compare 12 estilos, explore mais 36 exemplos e copie os prompts de criação.">
 <title>21 a 27 de dezembro de 2026 · Instagram | KeyCore Tech Hub</title>
 <style>
 {{CSS}}
@@ -89,19 +89,84 @@
 </section>
 <section id="styles" role="tabpanel" aria-labelledby="tab-styles" hidden>
 <div class="style-intro">
-<div><h1>Seis direções visuais</h1>
-<p>Compare a mesma mensagem em seis artes de feed e seis vídeos verticais de 6 segundos. Para a KeyCore, recomendo <strong>06 · Órbita</strong> porque o movimento de objetos do dia a dia mostra como o pedido passa de uma equipe para outra.</p></div>
+<div><h1>12 direções visuais</h1>
+<p>Compare as versões de <strong>“Um pedido. Uma vez só.”</strong> e abra as miniaturas para ver outros três posts em cada estilo.</p>
+<p>Para explicar o custo do retrabalho, recomendo testar <button id="try-bobina" aria-haspopup="dialog" aria-label="Abrir o primeiro exemplo de 11 · Bobina">11 · Bobina</button>. O recibo mostra como os minutos de uma tarefa repetida se somam ao longo da semana.</p></div>
 <div class="choose">
 <label for="choices">Sua escolha para a KeyCore Tech Hub</label>
 <div class="selectrow"><div class="sel"><select id="choices" aria-describedby="hint"><option value="">A definir</option></select><svg aria-hidden="true"><use href="#chev"/></svg></div>
 <button id="copy-styles" class="btn"><svg aria-hidden="true"><use href="#copy"/></svg>Copiar escolhas</button></div>
-<p id="hint">A escolha fica salva neste navegador. Copie e envie o pedido para gerar a próxima versão. As peças desta semana continuam em Órbita.</p>
+<p id="hint">A escolha fica salva neste navegador. Copie e envie o pedido para gerar a próxima versão. A referência provisória do calendário continua sendo <strong>06 · Órbita</strong>.</p>
 </div>
+</div>
+<div class="style-browser">
+  <div class="modes" role="group" aria-label="Filtrar estilos">
+    <button data-filter="all" aria-pressed="true" aria-controls="samples">Todos <span>12</span></button>
+    <button data-filter="new" aria-pressed="false" aria-controls="samples">Novos <span>07–12</span></button>
+    <button data-filter="original" aria-pressed="false" aria-controls="samples">Originais <span>01–06</span></button>
+  </div>
+  <span id="filter-count" role="status">12 estilos · 36 exemplos</span>
 </div>
 <div class="grid" id="samples"></div>
+<div class="gallery-actions"><a id="dl-examples" download="KeyCore-36-Legendas.txt" class="secondary"><svg aria-hidden="true"><use href="#download"/></svg>Baixar as 36 legendas</a>
+<button id="back-to-choice" class="secondary"><svg aria-hidden="true"><use href="#chev"/></svg>Voltar à escolha de estilo</button></div>
 </section>
 {{OFFLINE}}
 </main>
+<dialog id="example" aria-labelledby="example-style example-count" aria-describedby="example-title">
+  <div class="example-hd">
+    <h2 id="example-style"></h2>
+    <div class="example-nav" role="group" aria-label="Outros exemplos deste estilo">
+      <button id="example-prev" class="ico" aria-label="Exemplo anterior"><svg aria-hidden="true"><use href="#chev"/></svg></button>
+      <span id="example-count" aria-live="polite"></span>
+      <button id="example-next" class="ico" aria-label="Próximo exemplo"><svg aria-hidden="true"><use href="#chev"/></svg></button>
+    </div>
+    <button id="example-close" class="ico" autofocus aria-label="Fechar exemplo"><svg aria-hidden="true"><use href="#close"/></svg></button>
+  </div>
+  <div class="example-body">
+    <div class="stage">
+      <div class="tools">
+        <div class="modes" role="group" aria-label="Formato do exemplo">
+          <button data-example-mode="feed"><svg aria-hidden="true"><use href="#feed"/></svg>Feed</button>
+          <button data-example-mode="cover"><svg aria-hidden="true"><use href="#cover"/></svg>Capa</button>
+          <button data-example-mode="video"><svg aria-hidden="true"><use href="#player"/></svg>Vídeo</button>
+        </div>
+        <button id="example-expand" class="ico" aria-label="Ampliar exemplo" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#expand"/></svg></button>
+      </div>
+      <div class="example-frame">
+        <img id="example-still" alt=""><video id="example-video" muted loop controls playsinline preload="none" hidden></video>
+      </div>
+    </div>
+    <div class="example-info">
+      <div class="post-meta">
+        <div class="eyebrow"><svg aria-hidden="true"><use href="#insta"/></svg>KeyCore Tech Hub</div>
+        <button id="example-prompt" class="prompt-trigger" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#prompt-mark"/></svg>Ver prompt</button>
+      </div>
+      <h2 id="example-title"></h2>
+      <div class="bars" aria-hidden="true"></div>
+      <div class="headrow">
+        <h3>Legenda</h3>
+        <button id="example-copy-caption" class="copy" aria-label="Copiar legenda"><svg aria-hidden="true"><use href="#copy"/></svg><span aria-live="polite">Copiar</span></button>
+      </div>
+      <p id="example-caption"></p>
+      <div class="block">
+        <div class="headrow">
+          <h3>Texto alternativo</h3>
+          <button id="example-copy-alt" class="copy" aria-label="Copiar texto alternativo"><svg aria-hidden="true"><use href="#copy"/></svg><span aria-live="polite">Copiar</span></button>
+        </div>
+        <p id="example-alt"></p>
+      </div>
+      <div class="block">
+        <h3>Baixar peças</h3>
+        <div class="assets">
+          <a id="example-dl-feed" class="get" download><span>Feed<svg aria-hidden="true"><use href="#download"/></svg></span><small>JPG · 1080 × 1350</small></a>
+          <a id="example-dl-cover" class="get" download><span>Capa<svg aria-hidden="true"><use href="#download"/></svg></span><small>JPG · 1080 × 1920</small></a>
+          <a id="example-dl-video" class="get" download><span>Vídeo<svg aria-hidden="true"><use href="#download"/></svg></span><small>MP4 · 1080 × 1920</small></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</dialog>
 {{DIALOG}}
 <dialog id="zoom" aria-labelledby="zoom-title">
 <div class="headrow"><h2 id="zoom-title" aria-live="polite"></h2><div class="actions"><button class="prompt-trigger" id="zoom-prompt" aria-label="Ver prompt da peça ampliada" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#prompt-mark"/></svg><span>Prompt</span></button><a id="zoom-save" class="ico" download aria-label="Baixar peça ampliada" title="Baixar"><svg aria-hidden="true"><use href="#download"/></svg></a><button class="ico" id="zoom-close" aria-label="Fechar"><svg aria-hidden="true"><use href="#close"/></svg></button></div></div>

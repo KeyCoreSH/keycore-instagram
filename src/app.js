@@ -26,6 +26,7 @@ function media(id){
  }
  return urls[id]
 }
+for(const {id,name,desc,art} of d.examples.slice(6))styles.push([id,name,desc,art]);
 const styleSrc=i=>media(i===5?'0feed':'s'+(i+1));
 const choice=$('#choices'),zoom=$('#zoom'),video=$('#video'),still=$('#still'),manual=$('#manual');
 let day=0,mode='feed',toastTimer,restorePlay=false;
@@ -37,7 +38,7 @@ async function copyText(v,status){
  try{await navigator.clipboard.writeText(v)}catch(e){
   const t=document.createElement('textarea'),prev=document.activeElement;
   t.style.cssText='position:fixed;left:-200vw;top:0;font-size:16px';t.value=v;t.readOnly=true;
-  (document.querySelector('#prompt-modal[open]')||document.body).append(t);t.focus();t.select();t.setSelectionRange(0,v.length);
+  (document.querySelector('#prompt-modal[open]')||document.querySelector('#example[open]')||document.body).append(t);t.focus();t.select();t.setSelectionRange(0,v.length);
   let success=false;try{success=document.execCommand('copy')}catch(e){}
   t.remove();prev?.focus({preventScroll:true});
   if(!success){let target=$('#manual textarea');target.value=v;manual.showModal();target.focus();target.select();return false}
@@ -83,14 +84,16 @@ d.posts.forEach((p,i)=>{
 for(const b of all('[data-mode]'))b.onclick=()=>{mode=b.dataset.mode;preview()};
 $('#copy-caption').onclick=()=>copyText($('#caption').textContent,'Legenda copiada');
 $('#copy-alt').onclick=()=>copyText($('#alt').textContent,'Texto alternativo copiado');
-function enlarge(url,alt,name,dl,isMovie=false){
+let zoomSource;
+function enlarge(url,alt,name,dl,isMovie=false,source=video){
  $('#toast').hidden=true;
  const zimg=$('#zoom img'),zvid=$('#zoom video'),link=$('#zoom-save');
  $('#zoom-title').textContent=name;link.href=url;link.download=dl;
  zimg.hidden=isMovie;zvid.hidden=!isMovie;
- restorePlay=!video.paused;video.pause();
+ zoomSource=source;
+ restorePlay=!source.paused;source.pause();
  if(isMovie){
-  zvid.setAttribute('aria-label',alt);zvid.poster=video.poster;zvid.src=url;zvid.currentTime=video.currentTime;
+  zvid.setAttribute('aria-label',alt);zvid.poster=source.poster;zvid.src=url;zvid.currentTime=source.currentTime;
   if(restorePlay)zvid.play().catch(()=>{})
  }else{zimg.src=url;zimg.alt=alt}
  zoom.showModal()
@@ -99,10 +102,12 @@ $('#expand-post').onclick=()=>enlarge(media(day+mode),$('#alt').textContent,date
 $('#zoom-close').onclick=()=>zoom.close();
 zoom.onclick=e=>{if(e.target===zoom&&e.clientX!==0){const r=zoom.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)zoom.close()}};
 zoom.onclose=()=>{
- const v=$('#zoom video');if(comparing<0&&!v.hidden)video.currentTime=v.currentTime;
+ const v=$('#zoom video');if(zoomSource&&!v.hidden&&v.readyState)zoomSource.currentTime=v.currentTime;
  comparing=-1;gallery.hidden=true;zoom.removeAttribute('data-compare');
  const dl=$('#zoom-save');dl.title='Baixar';dl.setAttribute('aria-label','Baixar peça ampliada');
- v.pause();v.removeAttribute('src');v.load();if(restorePlay)video.play().catch(()=>{})
+ v.pause();v.removeAttribute('src');v.load();
+ if(restorePlay&&zoomSource)zoomSource.play().catch(()=>{});
+ zoomSource=null;
 };
 let comparing=-1,watch=false;
 const gallery=$('#zoom-nav');
@@ -112,7 +117,8 @@ const motionAlt=[
  'A palavra “pedido” se desdobra em contornos que voltam a se unir. A palavra “só” ganha destaque.',
  'Um avião de papel passa entre os colegas. Na folha, as linhas do pedido e uma marca de conferência aparecem.',
  'Um recorte diagonal destaca o pedido nas mãos da mulher. A frase entra em duas faixas de papel.',
- 'Pontos de luz percorrem órbitas em torno da impressora enquanto o pedido recebe o selo de conferência.'
+ 'Pontos de luz percorrem órbitas em torno da impressora enquanto o pedido recebe o selo de conferência.',
+ ...d.examples.slice(6).map(style=>style.motion)
 ];
 function prepareStyles(){
  for(const [i,item] of all('[data-save-video]').entries()){
@@ -139,21 +145,26 @@ function showSample(index,movie){
  if(!zoom.open)zoom.showModal();
  if(movie)v.play().catch(()=>{})
 }
-$('#prev-style').onclick=()=>showSample(comparing-1,watch);
-$('#next-style').onclick=()=>showSample(comparing+1,watch);
+function stepStyle(delta){
+ const visible=all('.sample:not([hidden])').map(card=>Number(card.dataset.style)-1);
+ const n=(visible.indexOf(comparing)+delta+visible.length)%visible.length;
+ showSample(visible[n],watch);
+}
+$('#prev-style').onclick=()=>stepStyle(-1);
+$('#next-style').onclick=()=>stepStyle(1);
 zoom.addEventListener('keydown',ev=>{
  if(comparing<0||ev.target.tagName==='VIDEO'||ev.ctrlKey||ev.metaKey||ev.altKey)return;
- if(ev.key==='ArrowLeft'||ev.key==='ArrowRight'){ev.preventDefault();showSample(comparing+(ev.key==='ArrowRight'?1:-1),watch)}
+ if(ev.key==='ArrowLeft'||ev.key==='ArrowRight'){ev.preventDefault();stepStyle(ev.key==='ArrowRight'?1:-1)}
 });
 styles.forEach(([id,name,desc,alt],i)=>{
  choice.add(new Option(id+' · '+name,id));
- const el=document.createElement('article');el.className='sample';
- el.innerHTML='<button class="sample-image" data-zoom="'+id+'" aria-label="Ampliar '+name+'"><img alt=""><span class="zoom-icon">'+icon('expand')+'</span></button>'+
+ const el=document.createElement('article');el.className='sample';el.dataset.style=id;
+ el.innerHTML='<button class="sample-image" data-zoom="'+id+'" aria-label="Ampliar '+name+'" aria-haspopup="dialog"><img alt="" loading="lazy" decoding="async"><span class="zoom-icon">'+icon('expand')+'</span></button>'+
  '<div class="headrow"><h2><span>'+id+'</span>'+name+'</h2><button class="prompt-trigger" data-prompt-style="'+id+'" aria-haspopup="dialog" aria-label="Ver prompt de '+name+'">'+icon('prompt-mark')+'Ver prompt</button></div><p>'+desc+'</p>'+
  '<div class="outputs"><button data-play-style="'+id+'" aria-label="Ver vídeo de '+name+'">'+icon('play-solid')+'Ver vídeo</button>'+
  '<a data-save-style="'+id+'" title="Baixar JPG" aria-label="Baixar '+name+' em JPG">'+icon('download')+'JPG</a>'+
  '<a data-save-video="'+id+'" title="Baixar MP4" aria-label="Baixar '+name+' em MP4">'+icon('download')+'MP4</a></div>';
- if(i===5)el.querySelector('p').insertAdjacentHTML('afterend','<span class="badge pick">Recomendado</span>');
+ if(i>=5)el.querySelector('.sample-image').insertAdjacentHTML('afterend','<span class="style-flag">'+(i===5?'No calendário':i===10?'Novo · Recomendado':'Novo')+'</span>');
  const im=el.querySelector('img'),stillLink=el.querySelector('[data-save-style]'),movieLink=el.querySelector('[data-save-video]');
  im.alt=alt+' '+d.posts[0].title.join(' ')+' '+d.posts[0].sub.join(' ');
  const slug=name.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll(' ','-');
@@ -169,7 +180,7 @@ try{const saved=localStorage.getItem(key);if(styles.some(s=>s[0]===saved))choice
 choice.onchange=()=>{try{localStorage.setItem(key,choice.value);notify(choice.value?'Estilo salvo neste navegador':'Escolha removida')}catch(e){hint.textContent=noStore;notify('Seleção mantida só nesta página')}};
 $('#copy-styles').onclick=()=>{
  const sel=choice.options[choice.selectedIndex].textContent;
- const request=choice.value?'Aplicar escolhas. Gere a próxima versão de Semana.html para o período de '+period+'.\n\nKeyCore Tech Hub — '+sel+'.\n\nAplique essa direção aos sete posts, incluindo feed, capa e vídeo. Preserve os textos, as datas e as seis referências de estilo. Não publique nem agende nada.':'KeyCore Tech Hub — A definir. Período de '+period+'. Mantenha a proposta 06 · Órbita como referência provisória até eu escolher uma direção visual.';
+ const request=choice.value?'Aplicar escolhas. Gere a próxima versão de Semana.html para o período de '+period+'.\n\nKeyCore Tech Hub — '+sel+'.\n\nAplique essa direção aos sete posts, incluindo feed, capa e vídeo. Preserve os textos, as datas, os 12 estilos e os três exemplos de cada estilo. Não publique nem agende nada.':'KeyCore Tech Hub — A definir. Período de '+period+'. Mantenha a proposta 06 · Órbita como referência provisória até eu escolher uma direção visual.';
  copyText(request,choice.value?'Pedido copiado':'Referência provisória copiada')
 };
 const tabs=all('[role=tab]');

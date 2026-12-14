@@ -35,20 +35,21 @@ function clearCopyFeedback(){
  copyButton.querySelector('use').setAttribute('href','#copy');
 }
 function displayPrompt(format){
- const {kind,index}=currentPrompt;
- const isStyle=kind==='style',movie=format==='video',caption=format==='text';
+ const {kind,index,exampleIndex}=currentPrompt;
+ const isStyle=kind==='style',isExample=kind==='example',movie=format==='video',caption=format==='text';
  const active=caption?'feed':format;
- const label=isStyle?styles[index][0]+' · '+styles[index][1]:date(index);
- const style=isStyle?styles[index][1]:'Órbita';
- const source=isStyle?all('.sample')[index].querySelector(movie?'[data-save-video]':'[data-save-style]'):$('#dl-'+active);
+ const label=kind==='day'?date(index)+' · Órbita':'Estilo '+styles[index][0]+' · '+styles[index][1];
+ const source=isStyle?all('.sample')[index].querySelector(movie?'[data-save-video]':'[data-save-style]'):$(isExample?'#example-dl-'+active:'#dl-'+active);
  clearCopyFeedback();
  for(const btn of promptModes){
   btn.hidden=isStyle&&['cover','text'].includes(btn.dataset.promptMode);
   btn.setAttribute('aria-pressed',String(btn.dataset.promptMode===format));
  }
- $('#prompt-subject').textContent=isStyle?'Estilo '+label:label+' · '+style;
+ $('#prompt-subject').textContent=isExample?label+' · Exemplo '+(exampleIndex+1)+' de '+d.examples[index].posts.length:label;
  $('#prompt-size').textContent=({feed:'JPG · 1080 × 1350',cover:'JPG · 1080 × 1920',video:'MP4 · 1080 × 1920 · 6 s',text:'Legenda e texto alternativo'})[format];
- const content=makePrompt(kind,index,format,d.posts,styles,date(index));
+ const content=isExample||(isStyle&&index>=6)
+  ?makeExamplePrompt(index,exampleIndex,format,d.examples)
+  :makePrompt(kind,index,format,d.posts,styles,date(index));
  const lines=content.split('\n');
  promptField.replaceChildren();
  lines.forEach((line,n)=>{
@@ -63,16 +64,18 @@ function displayPrompt(format){
  referenceDownload.download=source.download;
  $('#ref-mobile').href=source.href;$('#ref-mobile').download=source.download;
  previewPic.hidden=movie;previewMovie.hidden=!movie;previewMovie.pause();
- const alt=isStyle?all('.sample')[index].querySelector('img').alt:$('#alt').textContent;
+ const alt=isExample?exampleAlt(d.examples[index].posts[exampleIndex],format)
+  :isStyle?all('.sample')[index].querySelector('img').alt:$('#alt').textContent;
  if(movie){
-  if(isStyle)previewMovie.removeAttribute('poster');else previewMovie.poster=media(index+'cover');
+  if(isStyle)previewMovie.removeAttribute('poster');
+  else previewMovie.poster=isExample?$('#example-dl-cover').href:media(index+'cover');
   previewMovie.src=source.href;previewMovie.setAttribute('aria-label',alt);
   if(!matchMedia('(prefers-reduced-motion: reduce)').matches)previewMovie.play().catch(()=>{});
  }else{previewPic.src=source.href;previewPic.alt=alt}
 }
-function openPrompt(kind,index,format){
- currentPrompt={kind,index,format};
- const player=zoom.open?$('#zoom video'):video;
+function openPrompt(kind,index,format,exampleIndex=-1){
+ currentPrompt={kind,index,format,exampleIndex};
+ const player=zoom.open?$('#zoom video'):kind==='example'?$('#example-video'):video;
  suspendedMovie=player.paused?null:player;
  player.pause();
  $('#toast').hidden=true;
@@ -89,7 +92,8 @@ $('#invite-continue').onclick=()=>{
 $('#prompt-day').onclick=()=>openPrompt('day',day,mode);
 all('[data-prompt-style]').forEach((btn,i)=>btn.onclick=()=>openPrompt('style',i,'feed'));
 $('#zoom-prompt').onclick=()=>{
- if(comparing>=0)openPrompt('style',comparing,watch?'video':'feed');
+ if($('#example').open)openExamplePrompt();
+ else if(comparing>=0)openPrompt('style',comparing,watch?'video':'feed');
  else openPrompt('day',day,mode)
 };
 promptModes.forEach(btn=>btn.onclick=()=>displayPrompt(btn.dataset.promptMode));

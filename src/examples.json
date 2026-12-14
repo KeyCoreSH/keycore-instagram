@@ -1,0 +1,542 @@
+[
+  {
+    "id": "01",
+    "name": "Estúdio 3D",
+    "desc": "Luz suave e uma impressora em destaque dão forma à simplicidade de registrar o pedido uma única vez.",
+    "art": "Uma impressora violeta e um pedido em papel sobre fundo claro.",
+    "motion": "A impressora gira para a frente e emite uma única via. O selo de conferência salta e se acomoda enquanto um traço sublinha a frase.",
+    "direction": "Modele objetos em Three.js com câmera ortográfica, bordas arredondadas e materiais acetinados. Crie um estúdio gelo #F6F7FB com luz difusa incidindo do alto à esquerda. Projete uma sombra suave abaixo do objeto, sem moldura. Centralize a assinatura oficial positiva da KeyCore no alto e a cena na metade superior. Abaixo, título Poppins SemiBold centralizado em duas linhas, a primeira em roxo #0E002A e a segunda em violeta #7142E8. Apoio em Inter Medium roxo, com respiro.",
+    "posts": [
+      {
+        "title": "Faltou o apartamento?",
+        "sub": "A KeyCore leva o complemento do cadastro até a etiqueta.",
+        "cap": "O endereço está certo. O número do apartamento também, mas só na conversa com o vendedor. Quem vai imprimir a etiqueta tem tempo de procurar essa mensagem?\n\nAbra um pedido de teste e siga o campo “complemento” até a expedição. Se ele desaparecer pelo caminho, a KeyCore pode conectar os sistemas para que a informação acompanhe a encomenda.",
+        "art": "Uma lupa violeta de aro ciano paira sobre uma etiqueta branca com marcador magenta de localização e barras escuras. O conjunto projeta uma sombra suave sobre o fundo claro.",
+        "motion": "Faça a lupa percorrer a etiqueta, do marcador até as linhas de endereço e de volta. Incline o cartão alguns graus e destaque a linha do complemento quando a lente passar sobre ela."
+      },
+      {
+        "title": "Quem ficou de ligar?",
+        "sub": "A KeyCore reúne horário e responsável no histórico do pedido.",
+        "cap": "Na troca de turno, “ligar depois” pode significar duas coisas. Duas pessoas telefonam para o mesmo cliente ou cada uma espera que a outra faça a ligação.\n\nAntes de sair, deixe três pistas para quem chega. Qual é o assunto? A que horas ficou o retorno? Quem assumiu a ligação?\n\nA KeyCore desenvolve sistemas sob medida para registrar esse combinado no pedido. Assim, o próximo turno sabe por onde começar.",
+        "art": "Ao lado de uma xícara de café com pires violeta, um relógio de aro roxo tem um ponteiro escuro e outro magenta. Fios de vapor sobem do café sobre o fundo gelo.",
+        "motion": "Anime o vapor em curvas alternadas e faça o ponteiro dos minutos completar uma volta. Mantenha o nível do café e mova o reflexo pelo aro do relógio."
+      },
+      {
+        "title": "Qual preço ficou valendo?",
+        "sub": "A KeyCore conecta a proposta aceita ao pedido de venda.",
+        "cap": "Você negociou o preço, revisou a quantidade e recebeu o aceite. Na hora de lançar a venda, aparece a primeira versão do orçamento.\n\nUm teste simples ajuda a localizar o problema. Pegue uma proposta revisada e confira qual versão chega ao pedido. A KeyCore pode integrar essas etapas para levar adiante o valor que o cliente aprovou.",
+        "art": "Uma prancheta violeta com presilha de metal segura uma folha de três itens. Um lápis magenta aponta para o último quadrado, destacado em ciano.",
+        "motion": "Aproxime a ponta do lápis do último item, faça surgir a marca de conferência e recue o lápis. Dê uma leve rotação à prancheta para revelar a espessura da folha."
+      }
+    ]
+  },
+  {
+    "id": "02",
+    "name": "Retrato",
+    "desc": "A luz da manhã e a expressão de quem confere o pedido dão rosto ao cuidado de cada venda.",
+    "art": "Mulher de camisa roxa confere uma folha ao lado de uma caneca, sob a luz da manhã.",
+    "motion": "Um traço acompanha a folha de pedido, uma marca confirma a conferência e a luz atravessa a mesa enquanto o café solta vapor.",
+    "direction": "Fotografe uma pessoa em pleno trabalho. Preserve a luz quente da janela e o foco nas mãos e na expressão. Mantenha o gesto no alto da composição. Escureça gradualmente a base até o roxo #0E002A. Use a assinatura negativa da KeyCore no canto superior livre, em faixa roxa. Título branco em Poppins SemiBold alinhado à esquerda, dois filetes magenta e ciano, apoio branco em Inter. Anime uma linha fina em sintonia com o gesto sem deformar a foto.",
+    "posts": [
+      {
+        "title": "Cada prova muda a peça.",
+        "sub": "A KeyCore reúne os ajustes na ficha da encomenda.",
+        "cap": "Na primeira prova, a manga sobe um dedo. Na segunda, a cliente muda de ideia sobre a barra. Quem vai costurar precisa saber qual medida ficou valendo.\n\nA KeyCore desenvolve fichas de encomenda sob medida para a equipe registrar o que mudou a cada prova. Assim, a próxima costureira pode retomar o trabalho pelo último ajuste combinado.",
+        "art": "Uma costureira de cabelos grisalhos guia tecido azul em uma máquina de costura. A luz da janela ilumina o rosto e as mãos.",
+        "motion": "Uma linha pontilhada costura um caminho sobre o tecido. A luz avança pelos pontos e os filetes sob o título se alongam. Tudo volta ao início em seis segundos."
+      },
+      {
+        "title": "Os óculos ficaram prontos.",
+        "sub": "A KeyCore pode automatizar o aviso de retirada.",
+        "cap": "Você confere a armação, limpa as lentes e guarda os óculos no estojo. Falta um detalhe que interessa muito a quem está esperando. O aviso de que já pode passar na ótica.\n\nA KeyCore conecta o registro da conferência ao envio da mensagem. A equipe escolhe em que etapa liberar o aviso e ganha tempo para cuidar do ajuste no rosto de cada cliente.",
+        "art": "Um profissional de barba examina uma armação de óculos contra a luz da janela. Outras armações aparecem desfocadas ao fundo.",
+        "motion": "Um reflexo suave cruza as lentes, seguido de um sinal de conferência. Os filetes se estendem, a marca desaparece e volta a luz inicial."
+      },
+      {
+        "title": "Tem hora pra flor chegar.",
+        "sub": "A KeyCore organiza as entregas por horário combinado.",
+        "cap": "O buquê é para uma despedida no trabalho. Se chegar depois do expediente, perde a parte mais bonita da surpresa.\n\nQuem monta o arranjo e quem sai para entregar precisam ver a mesma hora. A KeyCore cria um painel de encomendas que destaca os horários combinados e ajuda a equipe a decidir qual buquê sai primeiro.",
+        "art": "Uma florista de avental roxo ajeita uma flor magenta entre as folhas de um buquê, sob luz quente.",
+        "motion": "Um relógio de traço fino se desenha junto ao buquê. Os ponteiros avançam e o contorno se desfaz enquanto os filetes voltam à posição original."
+      }
+    ]
+  },
+  {
+    "id": "03",
+    "name": "Manifesto",
+    "desc": "A pausa entre as palavras dá força ao pedido de quem está cansado de digitar tudo outra vez.",
+    "art": "Letras brancas e ciano em fundo roxo. A palavra “só” ganha destaque em magenta.",
+    "motion": "Dois contornos ecoam atrás de “pedido.” e se reúnem numa palavra. “Uma vez” sobe e “só.” entra com uma breve expansão da tarja magenta.",
+    "direction": "Crie um cartaz de tipografia cinética em fundo roxo profundo #0E002A. Use Poppins Bold de grande escala e entreletra fechada, alinhada à esquerda em quatro linhas. Alterne branco e ciano #00DEFE. Enfatize a palavra decisiva em roxo sobre uma faixa inclinada magenta #FE00CD, com seis traços diagonais de apoio. Use o logotipo negativo oficial no alto à esquerda e apoio em Inter Medium branco na base. Preserve as pausas de leitura, sem fotos ou mockups.",
+    "posts": [
+      {
+        "title": "Já pagou. Cobrar de novo?",
+        "sub": "A KeyCore integra a baixa do pagamento à rotina de cobrança.",
+        "cap": "Um lembrete sai às nove. O pagamento entrou às oito e meia. Quem recebe a mensagem agora precisa abrir o banco, procurar o comprovante e explicar o que já fez.\n\nConfira em que momento a cobrança consulta o último pagamento. A KeyCore pode integrar essa conferência ao envio e encaminhar as divergências para a equipe revisar.",
+        "art": "No cartaz roxo, “Já pagou.” aparece em branco, “Cobrar de” em ciano e “novo?” em letras escuras sobre uma faixa magenta inclinada.",
+        "motion": "Faça dois contornos de “Cobrar” recuarem até sobrar uma só palavra. Mova a tarja magenta sob “novo?” e desenhe uma breve marca de conferência junto à primeira linha."
+      },
+      {
+        "title": "O frete entrou na conta?",
+        "sub": "A KeyCore conecta a cotação do frete ao total do pedido.",
+        "cap": "A proposta soma os produtos. O frete ficou em outra aba. Na hora de fechar a venda, alguém precisa lembrar de trazer esse valor para a conta.\n\nExperimente mudar o destino em um orçamento de teste. O total acompanha a nova cotação? A KeyCore pode ligar as duas etapas para que a equipe confira o valor antes de enviar a proposta.",
+        "art": "Sobre fundo roxo, “O frete” domina a abertura em branco. “entrou na” aparece em ciano. A palavra “conta?” ocupa uma faixa magenta na base.",
+        "motion": "Desloque “frete” lateralmente até encaixar no alinhamento do título. Faça um sinal de soma girar e se fixar ao lado de “O” antes de sublinhar a pergunta."
+      },
+      {
+        "title": "Cliente antigo. Cadastro novo?",
+        "sub": "A KeyCore ajuda a identificar cadastros repetidos antes de salvar.",
+        "cap": "Um cliente de anos volta a comprar. A busca por nome não encontra a ficha e, em poucos cliques, o histórico dele acaba dividido entre dois cadastros.\n\nPergunte à equipe como ela distingue dois clientes com nomes parecidos. A KeyCore pode aplicar esses critérios para apontar possíveis duplicidades e deixar a confirmação com quem atende.",
+        "art": "As palavras “Cliente” e “antigo.” aparecem em branco sobre roxo. “Cadastro” ganha uma linha ciano e “novo?” se destaca em uma faixa magenta.",
+        "motion": "Desenhe dois contornos de fichas ao lado de “novo?” e sobreponha os dois com suavidade. Faça os contornos duplicados de “Cadastro” convergirem para a palavra sólida."
+      }
+    ]
+  },
+  {
+    "id": "04",
+    "name": "Traço Humano",
+    "desc": "A textura de gravura aproxima os dois colegas que cuidam do mesmo pedido.",
+    "art": "Em uma ilustração, dois colegas passam uma folha de uma mesa à outra.",
+    "motion": "Um avião de papel cruza a gravura e o pedido ganha um sinal de conferência. Um traço sublinha a segunda linha do título.",
+    "direction": "Construa uma cena brasileira em gravura editorial horizontal com textura de papel, tinta de contorno roxo-escura, formas orgânicas, pele em ocre e áreas de ciano e magenta. Continue o papel creme no topo para um título centralizado em Poppins SemiBold. Reserve a faixa inferior em gelo para o apoio em Inter e a assinatura positiva da KeyCore. Anime o caminho ou a decisão com um desenho feito à mão em outra camada.",
+    "posts": [
+      {
+        "title": "Qual arte vai pra gráfica?",
+        "sub": "A KeyCore vincula a aprovação ao arquivo certo.",
+        "cap": "Na pasta há um arquivo chamado “final” e outro chamado “final mesmo”. No celular, o cliente respondeu “aprovado”. É de qual dos dois que ele está falando?\n\nAntes de rodar a tiragem, vale fazer uma pergunta à equipe. Onde fica registrado o arquivo que o cliente viu?\n\nA KeyCore cria um fluxo de aprovação que guarda a resposta junto da versão enviada. Quem opera a impressora pode conferir as duas no mesmo lugar.",
+        "art": "Em uma gráfica, um profissional de avental examina uma prova impressa com desenho magenta ao lado de uma impressora.",
+        "motion": "Marcas de corte surgem nos cantos da prova e um visto desenhado à mão confirma a escolha. As marcas somem antes de o vídeo recomeçar."
+      },
+      {
+        "title": "Sem cebola, até a entrega.",
+        "sub": "A KeyCore leva a observação do pedido até a cozinha.",
+        "cap": "O cliente pediu o sanduíche sem cebola. O balcão anotou. A cozinha recebeu apenas o nome do lanche. É na hora de fechar o pacote que alguém precisa lembrar do detalhe.\n\nNa integração que a KeyCore desenha com a equipe, a observação acompanha o item até o preparo e a conferência. Se o pedido tem dois sanduíches, fica claro qual deles leva a alteração.",
+        "art": "Uma atendente de avental ciano entrega uma sacola de papel a um entregador de capacete, no balcão de uma lanchonete.",
+        "motion": "Uma linha pontilhada acompanha a passagem do pedido pelo balcão e termina em uma pequena marca sobre a sacola. A linha se recolhe para fechar o ciclo."
+      },
+      {
+        "title": "Quem vem buscar hoje?",
+        "sub": "A KeyCore reúne as autorizações na ficha de cada cão.",
+        "cap": "Hoje é a irmã da tutora que vem buscar o cachorro. A mensagem chegou de manhã, mas a equipe da saída só assume à tarde.\n\nA KeyCore desenvolve uma ficha para a creche registrar quem está autorizado e em que dia. Na saída, a equipe consulta a informação e faz a conferência com a pessoa que veio buscar.",
+        "art": "Uma cuidadora se abaixa para receber um cão caramelo com coleira ciano. Uma bolinha magenta aparece no chão.",
+        "motion": "Pegadas em tinta roxa aparecem uma a uma no papel, seguindo o caminho do cão. A última vira um visto e as demais desaparecem em sequência."
+      }
+    ]
+  },
+  {
+    "id": "05",
+    "name": "Pulso",
+    "desc": "Os recortes diagonais acompanham o ritmo de quem precisa passar a venda adiante.",
+    "art": "Colagem de uma mulher conferindo o pedido, com recortes em ciano e magenta.",
+    "motion": "Um recorte diagonal revela a mão e o papel em cores. As faixas voltam a se alinhar ao ritmo da retícula.",
+    "direction": "Monte uma colagem editorial com fotografia documental em preto e branco, sombra violeta e fundo #0E002A. Use recorte diagonal de papel rasgado, retícula magenta e pequenos segmentos de fita ciano listrada. Sobreponha duas faixas inclinadas em branco e ciano, com título em Poppins Bold roxo e apoio em Inter branco. Preserve o rosto e o objeto de trabalho. Complete com logo negativo à esquerda e a dupla de filetes à direita. Anime recortes, faixas e um detalhe da cena em camadas independentes.",
+    "posts": [
+      {
+        "title": "A peça chegou. E a bike?",
+        "sub": "A KeyCore conecta o estoque às ordens de serviço.",
+        "cap": "Chegou a remessa de peças. Qual das bicicletas encostadas na oficina estava esperando justamente aquele aro?\n\nA KeyCore integra a entrada de peças às ordens de serviço em aberto. O mecânico pode localizar o reparo pendente, revisar a bicicleta e só então combinar a retirada com o cliente.",
+        "art": "Uma foto em preto e branco mostra um mecânico conferindo o aro de uma roda de bicicleta. Recortes ciano e magenta atravessam a composição.",
+        "motion": "Um arco ciano acompanha o aro da roda. Os recortes do título se aproximam por direções opostas, a retícula desliza e a composição retoma a posição inicial."
+      },
+      {
+        "title": "Abriu um horário no salão.",
+        "sub": "A KeyCore liga a agenda à lista de espera.",
+        "cap": "Uma cliente desmarcou o corte de sábado. Na conversa de terça, outra pessoa tinha pedido um encaixe justamente de manhã.\n\nA KeyCore pode conectar a agenda à lista de espera e mostrar quem pediu aquele período. A recepção confere se há tempo para o serviço antes de oferecer a vaga.",
+        "art": "Em um salão, uma cabeleireira conversa com uma cliente sentada. A fotografia em preto e branco divide espaço com fitas diagonais coloridas.",
+        "motion": "Uma janela diagonal se abre na foto, deixando passar uma faixa de cor. As tiras do título se afastam para abrir espaço e voltam a se encaixar."
+      },
+      {
+        "title": "Só falta uma camisa.",
+        "sub": "A KeyCore organiza a conferência por peça na lavanderia.",
+        "cap": "Duas camisas e uma calça entraram juntas. A calça já está embalada, uma camisa está no cabide e a outra voltou para a passadoria. O pedido pode sair?\n\nA KeyCore cria um controle por peça para o balcão acompanhar o que falta antes de chamar o cliente. Quem atende consegue explicar a pendência sem sair à procura de cada cabide.",
+        "art": "Uma atendente de lavanderia entrega uma camisa branca no cabide. A fotografia em preto e branco tem borda de papel rasgado e faixas ciano e magenta.",
+        "motion": "Três traços de conferência surgem sobre a fotografia. O último se fecha com atraso, as faixas se alinham e os recortes voltam ao início."
+      }
+    ]
+  },
+  {
+    "id": "06",
+    "name": "Órbita",
+    "desc": "O pedido em destaque e o selo de conferência mostram que uma só entrada pode atender às duas equipes.",
+    "art": "Uma impressora flutua entre arcos de luz em fundo roxo profundo.",
+    "motion": "Dois pontos de luz percorrem as órbitas enquanto a impressora gira, recolhe o papel e avança uma única via. O selo ciano se acende ao voltar para a frente.",
+    "direction": "Crie uma cena 3D em Three.js com câmera ortográfica, fundo roxo profundo #0E002A e luzes laterais magenta e ciano. Coloque o objeto no centro de duas elipses inclinadas, uma à frente e outra atrás, com três pequenas esferas e dois pontos luminosos em movimento. Use o logo oficial negativo no alto à esquerda e os dois filetes da marca à direita. Título em duas linhas de Poppins SemiBold, branca e ciano, alinhado à esquerda. Apoio em Inter Medium branco abaixo.",
+    "posts": [
+      {
+        "title": "O cliente já explicou.",
+        "sub": "A KeyCore reúne as conversas no histórico do atendimento.",
+        "cap": "A pessoa acabou de explicar que recebeu a cor errada. Quando o atendimento muda de setor, a primeira pergunta é “O que aconteceu?”.\n\nLeia a última conversa antes de transferir o caso. Quem recebe consegue ver o que já foi conferido e qual solução está em análise?\n\nA KeyCore pode integrar os canais de atendimento para levar esse contexto junto com a solicitação.",
+        "art": "Dois balões de conversa com relógios flutuam junto a um balão magenta com setas em sentidos opostos. Arcos de luz atravessam o fundo roxo.",
+        "motion": "Aproxime os dois balões com relógios e desloque as setas para o lado, como uma passagem entre equipes. Preserve o conjunto enquanto as luzes percorrem as órbitas."
+      },
+      {
+        "title": "É presente. Como trocar?",
+        "sub": "A KeyCore liga o pedido de troca à venda original.",
+        "cap": "Quem ganhou a camisa sabe que precisa de outro tamanho. Quem comprou está em outra cidade. Como sua equipe localiza essa venda sem pedir que os dois refaçam o caminho da compra?\n\nA KeyCore pode conectar a solicitação ao registro da venda por uma referência de troca. Sua equipe define quais informações precisa consultar e o que pode mostrar a quem recebeu o presente.",
+        "art": "Uma caixa lilás envolvida em fita magenta tem um laço de cetim e uma estrela dourada pendurada. Ela flutua entre órbitas de luz no fundo roxo.",
+        "motion": "Erga a tampa com o laço e deixe aparecer uma fresta ciano. A estrela balança com atraso e a tampa desce sem perder o alinhamento com a caixa."
+      },
+      {
+        "title": "Cadê o segundo volume?",
+        "sub": "A KeyCore associa cada código de rastreio ao mesmo pedido.",
+        "cap": "A mesa chegou. As cadeiras, ainda não. Se a primeira entrega encerrar o pedido inteiro, a equipe perde de vista justamente o volume que falta.\n\nEscolha uma venda que saiu em duas caixas e veja como cada entrega aparece para o atendimento. A KeyCore pode integrar os registros de transporte para que a equipe acompanhe cada volume separadamente.",
+        "art": "Duas caixas de papel kraft, uma com o número 1 e outra com o número 2, trazem fitas coloridas e etiquetas brancas. As caixas flutuam sobre arcos luminosos no fundo roxo.",
+        "motion": "Separe os volumes na diagonal, trazendo a caixa 2 para a frente. Devolva as duas à posição inicial enquanto dois pontos luminosos percorrem as órbitas."
+      }
+    ]
+  },
+  {
+    "id": "07",
+    "name": "Projeto Azul",
+    "desc": "Uma vista explodida mostra onde o trabalho passa de uma equipe para outra.",
+    "direction": "Desenho técnico em perspectiva isométrica. Fundo azul ultramarino em degradê, grade de projeto, cotas e linhas de construção tênues. Use três placas translúcidas com arestas brancas e ciano, ilustração em linha e pequenas chamadas em Poppins. Título grande branco à esquerda no topo e apoio branco junto à base.",
+    "art": "Três placas azuis transparentes alinham a venda, o pedido e o financeiro. Uma folha com linhas de preenchimento ocupa o topo.",
+    "motion": "As placas se aproximam pelo mesmo eixo e um pulso ciano atravessa cada nível até o financeiro.",
+    "labels": [
+      "Venda",
+      "Pedido",
+      "Financeiro"
+    ],
+    "posts": [
+      {
+        "title": "A última peça já tem dono?",
+        "sub": "A KeyCore conecta a reserva da oficina ao estoque da loja.",
+        "cap": "A oficina separou a última correia para o carro que está no elevador. No balcão, a mesma correia continua à venda. Os dois atendentes fizeram a parte deles. Só um dos sistemas ficou sabendo.\n\nQuando a reserva da oficina atualiza o saldo da loja, quem atende consegue dizer o que ainda está disponível. A KeyCore integra esses registros com as regras que a equipe já usa.\n\nNa sua loja, em que momento uma peça deixa de estar à venda?",
+        "art": "Uma engrenagem desenhada sobre três camadas liga o balcão à reserva e ao estoque.",
+        "motion": "O aro dentado gira um quarto de volta enquanto a reserva desce até o estoque.",
+        "labels": [
+          "Balcão",
+          "Reserva",
+          "Estoque"
+        ],
+        "lines": [
+          "A última peça",
+          "já tem dono?"
+        ]
+      },
+      {
+        "title": "Qual medida foi para o corte?",
+        "sub": "A KeyCore liga a revisão aprovada à ordem de produção.",
+        "cap": "A arquiteta mudou a largura do armário. O cliente aprovou o desenho novo. Na bancada da marcenaria, a folha impressa ainda traz a medida antiga.\n\nAntes de automatizar o corte, vale resolver um detalhe mais simples. Qual revisão a equipe pode usar? A KeyCore conecta o projeto aprovado à ordem de produção para que a resposta acompanhe a peça.\n\nMadeira cortada não aceita Ctrl+Z.",
+        "art": "Uma planta de armário com cotas destaca a revisão que orienta o corte da madeira.",
+        "motion": "As linhas de cota se ajustam à nova largura e o ponto luminoso alcança a camada de corte.",
+        "labels": [
+          "Projeto",
+          "Revisão",
+          "Corte"
+        ],
+        "lines": [
+          "Qual medida foi",
+          "para o corte?"
+        ]
+      },
+      {
+        "title": "O palco mudou de lugar.",
+        "sub": "Com a KeyCore, a revisão do mapa chega à montagem.",
+        "cap": "A tomada ficou onde estava. O palco, não. Uma mudança de posição pode alterar o caminho dos cabos, o acesso da equipe e até a ordem de descarga.\n\nSe a planta nova fica só na conversa de produção, a equipe descobre tudo isso com o caminhão aberto. A KeyCore ajuda a registrar a revisão e avisar quem depende dela.\n\nQuem precisa receber o próximo ajuste antes de sair para o evento?",
+        "art": "Um mapa técnico mostra a posição de um palco entre as camadas de planejamento e montagem.",
+        "motion": "O palco se desloca na planta. A revisão atravessa as camadas e chega à montagem.",
+        "labels": [
+          "Mapa",
+          "Ajuste",
+          "Montagem"
+        ],
+        "lines": [
+          "O palco mudou",
+          "de lugar."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "08",
+    "name": "Maré de Papel",
+    "desc": "Camadas de papel recortado dão movimento aos imprevistos do dia a dia.",
+    "direction": "Diorama de papel recortado em camadas. Base gelo, sol magenta com dobra, nuvens, ondas em azul-ciano e violeta com sombra de contato e textura fina. Um origami branco é o foco. Título roxo centralizado no alto e apoio branco sobre a onda roxa mais próxima.",
+    "art": "Um barco de papel branco com uma bandeira magenta cruza ondas de papel azul e violeta.",
+    "motion": "As camadas de ondas se deslocam em ritmos diferentes e o barco acompanha a inclinação da crista. Os vincos recebem a luz do sol.",
+    "labels": [
+      ""
+    ],
+    "posts": [
+      {
+        "title": "O voo mudou. E o traslado?",
+        "sub": "A KeyCore conecta o novo horário à equipe de recepção.",
+        "cap": "O avião chega três horas mais tarde. A agência já avisou a família. Do outro lado da cidade, o motorista pega a estrada com a primeira versão do roteiro.\n\nQuando o horário muda na reserva, a equipe que busca os passageiros precisa receber a revisão também. A KeyCore ajuda a ligar os dois registros e a sinalizar o que ainda depende de confirmação.\n\nQual é o último lugar em que você atualiza uma viagem?",
+        "art": "Um avião de papel voa entre duas nuvens sobre ondas violetas.",
+        "motion": "O avião faz uma curva suave e deixa um rastro pontilhado que se desfaz atrás dele.",
+        "labels": [],
+        "lines": [
+          "O voo mudou.",
+          "E o traslado?"
+        ]
+      },
+      {
+        "title": "Dá para entregar antes da maré?",
+        "sub": "A KeyCore reúne horário e rota antes de você prometer.",
+        "cap": "Para quem abastece uma pousada na ilha, “entrega amanhã” ainda deixa uma dúvida. A caixa embarca na primeira travessia ou vai esperar a próxima?\n\nSe a equipe conhece o horário de saída, o tempo de separação e a rota, dá para juntar essas informações no momento da venda. A KeyCore desenvolve essa consulta com quem faz o trajeto.\n\nA melhor previsão começa ouvindo quem conhece o cais.",
+        "art": "Um veleiro dobrado em papel cruza o mar diante de um sol de papel recortado e um pequeno farol.",
+        "motion": "Um feixe gira no farol enquanto o veleiro oscila e as ondas deslizam.",
+        "labels": [],
+        "lines": [
+          "Dá para entregar",
+          "antes da maré?"
+        ]
+      },
+      {
+        "title": "O prazo mudou. Quem avisa?",
+        "sub": "A KeyCore automatiza o aviso para quem fez a encomenda.",
+        "cap": "A ceramista abriu o forno e decidiu refazer duas xícaras. A cliente pode esperar mais alguns dias. O que ela precisa saber é se ainda dá tempo de levar o presente para a festa.\n\nA KeyCore conecta a mudança de prazo ao atendimento. O aviso sai com a nova previsão e a equipe fica livre para combinar uma alternativa com a cliente.\n\nQue aviso você gostaria de receber antes de precisar perguntar?",
+        "art": "Um envelope de papel dobrado se abre entre nuvens. Uma carta com um pequeno coração aparece na borda.",
+        "motion": "A aba do envelope baixa, a carta aparece com um coração magenta e retorna ao lugar.",
+        "labels": [],
+        "lines": [
+          "O prazo mudou.",
+          "Quem avisa?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "09",
+    "name": "Linha Direta",
+    "desc": "Um mapa de transporte transforma as etapas de uma tarefa em um trajeto que dá para seguir.",
+    "direction": "Cartaz de sinalização urbana com fundo gelo, linhas espessas coloridas de metrô, curvas e diagonais de 45 graus. Estações circulares, baldeações com anéis e nomes das etapas em Inter. Título roxo de grande escala embaixo do mapa e apoio em ardósia. Geometria precisa e bastante espaço em branco.",
+    "art": "Um mapa de linhas violeta, azul e magenta liga as estações Venda, Pedido e Financeiro.",
+    "motion": "Um sinal percorre os trilhos. Na baldeação do pedido, outro sinal segue para o financeiro.",
+    "labels": [
+      "Venda",
+      "Pedido",
+      "Financeiro"
+    ],
+    "posts": [
+      {
+        "title": "O orçamento parou em qual mesa?",
+        "sub": "A KeyCore mostra quem precisa dar o próximo aval.",
+        "cap": "O cliente pergunta se dá para fechar hoje. Você abre a conversa, procura o anexo e descobre três “por mim, tudo certo”. Ainda falta saber quem aprova o desconto.\n\nDesenhe o caminho de uma proposta real. Em cada parada, escreva quem decide e qual resposta libera a próxima etapa. A KeyCore usa esse mapa para organizar as aprovações em um só fluxo.\n\nQual dessas paradas costuma virar uma ligação?",
+        "art": "Três linhas de metrô se cruzam nas estações Proposta, Desconto e Aprovação.",
+        "motion": "O sinal da proposta espera na estação de desconto até que a linha de aprovação se ilumine.",
+        "labels": [
+          "Proposta",
+          "Desconto",
+          "Aprovação"
+        ],
+        "lines": [
+          "O orçamento parou",
+          "em qual mesa?"
+        ]
+      },
+      {
+        "title": "Qual lote foi para qual loja?",
+        "sub": "A KeyCore liga cada lote ao destino da mercadoria.",
+        "cap": "Uma caixa chegou à loja com o tom de azul errado. A fábrica quer saber quais outras unidades receberam tecido do mesmo lote. Você começa pelo número da remessa ou pela memória de quem carregou o caminhão?\n\nA KeyCore conecta o lote à expedição para a equipe consultar os destinos de uma só vez. A ligação para cada loja já começa com a referência certa.",
+        "art": "Linhas de transporte ligam o lote à expedição e à loja de destino.",
+        "motion": "Uma marca percorre a rota do lote até a loja de destino enquanto as outras linhas seguem visíveis.",
+        "labels": [
+          "Lote",
+          "Expedição",
+          "Loja"
+        ],
+        "lines": [
+          "Qual lote foi",
+          "para qual loja?"
+        ]
+      },
+      {
+        "title": "O técnico já está a caminho?",
+        "sub": "A KeyCore conecta a agenda de campo ao atendimento.",
+        "cap": "“Ele vem hoje?” Quem atende procura o técnico. O técnico está com as mãos ocupadas. Enquanto isso, o cliente continua de olho no portão.\n\nQuando a equipe de campo registra a saída, esse mesmo registro pode atualizar o atendimento. A KeyCore integra as duas pontas para que uma pergunta simples tenha uma resposta rápida.\n\nA próxima ligação pode ser para confirmar o acesso ao prédio.",
+        "art": "O traçado de transporte passa pelas estações Agenda, Saída e Visita.",
+        "motion": "O ponto de saída salta para o trecho final. A linha ciano acompanha a viagem até a visita.",
+        "labels": [
+          "Agenda",
+          "Saída",
+          "Visita"
+        ],
+        "lines": [
+          "O técnico já está",
+          "a caminho?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "name": "Fase Bônus",
+    "desc": "Cenas em pixel art dão um toque de humor às tarefas que insistem em voltar.",
+    "direction": "Pixel art autoral de 16 bits. Cenário noturno com céu em degradê violeta, lua em pixels, cidade com janelas iluminadas, nuvens e plataforma de blocos. Desenhe um objeto grande no ar, com aresta de luz, sombra em degraus e contorno escuro. Título em Poppins branco e apoio em caixa de diálogo pixelada. Sem personagens ou elementos de jogos existentes.",
+    "art": "Uma folha de pedido em pixel art flutua sobre uma cidade. Uma marca de conferência aparece no canto.",
+    "motion": "A folha desce sobre uma plataforma, as luzes acendem e a confirmação salta na lateral.",
+    "labels": [
+      ""
+    ],
+    "posts": [
+      {
+        "title": "Já zerei essa planilha ontem.",
+        "sub": "A KeyCore automatiza a atualização dos relatórios.",
+        "cap": "Você fecha o relatório às seis. Às seis e cinco, entra uma venda. Amanhã cedo, a primeira tarefa vai ser refazer o que acabou de ficar pronto.\n\nPara tirar essa fase do caminho, comece pela coluna que mais muda. A KeyCore conecta a fonte dos dados ao relatório e combina com a equipe quando atualizar e o que conferir.\n\nQual coluna te faria ganhar a manhã de volta?",
+        "art": "Um gráfico de três barras em pixels sobe sobre um telhado na cidade noturna.",
+        "motion": "As barras crescem uma a uma. Uma nova luz aparece no topo da última barra e a cidade pisca.",
+        "labels": [
+          ""
+        ],
+        "lines": [
+          "Já zerei essa",
+          "planilha ontem."
+        ]
+      },
+      {
+        "title": "Três alertas. Um problema só.",
+        "sub": "A KeyCore agrupa avisos que pedem a mesma ação.",
+        "cap": "O site avisou. O e-mail avisou. O celular vibrou. O mesmo pedido ficou preso e três pessoas começaram a investigar.\n\nAntes de criar outro alerta, defina o que identifica uma ocorrência. Pode ser o número do pedido junto com a etapa que falhou. A KeyCore usa essa regra para reunir os avisos e encaminhar a pendência a quem resolve.\n\nO que a equipe precisa fazer ao ouvir o próximo toque?",
+        "art": "Um sino amarelo em pixels toca sobre uma plataforma violeta. Três marcas de luz o cercam.",
+        "motion": "O sino oscila, as três marcas de aviso convergem e uma única marca permanece acesa.",
+        "labels": [
+          ""
+        ],
+        "lines": [
+          "Três alertas.",
+          "Um problema só."
+        ]
+      },
+      {
+        "title": "Salvou antes de sair?",
+        "sub": "A KeyCore cria fluxos que guardam o ponto de retomada.",
+        "cap": "Faltava anexar uma foto. O sinal caiu na visita e, na volta, o formulário estava em branco. Quem estava lá sabe o peso de preencher tudo de novo.\n\nNum sistema sob medida, dá para prever a interrupção desde o início. A KeyCore desenha com a equipe o que precisa ficar salvo no rascunho e o que só pode seguir depois da conferência.\n\nLeve o teste para onde o trabalho acontece. Até onde o sinal alcança?",
+        "art": "Um disquete lilás com etiqueta clara aparece em pixel art sobre o horizonte da cidade.",
+        "motion": "Um indicador luminoso percorre a etiqueta, acende o canto do disquete e volta ao início.",
+        "labels": [
+          ""
+        ],
+        "lines": [
+          "Salvou antes",
+          "de sair?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "11",
+    "name": "Bobina",
+    "desc": "Um recibo de papel transforma o retrabalho em uma conta que o gestor reconhece.",
+    "direction": "Fotografia gráfica simulada de uma bobina térmica em fundo violeta luminoso. Recibo grande de papel branco levemente inclinado com bordas serrilhadas, tinta ameixa, fios tracejados, dobras, textura, sombra e código de barras decorativo. Faça a manchete ocupar o próprio recibo e marque o trecho decisivo com caneta magenta. Logotipo oficial sem inclinação no alto.",
+    "art": "No recibo, a venda e o financeiro compartilham um registro. Um traço magenta circula a última linha.",
+    "motion": "A tira de papel avança, revela os itens e uma caneta desenha o círculo da última linha.",
+    "labels": [
+      "Venda",
+      "Financeiro",
+      "Digitação",
+      "1 pedido",
+      "1 pedido",
+      "1 vez"
+    ],
+    "posts": [
+      {
+        "title": "Quanto custa digitar de novo?",
+        "sub": "A KeyCore mapeia o retrabalho antes de automatizar.",
+        "cap": "No fim do mês, o fornecedor manda a fatura. O tempo que a equipe passou copiando dados de uma tela para outra não manda nada.\n\nEscolha uma tarefa e cronometre uma execução completa, incluindo a conferência. Depois, multiplique pelo número de vezes que ela apareceu na última semana.\n\nLeve essa conta para uma conversa com a KeyCore. É um bom começo para decidir qual integração vale fazer primeiro.",
+        "art": "Uma tira de papel lista o tempo por tarefa, as repetições e o total da semana.",
+        "motion": "O recibo avança, as linhas da conta aparecem e o total em minutos recebe um círculo magenta.",
+        "labels": [
+          "Uma tarefa",
+          "Repetições",
+          "Tempo total",
+          "minutos",
+          "por semana",
+          "a medir"
+        ],
+        "lines": [
+          "Quanto custa",
+          "digitar de novo?"
+        ]
+      },
+      {
+        "title": "Esse café saiu duas vezes?",
+        "sub": "A KeyCore cruza vendas e pagamentos para apontar diferenças.",
+        "cap": "Duas cobranças do mesmo valor, no mesmo minuto. Pode ser um lançamento repetido. Pode ser o café de duas mesas diferentes.\n\nO valor sozinho não conta a história. A KeyCore integra os registros de venda e pagamento para cruzar também a comanda e a identificação da transação. A equipe confere o que não bate.\n\nAntes de estornar, vale descobrir em qual mesa estava a segunda xícara.",
+        "art": "A bobina mostra duas linhas de café com comandas diferentes. A última linha pede conferência.",
+        "motion": "Duas linhas de café surgem na bobina. O marcador sublinha a comparação das comandas.",
+        "labels": [
+          "Café",
+          "Café",
+          "Comandas",
+          "mesa 04",
+          "mesa 08",
+          "conferir"
+        ],
+        "lines": [
+          "Esse café saiu",
+          "duas vezes?"
+        ]
+      },
+      {
+        "title": "E a comissão daquela troca?",
+        "sub": "A KeyCore vincula a troca à venda que gerou a comissão.",
+        "cap": "A vendedora fechou o mês. Na segunda, o cliente trocou a peça por outra de valor diferente. Qual valor entra na comissão?\n\nA regra é da empresa. O trabalho de localizar a venda, conferir a diferença e levar o ajuste para a folha pode ser bem mais simples. A KeyCore conecta esses registros para a equipe revisar a conta.\n\nNo próximo fechamento, escolha uma troca e veja se dá para explicar o cálculo a quem vendeu.",
+        "art": "O recibo lista a venda original, a troca registrada e a comissão a revisar.",
+        "motion": "A segunda linha entra no recibo e o traço magenta destaca a comissão para revisão.",
+        "labels": [
+          "Venda",
+          "Troca",
+          "Comissão",
+          "original",
+          "registrada",
+          "a revisar"
+        ],
+        "lines": [
+          "E a comissão",
+          "daquela troca?"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "12",
+    "name": "Contraluz",
+    "desc": "Luz, arquitetura e escala humana abrem espaço para falar das decisões de quem lidera.",
+    "direction": "Pôster cinematográfico minimalista com arquitetura monumental. Céu em degradê violeta, coral e âmbar com granulação analógica fina, planos de sombra roxo-marinho, um vão de luz e uma pequena silhueta humana. Enquadramento vertical com profundidade e sombras longas. Manchete clara em Poppins no alto. Apoio branco embaixo e assinatura oficial negativa.",
+    "art": "Uma pessoa atravessa uma ponte entre duas estruturas monumentais recortadas pela luz do entardecer.",
+    "motion": "A pessoa caminha alguns passos na ponte. O sol desce, a sombra se alonga e a luz regressa à posição inicial.",
+    "labels": [
+      ""
+    ],
+    "posts": [
+      {
+        "title": "Se você sair, quem decide?",
+        "sub": "A KeyCore ajuda a transformar critérios em regras de aprovação.",
+        "cap": "Você sai para almoçar e volta com seis pedidos de autorização. Em cinco deles, a resposta seria a mesma que a equipe já imaginava.\n\nO sexto merece uma conversa. Para conseguir dar atenção a ele, registre o que os outros cinco têm em comum. A KeyCore ajuda a transformar esse critério em uma regra e a encaminhar as exceções para você.\n\nQual decisão já está pronta para sair do seu celular?",
+        "art": "Uma pessoa se aproxima de uma porta de luz muito alta. Uma sombra comprida atravessa o chão violeta.",
+        "motion": "A porta se abre em uma faixa de luz. A figura caminha em direção ao vão enquanto a sombra muda de ângulo.",
+        "labels": [],
+        "lines": [
+          "Se você sair,",
+          "quem decide?"
+        ]
+      },
+      {
+        "title": "Quantos degraus a mais?",
+        "sub": "A KeyCore revê o caminho entre o pedido e a entrega.",
+        "cap": "Quando a empresa era menor, bastava virar a cadeira e avisar que o pedido estava pronto. Vieram novas equipes, novas salas e três formulários para dar o mesmo recado.\n\nPegue um pedido entregue ontem. Pergunte a cada pessoa o que recebeu, o que precisou repetir e para quem passou. É assim que a KeyCore começa a desenhar integrações com quem vive o processo.\n\nEm qual degrau o pedido mais espera?",
+        "art": "Uma escadaria em sombra conduz uma figura pequena em direção a um sol coral.",
+        "motion": "A luz alcança os degraus em sequência. A silhueta sobe em direção ao patamar e o céu muda de tom.",
+        "labels": [],
+        "lines": [
+          "Quantos degraus",
+          "a mais?"
+        ]
+      },
+      {
+        "title": "Férias sem o “rapidinho”.",
+        "sub": "A KeyCore ajuda a distribuir o que só uma pessoa sabe fazer.",
+        "cap": "Todo mundo sabe quem fecha a operação na sexta. Pouca gente sabe o que ela confere antes de apagar a luz.\n\nConvide essa pessoa para mostrar o fechamento. Em que ponto ela desconfia de um número? Quando liga para alguém? O que pode esperar até segunda? A KeyCore ajuda a registrar esse caminho e automatizar as conferências repetitivas.\n\nFérias de verdade começam quando a equipe consegue seguir sem mandar “só uma dúvida”.",
+        "art": "Uma pequena figura junto a um arco iluminado observa o sol sobre o horizonte. Um segundo arco aparece ao fundo.",
+        "motion": "O arco se ilumina, o reflexo do sol avança pelo piso e a pessoa se afasta da passagem.",
+        "labels": [],
+        "lines": [
+          "Férias sem o",
+          "“rapidinho”."
+        ]
+      }
+    ]
+  }
+]

@@ -93,3 +93,29 @@ function makePrompt(kind,index,format,posts,styleList,fullDate) {
     'Acabamento\n'+rules+' Paleta principal #0E002A, #FE00CD, #00DEFE e #FFFFFF. Não acrescente outras frases, marcas, interfaces ou dados reais.'
   ].filter(Boolean).join('\n\n');
 }
+
+// Os exemplos têm briefing próprio. O comparativo preserva a mesma frase nas 12 direções.
+function makeExamplePrompt(styleIndex,exampleIndex,format,collection){
+ const style=collection[styleIndex];
+ const compare=exampleIndex<0;
+ const post=compare?{
+   title:'Um pedido. Uma vez só.', sub:'A KeyCore conecta vendas e financeiro para evitar a digitação em dobro.',
+   art:style.art,motion:style.motion,labels:style.labels
+ }:style.posts[exampleIndex];
+ const ref=style.id+' · '+style.name+' · '+(compare?'comparação':('exemplo '+(exampleIndex+1)));
+ const exact='Texto exato da arte\n“'+post.title+'”\n“'+post.sub+'”';
+ const labels=(post.labels||[]).filter(Boolean);
+ const notes=labels.length?'\n\nInscrições no desenho\n'+(style.id==='11'?labels.slice(0,3).map((s,k)=>s+' — '+labels[k+3]).join('\n'):labels.join(' · ')):'';
+ const theme='Direção visual\n'+style.direction+'\n\nCena\n'+post.art+notes;
+ const brand='Marca e legibilidade\nUse o logotipo oficial da KeyCore Tech Hub, positivo no fundo claro e negativo no escuro. Preserve o desenho e as proporções. Use Poppins SemiBold ou Bold no título e Inter no apoio. Confira acentos e quebras na tela de um celular.';
+ const action='Animação\n'+post.motion+' Mantenha espaço para a leitura. Use camadas independentes, movimento fluido e um ciclo contínuo de seis segundos. O último quadro deve conduzir ao primeiro sem corte ou salto.';
+ const vertical='Recomponha a cena no formato vertical. Mantenha o texto entre 230 e 1580 px de altura, sem sobreposição com os controles laterais. Preserve margens e a proporção original dos elementos.';
+ const caption='Legenda de referência\n'+post.cap;
+ const copy='Redação\nEscreva dois ou três parágrafos breves em português do Brasil. Comece pelo gesto de quem trabalha nessa situação. Mostre qual registro ou decisão falta e como a KeyCore pode ajudar. Termine com uma observação ou pergunta específica. Evite depoimentos, promessas numéricas, hashtags genéricas e linguagem de anúncio.\n\nTexto alternativo\nDescreva a cena em linguagem direta e transcreva as duas frases da arte. Para o vídeo, acrescente o movimento principal.';
+ const intro=' para o Instagram da KeyCore Tech Hub em português do Brasil. Referência '+ref+'.';
+ if(format==='text')return ['Escreva uma legenda e um texto alternativo'+intro,exact,'Cena\n'+post.art+' '+post.motion,copy,caption].join('\n\n');
+ if(format==='kit')return ['Crie um post completo'+intro,exact,theme,brand,
+  'Arquivos\nExporte o feed em JPG 1080 × 1350 px (4:5), a capa em JPG 1080 × 1920 px (9:16) e o vídeo vertical em MP4 H.264 a 30 fps, 180 quadros e sem som. '+vertical,action,copy,caption].join('\n\n');
+ const output={feed:'uma arte de feed JPG de 1080 × 1350 px (4:5)',cover:'uma capa de Reel JPG de 1080 × 1920 px (9:16)',video:'um vídeo MP4 H.264 de 1080 × 1920 px (9:16), 30 fps, 180 quadros e sem áudio'}[format];
+ return ['Crie '+output+intro,exact,theme,brand,format==='feed'?'Enquadramento\nTrabalhe com margens de cerca de 85 px e entregue a composição final em 4:5.':vertical,format==='video'?action:'Use o instante mais legível da ação como referência para a imagem estática. '+post.motion].join('\n\n');
+}
