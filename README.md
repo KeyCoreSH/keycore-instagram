@@ -6,9 +6,15 @@ Campanha de 21 a 27 de dezembro de 2026. Menos tempo digitando o mesmo pedido. M
 
 ## Como usar
 
-Em **Calendário**, selecione um dos sete dias. Escolha Feed, Capa ou Vídeo e abra **Ver prompt** para consultar a composição, a mensagem e, no caso do vídeo, a sequência de movimentos. A opção **Texto** traz o roteiro da legenda e do texto alternativo.
+Em **Calendário**, selecione um dos sete dias. Escolha Feed, Capa ou Vídeo e abra **Ver prompt**. A opção **Texto** traz o roteiro da legenda e do texto alternativo.
 
 Em **Estilos**, compare seis interpretações de “Um pedido. Uma vez só.”. Cada cartão traz o JPG, o MP4 e os respectivos prompts. A escolha de estilo fica salva no navegador e orienta a próxima versão. A semana atual usa 06 · Órbita como referência provisória.
+
+## Prompts na Prática
+
+Ao abrir um prompt pelo calendário, por um cartão de estilo ou pela prévia ampliada, você verá um convite da KeyCore. **Solicitar entrada pelo WhatsApp** abre uma conversa com a mensagem pronta. Para fazer o pedido, envie a mensagem no WhatsApp. Também é possível [explorar a biblioteca de prompts](https://keycore.com.br/community/prompts).
+
+Para continuar sem solicitar entrada, escolha **Ver prompt**. Você pode alternar entre os formatos disponíveis enquanto a janela estiver aberta. Sem internet, os links externos ficam desativados e os prompts continuam acessíveis no arquivo `Semana.html`.
 
 Os 40 prompts são instruções para reproduzir as peças. Para aumentar a fidelidade, anexe a mídia disponível em **Baixar referência** e o logotipo adequado ao fundo. A reprodução pode variar conforme a ferramenta. Os exemplos são ilustrativos.
 
